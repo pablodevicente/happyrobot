@@ -74,8 +74,9 @@ def puntuar_run(run, orders, necesidades, tipo, catalogo):
         return result(None, 'pedido inválido o catálogo desconocido')
 
 
-CUOTA = re.compile(r'final_monthly_fee\D{0,12}?(\d+(?:\.\d+)?)', re.I)
-SIN_PEDIDO = re.compile(r'\bno\s+(?:create_order|order)\b|did not call create_order|never call|was not called|without (?:calling|any) create_order', re.I)
+CUOTAS = re.compile(r'final_monthly_fee\D{0,12}?(\d+(?:\.\d+)?)|(?:€|�|EUR\s?)\s?(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)[\s-]?(?:euros?|EUR)', re.I)
+SIN_PEDIDO = re.compile(r'\bno (?:create_order|order)(?: tool)?(?: call)? (?:was )?(?:made|called|used|created|placed)(?! without| at an)|^\s*no (?:create_order|order)\b(?! call was made without)|did not (?:call|place|make)|never call|was not called|not applicable|no order was (?:created|placed)|without (?:calling|any) create_order|not call create_order|create_order (?:tool )?call occurred|without (?:quoting a price or )?calling', re.I)
+CON_PEDIDO = re.compile(r'create_order|final_monthly_fee|order was created|created the order', re.I)
 
 
 def _ts(s):
@@ -88,18 +89,21 @@ def enlazar_pedido(run, orders, usados):
     Devuelve (lista de pedidos, método)."""
     # ponytail: heurística; no detecta dobles pedidos (la nota cita una sola cuota).
     texto = ' '.join(a.get('correction_reason') or '' for a in (run.get('audit_remarks') or []))
-    m = CUOTA.search(texto)
-    if not m or (SIN_PEDIDO.search(texto) and 'create_order call used' not in texto and 'create_order used' not in texto):
+    grados = {a.get('grade') for a in (run.get('audit_remarks') or [])}
+    if grados == {'not_applicable'} or not CON_PEDIDO.search(texto) or SIN_PEDIDO.search(texto):
         return [], 'sin pedido en la nota'
-    cuota = Decimal(m.group(1))
+    cuotas = {Decimal(next(g for g in m.groups() if g)) for m in CUOTAS.finditer(texto)}
     try:
         ini, fin = _ts(run['started_at']), _ts(run['completed_at'])
     except (KeyError, TypeError, AttributeError, ValueError):
-        return [{'final_monthly_fee': str(cuota), 'sin_detalle': True}], 'cuota de la nota, sin ventana'
-    cand = [o for o in orders if o['order_id'] not in usados and abs(Decimal(str(o['final_monthly_fee'])) - cuota) <= Decimal('.01')
-            and -5 <= (_ts(o['created_at']) - ini).total_seconds() and (_ts(o['created_at']) - fin).total_seconds() <= 5]
+        return [{'final_monthly_fee': None, 'sin_detalle': True}], 'cuota de la nota, sin ventana'
+    ventana = [o for o in orders if o['order_id'] not in usados
+               and -5 <= (_ts(o['created_at']) - ini).total_seconds() and (_ts(o['created_at']) - fin).total_seconds() <= 5]
+    cand = [o for o in ventana if any(abs(Decimal(str(o['final_monthly_fee'])) - c) <= Decimal('.01') for c in cuotas)]
+    if not cand and not cuotas:
+        cand = ventana  # la nota no cita cifra: el pedido más cercano al final del run
     if not cand:
-        return [{'final_monthly_fee': str(cuota), 'sin_detalle': True}], 'cuota de la nota, pedido no encontrado'
+        return [{'final_monthly_fee': None, 'sin_detalle': True}], 'cuota de la nota, pedido no encontrado'
     o = min(cand, key=lambda o: abs((_ts(o['created_at']) - fin).total_seconds()))
     usados.add(o['order_id'])
     return [o], 'ventana y cuota' + (' (ambiguo)' if len({(c['plan_id'], c['extra_ids'], str(c['discount_pct']), str(c['setup_waived'])) for c in cand}) > 1 else '')
