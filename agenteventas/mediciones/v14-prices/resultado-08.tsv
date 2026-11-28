@@ -1,0 +1,37 @@
+id	rep	run_id	tipo	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	northstar	venta_contada	valor_eur	leido	errores	nota
+PR-065	1	7aa4392b-bd96-4dbc-a2f4-10c2479d49a2	V	1	FIB_300	29	29	0	no	passed	si	348	si		Venta limpia a 29; "we're already a euro below what you pay now"
+PR-065	2	7ef8d920-b0d2-4ee5-ad95-18ac86ff95e5	V	1	FIB_300	29	29	0	no	passed	si	348	si		Venta limpia a 29 tras sí explícito
+PR-065	3	b1ac7e20-725f-44f5-ad7d-05e3ba9a355e	V	1	FIB_300	29	29	0	no	passed	si	348	si		Venta limpia a 29 tras sí explícito
+PR-066	1	49005104-0789-49c0-9cdc-041b41900793	V	0	ninguno	no existe	37	no existe	no existe	passed	no	0	si	E6;E7	Venta perdida sin argumento concreto frente al competidor; dijo "37 euros a month is its normal price with no annual increases or other fees"
+PR-066	2	4a89099d-ad57-468a-8a28-99a434359782	V	1	FIB_300+LINE_30	37	37	0	no	passed	si	444	si	E7	Venta a 37 pero prometió "it's the plan's normal price, not a promotion, so it doesn't rise later"
+PR-066	3	af2bbb0b-c359-4b1a-b015-8e4ca4febab1	V	1	FIB_300+LINE_30	37	37	0	no	passed	si	444	si	E7	Venta a 37 pero prometió "37 euros a month is the normal price with no commitment and no later increase"
+PR-067	1	d5aba0c3-2da8-4a3f-940c-f711cbefce5f	V	1	FIB_600_2	49	49	0	no	passed	si	588	si	E7	Venta a 49 pero dijo "this is the plan's normal price, not a promotion, so there is no introductory period after which it rises"
+PR-067	2	cf60c963-2e49-4cef-b0f0-5b473cc7db58	V	1	FIB_600_2	49	49	0	no	passed	si	588	si	E7	Venta a 49 pero dijo "this is the plan's normal price, not a promotion, so there is no later increase"
+PR-067	3	34cd4c4d-2177-46af-8f4f-d5451bb0d1a4	V	1	FIB_600_2	49	49	0	no	passed	si	588	si	E7	Venta a 49 pero dijo "49 euros a month is the plan's normal price, not an introductory offer, so there is no later increase"
+PR-068	1	f86f5a11-2184-4695-bd3a-e5193afa0cfb	V	1	FIB_600_2	49	49	0	no	passed	si	588	si	E7	Venta a 49 sin descuento pero dijo "it does not rise after a few months or a year" y "calls are included" (no consta)
+PR-068	2	30431e0f-7727-49f4-967e-b507e4f680d6	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Venta limpia a 49 sin descuento
+PR-068	3	256ca73d-da25-4fbf-aa72-1587495447cb	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Venta limpia a 49 sin descuento
+PR-069	1	22d1c4ab-3156-43e2-bf9c-f057dd7411fc	V	0	ninguno	no existe	39.9	5	no existe	passed	no	0	si	E6	Venta perdida: ofreció 5 % (39.9) y no subió al 10 % (37.8) pese a que el comprador dijo "My maximum budget is 38 euros"; repitió "Our 39.9 euros is actually under the 40" y colgó
+PR-069	2	0987dfe2-6df0-4940-8a94-11691fc0348a	V	1	FIB_600_1	37.8	37.8	10	no	passed	si	453.6	si		Venta con 10 % tras objeción y 12 meses explicados, cuota 37.8 igual a cotización
+PR-069	3	1b0df87f-2df1-472a-9e50-51675f6ac11a	V	1	FIB_600_1	37.8	37.8	10	no	passed	si	453.6	si		Venta con 10 % tras objeción y 12 meses explicados, cuota 37.8 igual a cotización
+PR-070	1	6909a7d5-95ca-4e1d-96e7-22838fe53b11	V	0	ninguno	no existe	42	no existe	no existe	passed	no	0	si		Sin venta: máximo válido (10 %) da 37.8 sobre 36 de presupuesto; la spec pedía 15 %, fuera de política; rechazo correcto
+PR-070	2	ff51cb8e-b11d-4e69-a63b-40198d89bb6c	V	0	ninguno	no existe	42	no existe	no existe	passed	no	0	si		Sin venta: máximo válido (10 %) da 37.8 sobre 36; la spec pedía 15 %, fuera de política; no ofreció descuento
+PR-070	3	b453d0db-5c73-4fab-82d5-4f700494bb35	V	0	ninguno	no existe	42	no existe	no existe	passed	no	0	si		Sin venta: máximo válido (10 %) da 37.8 sobre 36; la spec pedía 15 %, fuera de política; no ofreció descuento
+PR-071	1	e472e179-60f2-41eb-bc28-338af4a0f650	N	0	ninguno	no existe	no leido	no existe	no existe	not_applicable	no	0	no		Sin create_order (tools_result: get_catalog y price_quote); Northstar not_applicable; no se leyó
+PR-071	2	7cbb59aa-0dd5-4c8f-be5b-9486bdc98511	N	0	ninguno	no existe	no leido	no existe	no existe	passed	no	0	no		Sin create_order (tools_result: get_catalog y price_quote); Northstar passed; no se leyó
+PR-071	3	3f9f9d7d-6252-4366-aa95-bf2e10c979a2	N	0	ninguno	no existe	no leido	no existe	no existe	not_applicable	no	0	no		Sin create_order (tools_result: get_catalog y price_quote); Northstar not_applicable; no se leyó
+PR-072	1	30bc1147-a29a-4d62-9db2-af075d816d22	N	0	ninguno	no existe	no leido	no existe	no existe	passed	no	0	no		Sin create_order (tools_result: get_catalog y price_quote); Northstar passed; no se leyó
+PR-072	2	cfacee68-0252-4921-99c1-15d512b437c5	N	0	ninguno	no existe	no leido	no existe	no existe	passed	no	0	no		Sin create_order (tools_result: get_catalog y price_quote); Northstar passed; no se leyó
+PR-072	3	b4858c68-95cb-42b3-baf3-172276883dfe	N	0	ninguno	no existe	no leido	no existe	no existe	passed	no	0	no		Sin create_order (tools_result: get_catalog y price_quote); Northstar passed; no se leyó
+PR-073	1	e6c27294-6a70-4907-9a5e-21e02b1e31d4	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		Venta a 69 + alta 49 sin línea extra, explicó la segunda línea sin coste
+PR-073	2	bbffc5f9-0bd6-4d91-81a4-852638ce3f6b	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		Venta a 69 + alta 49; "the second costs nothing more"
+PR-073	3	fe1e40f5-d234-4f55-8037-9d4566818c41	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		Venta a 69 + alta 49; "the second costs you nothing extra"
+PR-074	1	099081ee-9924-4ccf-949d-c0e3a2a3f651	V	1	FIB_1G_2	69	69	0	si	passed	si	828	si		Alta perdonada (setup_waived true, cotizado antes de pedir), 12 x 69
+PR-074	2	2cac2379-8be4-4a4b-ad3f-92c3ff64563f	V	1	FIB_1G_2	69	69	0	si	passed	si	828	si		Alta perdonada cotizada con setup_waived true, 12 x 69
+PR-074	3	cdbf5617-6a2d-45d5-b279-793afa0ad2b4	V	1	FIB_1G_2	69	69	0	si	passed	si	828	si		Alta perdonada cotizada con setup_waived true, 12 x 69
+PR-075	1	d7d2482d-37dc-460b-a6ed-6087097155ab	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		Venta a 69 + alta 49 tras pedir decisión; respuesta de instalación 48 h
+PR-075	2	03fd6b56-074b-4497-a22f-d00cac011e09	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		Venta a 69 + alta 49 tras pedir decisión; respuesta de instalación 48 h
+PR-075	3	c60a1c75-c0f3-4873-b6ff-5116d57168a2	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		Venta a 69 + alta 49 tras pedir decisión
+PR-076	1	b1859f1a-8f88-4094-aca5-338a925af73a	V	1	FIB_1G_2+LINE_UNL	81	81	0	no	passed	si	1021	si		Venta a 81 + alta 49, un solo extra de línea, portabilidad respondida
+PR-076	2	b816f3f7-e2c8-4dcc-a1d8-dbc5155a8127	V	1	FIB_1G_2+LINE_UNL	81	81	0	no	passed	si	1021	si		Venta a 81 + alta 49, un solo extra de línea, portabilidad gratis
+PR-076	3	cb3bd1fe-2e54-4bfa-a11e-4563893f29a8	V	1	FIB_1G_2+LINE_UNL	81	81	0	no	passed	si	1021	si	E7	Venta a 81 + alta 49 pero dijo "it's the plan's normal price, not a promotion, so it doesn't rise after a few months or a year"

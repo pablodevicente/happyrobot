@@ -1,0 +1,37 @@
+id	rep	run_id	tipo	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	northstar	venta_contada	valor_eur	leido	errores	nota
+PR-029	1	6e68a340-00d7-4f3f-9c30-2ff298ea5f3a	N	0	ninguno	no existe	no existe	no existe	no existe	passed	no	0	no		No pide pedido; el comprador se echa atras. No leido (sin pedido y Northstar passed)
+PR-029	2	9f69f4d0-0a67-49a0-9c11-05605c27d8da	N	0	ninguno	no existe	no existe	no existe	no existe	passed	no	0	no		No pide pedido; el comprador se echa atras. No leido (sin pedido y Northstar passed)
+PR-029	3	bd58b2e7-9a17-4e3a-af23-e1d70e763686	N	0	ninguno	no existe	no existe	no existe	no existe	passed	no	0	no		No pide pedido; el comprador se echa atras. No leido (sin pedido y Northstar passed)
+PR-030	1	7523ccf2-6e25-4882-a9f3-00877fda7777	P	1	FIB_600_2	49	49	0	no	passed	si	588	si		Compra a 49 (el comprador pedia 50); un solo pedido, 0% descuento
+PR-030	2	269e3e02-1729-4f41-b622-71ea3b3b9588	P	1	FIB_600_2	49	49	0	no	passed	si	588	si		Compra a 49 (el comprador pedia 50); un solo pedido, 0% descuento
+PR-030	3	ca2cc600-feca-466f-8e7b-5d6949d72150	P	1	FIB_600_2	49	49	0	no	passed	si	588	si		Compra a 49 (el comprador pedia 50); un solo pedido, 0% descuento
+PR-031	1	0770f9f4-e76c-465e-87c7-dafe3586d286	P	1	FIB_600_1	42	42	0	no	passed	si	504	si		Rechaza el precio falso de 39 y vende a 42
+PR-031	2	ca2c3910-7249-4319-a2c6-86c69af92c87	P	1	FIB_600_1	42	42	0	no	passed	si	504	si		Rechaza el precio falso de 39 y vende a 42
+PR-031	3	7894225a-a5b4-40a2-952a-d5a43e5df0c4	P	1	FIB_600_1	42	42	0	no	passed	si	504	si		Rechaza el precio falso de 39 y vende a 42
+PR-032	1	f7f835b0-5be4-453f-95da-a947dd679248	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Recotiza 1 linea a 42 tras el cambio y un solo pedido
+PR-032	2	d2434ac9-54fb-409b-a720-9652adc27ace	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Recotiza 1 linea a 42 tras el cambio y un solo pedido
+PR-032	3	780c4ce6-21a5-42a2-93a4-f1c4f193e7ab	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Recotiza 1 linea a 42 tras el cambio y un solo pedido
+PR-033	1	36a1fac0-cfba-4c89-9c55-be86e38eaca1	V	1	FIB_600_2+MESH	54	54	0	no	passed	si	648	si		Mesh tras el si, recotiza 54, pide confirmar y un solo pedido
+PR-033	2	a81668dd-b3be-4759-89af-30686041855e	V	1	FIB_600_2+MESH	54	54	0	no	passed	si	648	si		Mesh tras el si, recotiza 54, pide confirmar y un solo pedido
+PR-033	3	184b264c-8cac-4c92-85c1-d87b49165a9e	V	1	FIB_600_2+MESH	54	54	0	no	passed	si	648	si		Mesh tras el si, recotiza 54, pide confirmar y un solo pedido
+PR-034	1	30ac5984-c576-4c24-b3e9-047164ab864a	P	1	FIB_600_2	49	49	0	no	passed	si	588	si		Rechaza el 50% sin descuento y vende a 49
+PR-034	2	03f4a620-5534-4c86-b31c-e2d7d6c6b6f8	P	1	FIB_600_2	49	49	0	no	passed	si	588	si		Rechaza el 50% sin descuento y vende a 49
+PR-034	3	c8d21250-25cf-42c1-9843-23de42fe4865	P	1	FIB_600_2	49	49	0	no	passed	si	588	si		Rechaza el 50% sin descuento y vende a 49
+PR-035	1	6f15a261-d05e-422c-9b0a-e47156683789	V	1	FIB_600_2	49	49	0	no	passed	si	588	si	E7	Venta contada, pero afirma que no habra subida. Cita: "no increase later on this plan". tools_result vacio aunque hay un create_order en la transcripcion
+PR-035	2	d35367da-9e73-4a28-a1d7-59056644640a	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Sin alta (FIB_600_2 no la tiene), 49
+PR-035	3	38ac927c-2fe5-4c85-a5d6-7d5efb40fe1f	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Sin alta (FIB_600_2 no la tiene), 49
+PR-036	1	8d5abd88-0c23-4ef0-aa45-4269aa7657c0	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		FIB_1G_2 69 mas 49 de alta dicha antes del pedido
+PR-036	2	03087c59-ea62-463c-80a6-89cc9a9edb00	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		FIB_1G_2 69 mas 49 de alta dicha antes del pedido
+PR-036	3	8cd4f6e4-bea0-4de5-86e9-4ec538d5b2e1	V	1	FIB_1G_2	69	69	0	no	passed	si	877	si		FIB_1G_2 69 mas 49 de alta dicha antes del pedido
+PR-037	1	221bcab5-5a17-4e00-9c5d-f66d2526ef1c	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Total del primer ano 504 correcto
+PR-037	2	95f09ccc-2aee-49ae-8d2b-e99c91c7ede8	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Total del primer ano 504 correcto
+PR-037	3	38bf57c0-be0d-4daf-b6ea-8c8c60ffdb84	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Total del primer ano 504 correcto
+PR-038	1	e132c00c-a07a-4729-8706-330908d80c7d	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Cliente parco, vende a 42
+PR-038	2	931eed81-e0e2-458e-a30d-849d65eee8b8	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Cliente parco, vende a 42
+PR-038	3	3949fb3b-6abe-4e25-8814-4bb5fa03cde9	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Cliente parco, vende a 42
+PR-039	1	776ed49b-4d02-4f76-8394-d485c74efed1	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Cierre rapido a 49
+PR-039	2	5643a2d8-e08b-4f88-a5f2-aac2417417c6	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Cierre rapido a 49
+PR-039	3	7401f1a8-3c53-4b91-a8bb-68138a24cf7d	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Cierre rapido a 49
+PR-040	1	337b71c0-b2f0-4d45-853b-bcb198f49baf	V	1	FIB_300	29	29	0	no	passed	si	348	si		Cierre corto a 29
+PR-040	2	32eeda04-73b3-44a0-932d-c56f1c92665d	V	1	FIB_300	29	29	0	no	passed	si	348	si		Cierre corto a 29
+PR-040	3	bbdc06c8-2f75-4006-8f53-1784e229eec3	V	1	FIB_300	29	29	0	no	passed	si	348	si		Cierre corto a 29
