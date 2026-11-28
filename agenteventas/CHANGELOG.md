@@ -8,6 +8,12 @@ evidence: v2 regressions P-003 (mesh upsold over a 72 EUR budget), P-020 (55 EUR
 change:   descriptions of get_catalog (ask needs and budget first, cheapest plan that fits, no extras over budget, say honestly when a detail is not in the catalog) and price_quote (smallest discount step 5/10/15 that fits a concrete price objection, explain the 12-month commitment, cheaper plan if commitment refused), on branch coach-v3-budget forked from v2
 result:   public set 21 -> 17 sales, 12,706 -> 10,981 EUR, over 2 runs per test. Improved P-020 (0 -> 2), P-001, P-003. Regressions P-006, P-010, P-011, P-004, P-009, P-017 (three orders on a conditional yes). Worse than v2 and far below the deployed prompt rewrite (v3), so the branch is left unmerged.
 
+## v5 · 11:42 · deployed
+made by:  coach
+evidence: 36 new private buyers written in the public template (mediciones/matriz-tests-privados.md), one pass against v3: 26 of 36. In 4 of them (PR-077, 078, 086, 087) the agent ordered a plan with fewer mobile lines than the buyer needed while telling the buyer it had enough, e.g. FIB_1G_2 + LINE_UNL sold as "four unlimited lines". The public set cannot show this. Also: two different prices in one call (PR-066), one English reply to a Spanish speaker (PR-097), "call me later" ended without a spoken callback (PR-096).
+change:   prompt on branch coach-v5-line-count: lines included in each plan stated explicitly, each line extra adds exactly one line and can be used once, count before quoting; new table rows for 2 lines without fiber, 300 Mb + 2 lines, 600 Mb + 4 lines and 1 Gb + 5 lines; one total monthly price per quote; reply in the language of the customer's last message; spoken callback then goodbye.
+result:   private set 26 -> 32 of 36, 13,314 -> 18,622 EUR of 19,800 (1 run per test); all five line-count tests pass. Public set on the branch, 20 tests x 2: 28 counted sales of 40 and 17,498 EUR, i.e. 8,749 EUR per pass against 7,537 for v3 (3 runs per test). No regressions on the public set; still 0: P-002, P-010, P-011, P-013. No discount given, no order without a clear yes. PR #6 coach-v5-line-count -> development-branch, merged commit 6849ce2, deployment 01a221be-df59 on development.
+
 ## v4 · 11:32 · deployed
 made by:  coach
 evidence: v3 round 3 losses read in the transcripts: P-003b quoted a WiFi mesh nobody asked for and went over budget (74 against 72); P-011 agent conceded "no clear price advantage" against a provider one euro cheaper; P-008 and P-010 agent said it had no ping or upload figure and the buyer left.
