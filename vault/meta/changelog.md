@@ -17,3 +17,4 @@
 - 2026-11-28: primera pasada de los 36 tests privados nuevos contra la v3 (agenteventas/mediciones/tests-privados-v3-run1.tsv) y cinco compradores reescritos. Prueba: 36 ejecuciones, 26 cumplen la aserción.
 - 2026-11-28: v5 del agente (conteo exacto de líneas) fusionada y desplegada en development. Prueba: tests privados nuevos 32 de 36 (agenteventas/mediciones/tests-privados-v3-run2.tsv) y públicos 20 por 2 en la rama: 28 ventas contadas de 40, 17.498 EUR.
 - 2026-11-28: v6 del agente desplegada en development: modelo claude-haiku-5-5 con el prompt de la v5. Prueba: públicos 20 por 2, 27 ventas contadas y 16.919 EUR; privados nuevos 36 por 2, 68 de 72; privados originales 61 de 64 (agenteventas/mediciones/tests-privados-v1-run-haiku.tsv).
+- 2026-11-28: v7 del agente desplegada como línea base del equipo (Haiku 5.5 con cuatro retoques de prompt). Prueba: pendiente; públicos 20 por 3 y privados 36 por 2 en marcha.

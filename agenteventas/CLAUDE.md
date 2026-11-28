@@ -30,6 +30,21 @@ diagnostica, cambia una cosa, compara, despliega o descarta, y lo anota.
 - La rama `zz-scorer-public-...` es de la organización del hackathon. No se
   toca.
 
+## Línea base del equipo (2026-11-28, 12:27)
+
+- Desplegado en `development`: v7, modelo `claude-haiku-5-5` (commit de merge
+  `01a221e7-f0ca-7db1-b236-b25aa51eabe7`). Toda rama nueva sale de
+  `development-branch`.
+- Modelo anterior: `gpt-5.6-luna`. Alternativa medida y válida:
+  `gpt-6.1-terra`. `gpt-6.1-sol` sin razonamiento no responde en los tests.
+- Tests privados: rama `tests-privados` (100 tests). Para medir un candidato
+  con ellos, se crea una rama desde `tests-privados` y se rebasa sobre la rama
+  del candidato; no se rebasa `tests-privados` misma.
+- El recuento estricto del coach reproduce el marcador oficial con 70 EUR de
+  margen (pasadas de las 10:30 y 10:45).
+- Una pasada suelta de los 20 públicos oscila unos 1.000 EUR: un cambio solo
+  se da por bueno con tres pasadas.
+
 ## Qué se puede cambiar
 
 - Sí: el prompt, el mensaje inicial, las descripciones de las tres
