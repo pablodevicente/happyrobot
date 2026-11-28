@@ -30,11 +30,11 @@ diagnostica, cambia una cosa, compara, despliega o descarta, y lo anota.
 - La rama `zz-scorer-public-...` es de la organización del hackathon. No se
   toca.
 
-## Línea base del equipo (2026-11-28, 14:42)
+## Línea base del equipo (2026-11-28, 15:54)
 
-- Desplegado en `development`: v15, modelo `claude-haiku-5-5` (commit de merge
-  `01a22268-52cb-71ba-8196-c2c905139c1d`, PR #13). Toda rama nueva sale de
-  `development-branch`.
+- Desplegado en `development` en el cierre de las 16:00: v19, modelo
+  `claude-haiku-5-5` (commit `01a222a5-c298-7b24-9a0f-9254d0edd27d`, igual que
+  `development-branch`).
 - Modelo anterior: `gpt-5.6-luna`. Alternativa medida y válida:
   `gpt-6.1-terra`. `gpt-6.1-sol` sin razonamiento no responde en los tests.
 - Tests: 160 en total (20 públicos de la mañana, 20 compradores oficiales de las 13:45 recreados como S-001 a S-020 y 120 privados, PR-001 a PR-120). Toda
