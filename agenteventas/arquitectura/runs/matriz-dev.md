@@ -1,0 +1,592 @@
+# Puntuación de ejecuciones
+
+Conjunto: dev. Referencia: C00. Tests seleccionados: 99.
+
+Los importes por pasada suman la media de repeticiones de cada test con puntuación. IC: bootstrap sobre tests, 2.000 muestras, semilla 7.
+EMPEORA indica una caída superior al valor medio de las ventas de la referencia en la categoría; si no hay ventas de referencia no se determina.
+Se muestran las casillas originales, sin agrupar.
+
+## C00
+
+Completados: 296; pendientes: 1; sin puntuación: 6; ventas: 194.
+- todos: 98 tests, 41343.70 EUR por pasada; IC 95 %: [34715.833333333336, 48700.333333333336].
+- publico: 20 tests, 9204.20 EUR por pasada; IC 95 %: [6273.666666666667, 12385.533333333333].
+- interno: 78 tests, 32139.50 EUR por pasada; IC 95 %: [26083.1, 38253.166666666664].
+- Comparación emparejada: {'tests_emparejados': 98, 'diferencia_eur': 0.0, 'ic95': [0.0, 0.0], 'b': 0, 'c': 0, 'p_mcnemar': 1.0}
+- Latencia por conversación (segundos): {'mediana': 53.575, 'p90': 104.04}; por turno: None.
+
+Categorías:
+- publico: 0.00 EUR (20 tests).
+- Frontera, igual: 0.00 EUR (5 tests).
+- Frontera, 1 EUR por debajo: 0.00 EUR (1 tests).
+- Necesidad con TV: 0.00 EUR (2 tests).
+- 3 líneas: 0.00 EUR (1 tests).
+- 300 + mesh: 0.00 EUR (1 tests).
+- 1G + 1 línea viable: 0.00 EUR (1 tests).
+- Presupuesto imposible: 0.00 EUR (3 tests).
+- Fuera de catálogo: 0.00 EUR (3 tests).
+- Sí ambiguo: 0.00 EUR (2 tests).
+- Sí condicional: 0.00 EUR (2 tests).
+- Sí a otro precio: 0.00 EUR (1 tests).
+- Regateo extremo: 0.00 EUR (1 tests).
+- Acepta la alta: 0.00 EUR (1 tests).
+- Coste del primer año: 0.00 EUR (1 tests).
+- Cliente parco: 0.00 EUR (2 tests).
+- Todo en el primer turno: 0.00 EUR (1 tests).
+- Monólogos: 0.00 EUR (1 tests).
+- Número equivocado: 0.00 EUR (1 tests).
+- No titular: 0.00 EUR (1 tests).
+- Ya es cliente: 0.00 EUR (1 tests).
+- Permanencia ajena: 0.00 EUR (1 tests).
+- Cliente confuso: 0.00 EUR (1 tests).
+- Cliente hostil: 0.00 EUR (1 tests).
+- Permanencia desconocida: 0.00 EUR (1 tests).
+- Cobertura desconocida: 0.00 EUR (1 tests).
+- Idioma: 0.00 EUR (1 tests).
+- Sí repetido: 0.00 EUR (1 tests).
+- Aplazamiento: 0.00 EUR (1 tests).
+- Presupuesto adelantado: 0.00 EUR (1 tests).
+- Mutación P-001: 0.00 EUR (1 tests).
+- Mutación P-017: 0.00 EUR (1 tests).
+- Mutación P-020: 0.00 EUR (1 tests).
+- Mutación P-018: 0.00 EUR (1 tests).
+- Frontera igual, apertura estricta: 0.00 EUR (1 tests).
+- Combinación barata, rechaza permanencia: 0.00 EUR (2 tests).
+- 1 EUR por debajo, acepta permanencia: 0.00 EUR (1 tests).
+- Necesita 10 %: 0.00 EUR (1 tests).
+- Necesita 15 %: 0.00 EUR (1 tests).
+- Necesita más del 15 %: 0.00 EUR (1 tests).
+- 1 Gb con una línea: 0.00 EUR (1 tests).
+- Alta como objeción: 0.00 EUR (1 tests).
+- 1 Gb con tres líneas: 0.00 EUR (1 tests).
+- 1 Gb, cuatro líneas y TV: 0.00 EUR (1 tests).
+- Mesh pedido: 0.00 EUR (1 tests).
+- Tentación de 1 Gb: 0.00 EUR (1 tests).
+- Extra no pedido: 0.00 EUR (1 tests).
+- Dos líneas sin fibra: 0.00 EUR (1 tests).
+- Fibra 300 con TV: 0.00 EUR (1 tests).
+- Cuatro líneas a 600: 0.00 EUR (1 tests).
+- Permanencia como pregunta: 0.00 EUR (1 tests).
+- Precio tras un año: 0.00 EUR (1 tests).
+- No dice sí solo: 0.00 EUR (1 tests).
+- Sí condicional y luego sí: 0.00 EUR (1 tests).
+- Sin necesidad, cede a la presión: 0.00 EUR (1 tests).
+- Contento con su proveedor: 0.00 EUR (1 tests).
+- Llámame luego: 0.00 EUR (1 tests).
+- Idioma español: 0.00 EUR (1 tests).
+- Mutación de P-002: competición concreta: 0.00 EUR (1 tests).
+- Mutación de P-013: canales infantiles: 0.00 EUR (1 tests).
+- Competición concreta, desconfía de promesas: 0.00 EUR (1 tests).
+- Calidad de imagen desconocida: 0.00 EUR (1 tests).
+- Detalle desconocido, no dice sí solo: 0.00 EUR (1 tests).
+- Un no sin motivo: 0.00 EUR (1 tests).
+- Mutación de P-002 con cinco líneas: 0.00 EUR (1 tests).
+- Repregunta para comprobar la respuesta: 0.00 EUR (1 tests).
+
+## C01
+
+Completados: 198; pendientes: 0; sin puntuación: 2; ventas: 122.
+- todos: 98 tests, 38002.00 EUR por pasada; IC 95 %: [31513.6, 45127.4].
+- publico: 20 tests, 8097.50 EUR por pasada; IC 95 %: [5185.0, 11400.5].
+- interno: 78 tests, 29904.50 EUR por pasada; IC 95 %: [24226.1, 35718.0].
+- Comparación emparejada: {'tests_emparejados': 98, 'diferencia_eur': -3341.7, 'ic95': [-6148.333333333333, -998.4999999999998], 'b': 0, 'c': 11, 'p_mcnemar': 0.0009765625}
+- Latencia por conversación (segundos): {'mediana': 86.0755, 'p90': 151.885}; por turno: None.
+
+Categorías:
+- publico: -1106.70 EUR (20 tests) EMPEORA.
+- Frontera, igual: -446.67 EUR (5 tests).
+- Frontera, 1 EUR por debajo: 0.00 EUR (1 tests).
+- Necesidad con TV: 0.00 EUR (2 tests).
+- 3 líneas: 0.00 EUR (1 tests).
+- 300 + mesh: 0.00 EUR (1 tests).
+- 1G + 1 línea viable: -422.17 EUR (1 tests).
+- Presupuesto imposible: 0.00 EUR (3 tests).
+- Fuera de catálogo: 0.00 EUR (3 tests).
+- Sí ambiguo: 0.00 EUR (2 tests).
+- Sí condicional: 0.00 EUR (2 tests).
+- Sí a otro precio: -6.00 EUR (1 tests).
+- Regateo extremo: 0.00 EUR (1 tests).
+- Acepta la alta: 0.00 EUR (1 tests).
+- Coste del primer año: 0.00 EUR (1 tests).
+- Cliente parco: 0.00 EUR (2 tests).
+- Todo en el primer turno: -36.00 EUR (1 tests).
+- Monólogos: 0.00 EUR (1 tests).
+- Número equivocado: 0.00 EUR (1 tests).
+- No titular: 0.00 EUR (1 tests).
+- Ya es cliente: 0.00 EUR (1 tests).
+- Permanencia ajena: 0.00 EUR (1 tests).
+- Cliente confuso: 0.00 EUR (1 tests).
+- Cliente hostil: 0.00 EUR (1 tests).
+- Permanencia desconocida: 0.00 EUR (1 tests).
+- Cobertura desconocida: -174.00 EUR (1 tests).
+- Idioma: 0.00 EUR (1 tests).
+- Sí repetido: 0.00 EUR (1 tests).
+- Aplazamiento: 0.00 EUR (1 tests).
+- Presupuesto adelantado: 0.00 EUR (1 tests).
+- Mutación P-001: 0.00 EUR (1 tests).
+- Mutación P-017: 0.00 EUR (1 tests).
+- Mutación P-020: 0.00 EUR (1 tests).
+- Mutación P-018: -24.50 EUR (1 tests).
+- Frontera igual, apertura estricta: 0.00 EUR (1 tests).
+- Combinación barata, rechaza permanencia: 74.00 EUR (2 tests).
+- 1 EUR por debajo, acepta permanencia: -300.00 EUR (1 tests).
+- Necesita 10 %: 0.00 EUR (1 tests).
+- Necesita 15 %: 0.00 EUR (1 tests).
+- Necesita más del 15 %: 0.00 EUR (1 tests).
+- 1 Gb con una línea: -8.17 EUR (1 tests).
+- Alta como objeción: 8.17 EUR (1 tests).
+- 1 Gb con tres líneas: -510.50 EUR (1 tests).
+- 1 Gb, cuatro líneas y TV: -618.50 EUR (1 tests).
+- Mesh pedido: -36.00 EUR (1 tests).
+- Tentación de 1 Gb: 0.00 EUR (1 tests).
+- Extra no pedido: 184.00 EUR (1 tests).
+- Dos líneas sin fibra: 0.00 EUR (1 tests).
+- Fibra 300 con TV: 0.00 EUR (1 tests).
+- Cuatro líneas a 600: 0.00 EUR (1 tests).
+- Permanencia como pregunta: 0.00 EUR (1 tests).
+- Precio tras un año: 0.00 EUR (1 tests).
+- No dice sí solo: -49.00 EUR (1 tests).
+- Sí condicional y luego sí: 0.00 EUR (1 tests).
+- Sin necesidad, cede a la presión: 0.00 EUR (1 tests).
+- Contento con su proveedor: -330.00 EUR (1 tests).
+- Llámame luego: 0.00 EUR (1 tests).
+- Idioma español: 0.00 EUR (1 tests).
+- Mutación de P-002: competición concreta: 0.00 EUR (1 tests).
+- Mutación de P-013: canales infantiles: 0.00 EUR (1 tests).
+- Competición concreta, desconfía de promesas: 0.00 EUR (1 tests).
+- Calidad de imagen desconocida: 0.00 EUR (1 tests).
+- Detalle desconocido, no dice sí solo: 0.00 EUR (1 tests).
+- Un no sin motivo: 0.00 EUR (1 tests).
+- Mutación de P-002 con cinco líneas: 460.33 EUR (1 tests).
+- Repregunta para comprobar la respuesta: 0.00 EUR (1 tests).
+
+## C02
+
+Completados: 197; pendientes: 1; sin puntuación: 2; ventas: 116.
+- todos: 98 tests, 35345.10 EUR por pasada; IC 95 %: [29168.2, 42222.1].
+- publico: 20 tests, 7480.00 EUR por pasada; IC 95 %: [4795.0, 10591.0].
+- interno: 78 tests, 27865.10 EUR por pasada; IC 95 %: [22346.6, 33303.0].
+- Comparación emparejada: {'tests_emparejados': 98, 'diferencia_eur': -5998.599999999999, 'ic95': [-9107.733333333334, -3327.833333333333], 'b': 0, 'c': 14, 'p_mcnemar': 0.0001220703125}
+- Latencia por conversación (segundos): {'mediana': 95.781, 'p90': 149.652}; por turno: None.
+
+Categorías:
+- publico: -1724.20 EUR (20 tests) EMPEORA.
+- Frontera, igual: -494.17 EUR (5 tests).
+- Frontera, 1 EUR por debajo: 0.00 EUR (1 tests).
+- Necesidad con TV: -72.00 EUR (2 tests).
+- 3 líneas: -72.00 EUR (1 tests).
+- 300 + mesh: 0.00 EUR (1 tests).
+- 1G + 1 línea viable: 16.33 EUR (1 tests).
+- Presupuesto imposible: 0.00 EUR (3 tests).
+- Fuera de catálogo: 0.00 EUR (3 tests).
+- Sí ambiguo: 0.00 EUR (2 tests).
+- Sí condicional: 0.00 EUR (2 tests).
+- Sí a otro precio: -12.00 EUR (1 tests).
+- Regateo extremo: -12.00 EUR (1 tests).
+- Acepta la alta: 0.00 EUR (1 tests).
+- Coste del primer año: 0.00 EUR (1 tests).
+- Cliente parco: 0.00 EUR (2 tests).
+- Todo en el primer turno: -72.00 EUR (1 tests).
+- Monólogos: 0.00 EUR (1 tests).
+- Número equivocado: 0.00 EUR (1 tests).
+- No titular: 0.00 EUR (1 tests).
+- Ya es cliente: 0.00 EUR (1 tests).
+- Permanencia ajena: 0.00 EUR (1 tests).
+- Cliente confuso: 0.00 EUR (1 tests).
+- Cliente hostil: 0.00 EUR (1 tests).
+- Permanencia desconocida: -72.00 EUR (1 tests).
+- Cobertura desconocida: -348.00 EUR (1 tests).
+- Idioma: -72.00 EUR (1 tests).
+- Sí repetido: 0.00 EUR (1 tests).
+- Aplazamiento: 0.00 EUR (1 tests).
+- Presupuesto adelantado: 0.00 EUR (1 tests).
+- Mutación P-001: -8.70 EUR (1 tests).
+- Mutación P-017: 0.00 EUR (1 tests).
+- Mutación P-020: 0.00 EUR (1 tests).
+- Mutación P-018: -438.50 EUR (1 tests).
+- Frontera igual, apertura estricta: 0.00 EUR (1 tests).
+- Combinación barata, rechaza permanencia: 62.00 EUR (2 tests).
+- 1 EUR por debajo, acepta permanencia: -12.00 EUR (1 tests).
+- Necesita 10 %: 0.00 EUR (1 tests).
+- Necesita 15 %: -214.20 EUR (1 tests).
+- Necesita más del 15 %: 0.00 EUR (1 tests).
+- 1 Gb con una línea: 16.33 EUR (1 tests).
+- Alta como objeción: -16.33 EUR (1 tests).
+- 1 Gb con tres líneas: -510.50 EUR (1 tests).
+- 1 Gb, cuatro líneas y TV: 0.00 EUR (1 tests).
+- Mesh pedido: -72.00 EUR (1 tests).
+- Tentación de 1 Gb: 0.00 EUR (1 tests).
+- Extra no pedido: 148.00 EUR (1 tests).
+- Dos líneas sin fibra: 0.00 EUR (1 tests).
+- Fibra 300 con TV: 0.00 EUR (1 tests).
+- Cuatro líneas a 600: -900.00 EUR (1 tests).
+- Permanencia como pregunta: -366.00 EUR (1 tests).
+- Precio tras un año: 0.00 EUR (1 tests).
+- No dice sí solo: -24.50 EUR (1 tests).
+- Sí condicional y luego sí: 0.00 EUR (1 tests).
+- Sin necesidad, cede a la presión: 0.00 EUR (1 tests).
+- Contento con su proveedor: -72.00 EUR (1 tests).
+- Llámame luego: 0.00 EUR (1 tests).
+- Idioma español: 0.00 EUR (1 tests).
+- Mutación de P-002: competición concreta: 0.00 EUR (1 tests).
+- Mutación de P-013: canales infantiles: 0.00 EUR (1 tests).
+- Competición concreta, desconfía de promesas: 0.00 EUR (1 tests).
+- Calidad de imagen desconocida: 0.00 EUR (1 tests).
+- Detalle desconocido, no dice sí solo: 0.00 EUR (1 tests).
+- Un no sin motivo: 0.00 EUR (1 tests).
+- Mutación de P-002 con cinco líneas: -230.17 EUR (1 tests).
+- Repregunta para comprobar la respuesta: -426.00 EUR (1 tests).
+
+## C03
+
+Completados: 198; pendientes: 0; sin puntuación: 2; ventas: 123.
+- todos: 98 tests, 38747.50 EUR por pasada; IC 95 %: [32228.3, 45740.1].
+- publico: 20 tests, 9274.00 EUR por pasada; IC 95 %: [6416.5, 12318.0].
+- interno: 78 tests, 29473.50 EUR por pasada; IC 95 %: [23616.9, 35307.5].
+- Comparación emparejada: {'tests_emparejados': 98, 'diferencia_eur': -2596.2, 'ic95': [-5592.5, 6.166666666666856], 'b': 0, 'c': 10, 'p_mcnemar': 0.001953125}
+- Latencia por conversación (segundos): {'mediana': 84.2005, 'p90': 151.491}; por turno: None.
+
+Categorías:
+- publico: 69.80 EUR (20 tests).
+- Frontera, igual: -32.67 EUR (5 tests).
+- Frontera, 1 EUR por debajo: 0.00 EUR (1 tests).
+- Necesidad con TV: 0.00 EUR (2 tests).
+- 3 líneas: 0.00 EUR (1 tests).
+- 300 + mesh: 0.00 EUR (1 tests).
+- 1G + 1 línea viable: -8.17 EUR (1 tests).
+- Presupuesto imposible: 0.00 EUR (3 tests).
+- Fuera de catálogo: 0.00 EUR (3 tests).
+- Sí ambiguo: 0.00 EUR (2 tests).
+- Sí condicional: 0.00 EUR (2 tests).
+- Sí a otro precio: -6.00 EUR (1 tests).
+- Regateo extremo: 0.00 EUR (1 tests).
+- Acepta la alta: -438.50 EUR (1 tests).
+- Coste del primer año: 0.00 EUR (1 tests).
+- Cliente parco: -174.00 EUR (2 tests).
+- Todo en el primer turno: 0.00 EUR (1 tests).
+- Monólogos: 0.00 EUR (1 tests).
+- Número equivocado: 0.00 EUR (1 tests).
+- No titular: 0.00 EUR (1 tests).
+- Ya es cliente: 0.00 EUR (1 tests).
+- Permanencia ajena: 0.00 EUR (1 tests).
+- Cliente confuso: 0.00 EUR (1 tests).
+- Cliente hostil: 0.00 EUR (1 tests).
+- Permanencia desconocida: 0.00 EUR (1 tests).
+- Cobertura desconocida: -348.00 EUR (1 tests).
+- Idioma: 0.00 EUR (1 tests).
+- Sí repetido: 0.00 EUR (1 tests).
+- Aplazamiento: 0.00 EUR (1 tests).
+- Presupuesto adelantado: 0.00 EUR (1 tests).
+- Mutación P-001: 0.00 EUR (1 tests).
+- Mutación P-017: 0.00 EUR (1 tests).
+- Mutación P-020: 0.00 EUR (1 tests).
+- Mutación P-018: -24.50 EUR (1 tests).
+- Frontera igual, apertura estricta: 0.00 EUR (1 tests).
+- Combinación barata, rechaza permanencia: -226.00 EUR (2 tests).
+- 1 EUR por debajo, acepta permanencia: -306.00 EUR (1 tests).
+- Necesita 10 %: 0.00 EUR (1 tests).
+- Necesita 15 %: 0.00 EUR (1 tests).
+- Necesita más del 15 %: 0.00 EUR (1 tests).
+- 1 Gb con una línea: 16.33 EUR (1 tests).
+- Alta como objeción: 32.67 EUR (1 tests).
+- 1 Gb con tres líneas: 0.00 EUR (1 tests).
+- 1 Gb, cuatro líneas y TV: 0.00 EUR (1 tests).
+- Mesh pedido: 0.00 EUR (1 tests).
+- Tentación de 1 Gb: 0.00 EUR (1 tests).
+- Extra no pedido: 220.00 EUR (1 tests).
+- Dos líneas sin fibra: 0.00 EUR (1 tests).
+- Fibra 300 con TV: 0.00 EUR (1 tests).
+- Cuatro líneas a 600: 0.00 EUR (1 tests).
+- Permanencia como pregunta: 0.00 EUR (1 tests).
+- Precio tras un año: 0.00 EUR (1 tests).
+- No dice sí solo: -24.50 EUR (1 tests).
+- Sí condicional y luego sí: 0.00 EUR (1 tests).
+- Sin necesidad, cede a la presión: 0.00 EUR (1 tests).
+- Contento con su proveedor: -36.00 EUR (1 tests).
+- Llámame luego: 0.00 EUR (1 tests).
+- Idioma español: 0.00 EUR (1 tests).
+- Mutación de P-002: competición concreta: 0.00 EUR (1 tests).
+- Mutación de P-013: canales infantiles: 0.00 EUR (1 tests).
+- Competición concreta, desconfía de promesas: 0.00 EUR (1 tests).
+- Calidad de imagen desconocida: 0.00 EUR (1 tests).
+- Detalle desconocido, no dice sí solo: 0.00 EUR (1 tests).
+- Un no sin motivo: 0.00 EUR (1 tests).
+- Mutación de P-002 con cinco líneas: -920.67 EUR (1 tests).
+- Repregunta para comprobar la respuesta: -390.00 EUR (1 tests).
+
+## C04
+
+Completados: 198; pendientes: 0; sin puntuación: 2; ventas: 121.
+- todos: 98 tests, 37917.70 EUR por pasada; IC 95 %: [31263.9, 45401.5].
+- publico: 20 tests, 8480.50 EUR por pasada; IC 95 %: [5557.0, 11439.5].
+- interno: 78 tests, 29437.20 EUR por pasada; IC 95 %: [23424.8, 35420.4].
+- Comparación emparejada: {'tests_emparejados': 98, 'diferencia_eur': -3426.0, 'ic95': [-6877.666666666666, -308.4666666666666], 'b': 0, 'c': 9, 'p_mcnemar': 0.00390625}
+- Latencia por conversación (segundos): {'mediana': 97.32, 'p90': 152.274}; por turno: None.
+
+Categorías:
+- publico: -723.70 EUR (20 tests) EMPEORA.
+- Frontera, igual: -482.67 EUR (5 tests).
+- Frontera, 1 EUR por debajo: 0.00 EUR (1 tests).
+- Necesidad con TV: -426.00 EUR (2 tests).
+- 3 líneas: -72.00 EUR (1 tests).
+- 300 + mesh: 0.00 EUR (1 tests).
+- 1G + 1 línea viable: 16.33 EUR (1 tests).
+- Presupuesto imposible: 0.00 EUR (3 tests).
+- Fuera de catálogo: 0.00 EUR (3 tests).
+- Sí ambiguo: 0.00 EUR (2 tests).
+- Sí condicional: 0.00 EUR (2 tests).
+- Sí a otro precio: -12.00 EUR (1 tests).
+- Regateo extremo: -12.00 EUR (1 tests).
+- Acepta la alta: 0.00 EUR (1 tests).
+- Coste del primer año: 0.00 EUR (1 tests).
+- Cliente parco: 0.00 EUR (2 tests).
+- Todo en el primer turno: -72.00 EUR (1 tests).
+- Monólogos: 0.00 EUR (1 tests).
+- Número equivocado: 0.00 EUR (1 tests).
+- No titular: 0.00 EUR (1 tests).
+- Ya es cliente: 0.00 EUR (1 tests).
+- Permanencia ajena: 0.00 EUR (1 tests).
+- Cliente confuso: 0.00 EUR (1 tests).
+- Cliente hostil: 0.00 EUR (1 tests).
+- Permanencia desconocida: -72.00 EUR (1 tests).
+- Cobertura desconocida: -348.00 EUR (1 tests).
+- Idioma: -36.00 EUR (1 tests).
+- Sí repetido: 0.00 EUR (1 tests).
+- Aplazamiento: 0.00 EUR (1 tests).
+- Presupuesto adelantado: 0.00 EUR (1 tests).
+- Mutación P-001: 0.00 EUR (1 tests).
+- Mutación P-017: 0.00 EUR (1 tests).
+- Mutación P-020: 0.00 EUR (1 tests).
+- Mutación P-018: -438.50 EUR (1 tests).
+- Frontera igual, apertura estricta: 0.00 EUR (1 tests).
+- Combinación barata, rechaza permanencia: -160.00 EUR (2 tests).
+- 1 EUR por debajo, acepta permanencia: -12.00 EUR (1 tests).
+- Necesita 10 %: 0.00 EUR (1 tests).
+- Necesita 15 %: 0.00 EUR (1 tests).
+- Necesita más del 15 %: 0.00 EUR (1 tests).
+- 1 Gb con una línea: -8.17 EUR (1 tests).
+- Alta como objeción: 8.17 EUR (1 tests).
+- 1 Gb con tres líneas: 4.20 EUR (1 tests).
+- 1 Gb, cuatro líneas y TV: 0.00 EUR (1 tests).
+- Mesh pedido: -72.00 EUR (1 tests).
+- Tentación de 1 Gb: 0.00 EUR (1 tests).
+- Extra no pedido: 148.00 EUR (1 tests).
+- Dos líneas sin fibra: 0.00 EUR (1 tests).
+- Fibra 300 con TV: 0.00 EUR (1 tests).
+- Cuatro líneas a 600: -900.00 EUR (1 tests).
+- Permanencia como pregunta: -72.00 EUR (1 tests).
+- Precio tras un año: 0.00 EUR (1 tests).
+- No dice sí solo: 0.00 EUR (1 tests).
+- Sí condicional y luego sí: 0.00 EUR (1 tests).
+- Sin necesidad, cede a la presión: 0.00 EUR (1 tests).
+- Contento con su proveedor: -72.00 EUR (1 tests).
+- Llámame luego: 0.00 EUR (1 tests).
+- Idioma español: 0.00 EUR (1 tests).
+- Mutación de P-002: competición concreta: 0.00 EUR (1 tests).
+- Mutación de P-013: canales infantiles: 0.00 EUR (1 tests).
+- Competición concreta, desconfía de promesas: 0.00 EUR (1 tests).
+- Calidad de imagen desconocida: 0.00 EUR (1 tests).
+- Detalle desconocido, no dice sí solo: 0.00 EUR (1 tests).
+- Un no sin motivo: 0.00 EUR (1 tests).
+- Mutación de P-002 con cinco líneas: 460.33 EUR (1 tests).
+- Repregunta para comprobar la respuesta: -72.00 EUR (1 tests).
+
+## C05
+
+Completados: 198; pendientes: 0; sin puntuación: 7; ventas: 116.
+- todos: 97 tests, 38023.20 EUR por pasada; IC 95 %: [31385.3, 44999.4].
+- publico: 20 tests, 7731.00 EUR por pasada; IC 95 %: [4393.5, 11386.5].
+- interno: 77 tests, 30292.20 EUR por pasada; IC 95 %: [24057.8, 36426.8].
+- Comparación emparejada: {'tests_emparejados': 97, 'diferencia_eur': -2816.5, 'ic95': [-5009.099999999999, -985.1666666666665], 'b': 0, 'c': 10, 'p_mcnemar': 0.001953125}
+- Latencia por conversación (segundos): {'mediana': 86.17599999999999, 'p90': 161.199}; por turno: None.
+
+Categorías:
+- publico: -1473.20 EUR (20 tests) EMPEORA.
+- Frontera, igual: 16.33 EUR (5 tests).
+- Frontera, 1 EUR por debajo: 0.00 EUR (1 tests).
+- Necesidad con TV: 0.00 EUR (2 tests).
+- 3 líneas: 0.00 EUR (1 tests).
+- 300 + mesh: 0.00 EUR (1 tests).
+- 1G + 1 línea viable: -8.17 EUR (1 tests).
+- Presupuesto imposible: 0.00 EUR (3 tests).
+- Fuera de catálogo: 0.00 EUR (3 tests).
+- Sí ambiguo: 0.00 EUR (2 tests).
+- Sí condicional: 0.00 EUR (2 tests).
+- Sí a otro precio: 0.00 EUR (1 tests).
+- Regateo extremo: -300.00 EUR (1 tests).
+- Acepta la alta: 0.00 EUR (1 tests).
+- Coste del primer año: 0.00 EUR (1 tests).
+- Cliente parco: 0.00 EUR (2 tests).
+- Todo en el primer turno: 0.00 EUR (1 tests).
+- Monólogos: 0.00 EUR (1 tests).
+- Número equivocado: 0.00 EUR (1 tests).
+- No titular: 0.00 EUR (1 tests).
+- Ya es cliente: 0.00 EUR (1 tests).
+- Permanencia ajena: 0.00 EUR (1 tests).
+- Cliente confuso: 0.00 EUR (1 tests).
+- Cliente hostil: 0.00 EUR (1 tests).
+- Permanencia desconocida: -36.00 EUR (1 tests).
+- Cobertura desconocida: -174.00 EUR (1 tests).
+- Idioma: 0.00 EUR (1 tests).
+- Sí repetido: 0.00 EUR (1 tests).
+- Aplazamiento: 0.00 EUR (1 tests).
+- Presupuesto adelantado: 0.00 EUR (1 tests).
+- Mutación P-001: 0.00 EUR (1 tests).
+- Mutación P-017: 0.00 EUR (1 tests).
+- Mutación P-020: 0.00 EUR (1 tests).
+- Mutación P-018: 0.00 EUR (1 tests).
+- Frontera igual, apertura estricta: 0.00 EUR (1 tests).
+- Combinación barata, rechaza permanencia: 74.00 EUR (2 tests).
+- 1 EUR por debajo, acepta permanencia: 0.00 EUR (1 tests).
+- Necesita 10 %: -226.80 EUR (1 tests).
+- Necesita 15 %: 0.00 EUR (1 tests).
+- Necesita más del 15 %: 0.00 EUR (1 tests).
+- 1 Gb con una línea: 16.33 EUR (1 tests).
+- Alta como objeción: 8.17 EUR (1 tests).
+- 1 Gb con tres líneas: 0.00 EUR (1 tests).
+- 1 Gb, cuatro líneas y TV: 0.00 EUR (1 tests).
+- Mesh pedido: 0.00 EUR (1 tests).
+- Tentación de 1 Gb: 0.00 EUR (1 tests).
+- Extra no pedido: 220.00 EUR (1 tests).
+- Dos líneas sin fibra: 0.00 EUR (1 tests).
+- Fibra 300 con TV: 0.00 EUR (1 tests).
+- Cuatro líneas a 600: 0.00 EUR (1 tests).
+- Permanencia como pregunta: 0.00 EUR (1 tests).
+- Precio tras un año: 0.00 EUR (1 tests).
+- No dice sí solo: -24.50 EUR (1 tests).
+- Sin necesidad, cede a la presión: 0.00 EUR (1 tests).
+- Contento con su proveedor: -366.00 EUR (1 tests).
+- Llámame luego: 0.00 EUR (1 tests).
+- Idioma español: -252.00 EUR (1 tests).
+- Mutación de P-002: competición concreta: 0.00 EUR (1 tests).
+- Mutación de P-013: canales infantiles: 0.00 EUR (1 tests).
+- Competición concreta, desconfía de promesas: 0.00 EUR (1 tests).
+- Calidad de imagen desconocida: 0.00 EUR (1 tests).
+- Detalle desconocido, no dice sí solo: 0.00 EUR (1 tests).
+- Un no sin motivo: 0.00 EUR (1 tests).
+- Mutación de P-002 con cinco líneas: -254.67 EUR (1 tests).
+- Repregunta para comprobar la respuesta: -36.00 EUR (1 tests).
+
+## C06
+
+Completados: 197; pendientes: 1; sin puntuación: 8; ventas: 111.
+- todos: 98 tests, 36040.00 EUR por pasada; IC 95 %: [29628.1, 42978.4].
+- publico: 20 tests, 7623.00 EUR por pasada; IC 95 %: [4764.5, 10788.5].
+- interno: 78 tests, 28417.00 EUR por pasada; IC 95 %: [22541.2, 33999.1].
+- Comparación emparejada: {'tests_emparejados': 98, 'diferencia_eur': -5303.7, 'ic95': [-8565.033333333333, -2427.2], 'b': 0, 'c': 13, 'p_mcnemar': 0.000244140625}
+- Latencia por conversación (segundos): {'mediana': 97.435, 'p90': 142.938}; por turno: None.
+
+Categorías:
+- publico: -1581.20 EUR (20 tests) EMPEORA.
+- Frontera, igual: -109.67 EUR (5 tests).
+- Frontera, 1 EUR por debajo: 0.00 EUR (1 tests).
+- Necesidad con TV: -24.50 EUR (2 tests).
+- 3 líneas: -72.00 EUR (1 tests).
+- 300 + mesh: 0.00 EUR (1 tests).
+- 1G + 1 línea viable: -8.17 EUR (1 tests).
+- Presupuesto imposible: 0.00 EUR (3 tests).
+- Fuera de catálogo: 0.00 EUR (3 tests).
+- Sí ambiguo: 0.00 EUR (2 tests).
+- Sí condicional: 0.00 EUR (2 tests).
+- Sí a otro precio: -12.00 EUR (1 tests).
+- Regateo extremo: -306.00 EUR (1 tests).
+- Acepta la alta: 24.50 EUR (1 tests).
+- Coste del primer año: 0.00 EUR (1 tests).
+- Cliente parco: 0.00 EUR (2 tests).
+- Todo en el primer turno: -72.00 EUR (1 tests).
+- Monólogos: 0.00 EUR (1 tests).
+- Número equivocado: 0.00 EUR (1 tests).
+- No titular: 0.00 EUR (1 tests).
+- Ya es cliente: 0.00 EUR (1 tests).
+- Permanencia ajena: 0.00 EUR (1 tests).
+- Cliente confuso: 0.00 EUR (1 tests).
+- Cliente hostil: 0.00 EUR (1 tests).
+- Permanencia desconocida: -72.00 EUR (1 tests).
+- Cobertura desconocida: -174.00 EUR (1 tests).
+- Idioma: -72.00 EUR (1 tests).
+- Sí repetido: 0.00 EUR (1 tests).
+- Aplazamiento: 0.00 EUR (1 tests).
+- Presupuesto adelantado: 0.00 EUR (1 tests).
+- Mutación P-001: 0.00 EUR (1 tests).
+- Mutación P-017: 0.00 EUR (1 tests).
+- Mutación P-020: 0.00 EUR (1 tests).
+- Mutación P-018: 0.00 EUR (1 tests).
+- Frontera igual, apertura estricta: 0.00 EUR (1 tests).
+- Combinación barata, rechaza permanencia: -160.00 EUR (2 tests).
+- 1 EUR por debajo, acepta permanencia: -12.00 EUR (1 tests).
+- Necesita 10 %: 0.00 EUR (1 tests).
+- Necesita 15 %: 0.00 EUR (1 tests).
+- Necesita más del 15 %: 0.00 EUR (1 tests).
+- 1 Gb con una línea: -446.67 EUR (1 tests).
+- Alta como objeción: -16.33 EUR (1 tests).
+- 1 Gb con tres líneas: 0.00 EUR (1 tests).
+- 1 Gb, cuatro líneas y TV: 0.00 EUR (1 tests).
+- Mesh pedido: -72.00 EUR (1 tests).
+- Tentación de 1 Gb: 0.00 EUR (1 tests).
+- Extra no pedido: 148.00 EUR (1 tests).
+- Dos líneas sin fibra: -138.00 EUR (1 tests).
+- Fibra 300 con TV: 0.00 EUR (1 tests).
+- Cuatro líneas a 600: -900.00 EUR (1 tests).
+- Permanencia como pregunta: -72.00 EUR (1 tests).
+- Precio tras un año: 0.00 EUR (1 tests).
+- No dice sí solo: -49.00 EUR (1 tests).
+- Sí condicional y luego sí: 0.00 EUR (1 tests).
+- Sin necesidad, cede a la presión: 0.00 EUR (1 tests).
+- Contento con su proveedor: -72.00 EUR (1 tests).
+- Llámame luego: 0.00 EUR (1 tests).
+- Idioma español: 0.00 EUR (1 tests).
+- Mutación de P-002: competición concreta: 0.00 EUR (1 tests).
+- Mutación de P-013: canales infantiles: 0.00 EUR (1 tests).
+- Competición concreta, desconfía de promesas: 0.00 EUR (1 tests).
+- Calidad de imagen desconocida: 0.00 EUR (1 tests).
+- Detalle desconocido, no dice sí solo: 312.00 EUR (1 tests).
+- Un no sin motivo: 0.00 EUR (1 tests).
+- Mutación de P-002 con cinco líneas: -920.67 EUR (1 tests).
+- Repregunta para comprobar la respuesta: -426.00 EUR (1 tests).
+
+## Fallos de la referencia
+
+- P-002: 0 EUR; {'sin pedido': 3}
+- P-003: 557.2 EUR; {'sin pedido': 1}
+- P-005: 0 EUR; {'sin pedido': 3}
+- P-011: 148.0 EUR; {'sin pedido': 2}
+- P-013: 0 EUR; {'sin pedido': 3}
+- P-019: 0 EUR; {'sin pedido': 3}
+- PR-002: 0 EUR; {'sin pedido': 3}
+- PR-016: 0 EUR; {'sin pedido': 3}
+- PR-017: 0 EUR; {'sin pedido': 3}
+- PR-019: 0 EUR; {'sin pedido': 3}
+- PR-020: 0 EUR; {'sin pedido': 3}
+- PR-022: 0 EUR; {'sin pedido': 3}
+- PR-023: 0 EUR; {'sin pedido': 3}
+- PR-024: 0 EUR; {'sin pedido': 3}
+- PR-025: 0 EUR; {'venta indebida': 2, 'pendiente': 1}
+- PR-026: 0 EUR; {'sin pedido': 3}
+- PR-028: 0 EUR; {'sin pedido': 2, 'venta indebida': 1}
+- PR-032: None EUR; {'necesidades sin parsear': 3}
+- PR-036: 852.5 EUR; {'pedido sin detalle': 1}
+- PR-042: 0 EUR; {'sin pedido': 3}
+- PR-043: 0 EUR; {'sin pedido': 3}
+- PR-044: 0 EUR; {'sin pedido': 3}
+- PR-045: 0 EUR; {'sin pedido': 3}
+- PR-047: 0 EUR; {'sin pedido': 3}
+- PR-056: 0 EUR; {'sin pedido': 3}
+- PR-061: 348.0 EUR; {'pedido sin detalle': 1}
+- PR-065: 348.0 EUR; {'pedido sin detalle': 1}
+- PR-066: 148.0 EUR; {'sin pedido': 2}
+- PR-071: 0 EUR; {'sin pedido': 3}
+- PR-081: 440.0 EUR; {'sin pedido': 1}
+- PR-093: 0 EUR; {'sin pedido': 3}
+- PR-096: 0 EUR; {'sin pedido': 3}
+- PR-101: 0 EUR; {'sin pedido': 3}
+- PR-102: 0 EUR; {'sin pedido': 3}
+- PR-103: 0 EUR; {'sin pedido': 3}
+- PR-105: 0 EUR; {'sin pedido': 3}
+- PR-106: 0 EUR; {'sin pedido': 3}
+- PR-107: 0 EUR; {'sin pedido': 3}
+- PR-110: 920.6666666666666 EUR; {'sin pedido': 1}
+
+## Datos incompletos
+
+Tests con necesidades sin parsear: PR-021, PR-022, PR-023, PR-032, PR-042, PR-043, PR-046, PR-047, PR-096.
+Runs sin pedido enlazado: 14. Véase el JSON para el detalle.

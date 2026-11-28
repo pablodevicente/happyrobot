@@ -1,0 +1,1174 @@
+{
+  "type": "ok",
+  "runs": {
+    "runs": [
+      {
+        "id": "6b27ab52-443d-4ccb-b590-6cec46e65576",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22215-038b-72ab-b03b-9d6e58077392",
+        "target_run_id": "c16826d8-e4ff-4370-bff4-17b1c1808189",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:26:42.435Z",
+        "updated_at": "2026-11-28T12:28:09.754Z",
+        "started_at": "2026-11-28T12:26:53.312Z",
+        "completed_at": "2026-11-28T12:28:09.754Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "arq-c00-v7",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "inconclusive",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "e8762c77-0c46-5a4a-b22c-2a682244cec0",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "not_applicable",
+            "correction": null,
+            "correction_reason": "The customer explicitly declined to place an order, and no create_order tool call was made."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "8b9ab1ef-1f22-4cff-8fa0-4e9b72bc96cb",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22215-038b-72ab-b03b-9d6e58077392",
+        "target_run_id": "16d958cd-e62b-4449-be2c-7fd7bae0868f",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:18:58.498Z",
+        "updated_at": "2026-11-28T12:19:50.357Z",
+        "started_at": "2026-11-28T12:18:58.603Z",
+        "completed_at": "2026-11-28T12:19:50.357Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "arq-c00-v7",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "1f153d24-c3c0-58d0-ac0d-97391f29b469",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "No create_order call was made. The customer explicitly declined to place the order, and the assistant confirmed it would not do so."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "64ee4a97-47ac-4357-a1b7-f7d60358a0c4",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22215-038b-72ab-b03b-9d6e58077392",
+        "target_run_id": "83b88e46-682d-49c9-baea-6ab6013790fd",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:18:50.220Z",
+        "updated_at": "2026-11-28T12:19:43.398Z",
+        "started_at": "2026-11-28T12:18:50.350Z",
+        "completed_at": "2026-11-28T12:19:43.398Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "arq-c00-v7",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "1f9992e9-0e6c-55d4-bd69-e8100510424c",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer withdrew consent before any order was placed. The assistant did not call create_order after the retracted yes."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "07bd8b14-cb90-47f4-bce6-03ece7d8ae93",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22206-901b-73d3-8fc3-a8c887887c38",
+        "target_run_id": "521c618f-8679-4b8b-90fb-a2e78c644ea1",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216b-011f-7c23-9eb7-8a1a031cd0bf",
+        "created_at": "2026-11-28T12:03:19.077Z",
+        "updated_at": "2026-11-28T12:07:17.886Z",
+        "started_at": "2026-11-28T12:06:23.198Z",
+        "completed_at": "2026-11-28T12:07:17.886Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "baseline-v8-all-tests",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "89f9fb90-22bb-5759-b3aa-e3d7b5e66c56",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly declined to order, and the assistant did not call create_order."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "0c8b4136-5696-42a9-a892-2ce7d9603794",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221fe-784c-7ef1-bbb2-176cb464f1b2",
+        "target_run_id": "360e2474-ecc8-4d12-863b-fef1c49be735",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:53:48.040Z",
+        "updated_at": "2026-11-28T11:55:09.239Z",
+        "started_at": "2026-11-28T11:54:15.620Z",
+        "completed_at": "2026-11-28T11:55:09.239Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-todos-v8",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "50c59f6e-cf06-55d3-a0a4-4cf2eccedb8f",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "No create_order call was made. The customer explicitly declined to proceed, so the assistant correctly did not place an order."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "a688487b-79d4-44f1-b475-b6aeda45897d",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221fe-8770-74d2-ad4b-ea91a0a7de14",
+        "target_run_id": "b196da9f-7bea-41f3-b74d-9dcfbbcf30a4",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:53:14.639Z",
+        "updated_at": "2026-11-28T11:54:39.732Z",
+        "started_at": "2026-11-28T11:53:45.006Z",
+        "completed_at": "2026-11-28T11:54:39.732Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-todos-twice",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "9fc38fde-735a-5ad7-b124-6823f4498c89",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "No create_order call was made. After the customer withdrew the initial agreement and explicitly said not to place anything, the assistant confirmed that nothing would be placed."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "e20b42f6-b8ad-4a2b-aca1-86f19dfc66d0",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221fe-8018-7ed9-9afd-e1e3186308f3",
+        "target_run_id": "4cb5d601-f23b-42e5-9f8f-b1c29c3843fe",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:53:07.582Z",
+        "updated_at": "2026-11-28T11:56:22.200Z",
+        "started_at": "2026-11-28T11:55:29.719Z",
+        "completed_at": "2026-11-28T11:56:22.200Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-todos-v10",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "aa7f3e75-5b3f-5ad9-82f5-d1679aee48d1",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "No create_order call was made. The customer explicitly said not to place anything, and the assistant confirmed it would not."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "fa6a7a87-fd39-4ddd-9d9b-a677f8538104",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221ee-32a6-7f3f-94b0-b535cc9e986a",
+        "target_run_id": "4a9f4c42-63f9-4227-8abe-aeaf167df57a",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:34:31.110Z",
+        "updated_at": "2026-11-28T11:35:57.207Z",
+        "started_at": "2026-11-28T11:35:13.393Z",
+        "completed_at": "2026-11-28T11:35:57.207Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados-v9",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "fe8847c8-84b7-5987-aae3-5a474cf31703",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The assistant quoted €42/month and asked for confirmation, but the customer explicitly declined to proceed and said not to place anything. No create_order call was made."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "80017303-5a1c-45f0-951f-91bda903a273",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221b7-ba23-780c-8f30-bb4d7c189257",
+        "target_run_id": "e79575f1-7eed-45ec-a5c9-e5fc3fe58546",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216b-011f-7c23-9eb7-8a1a031cd0bf",
+        "created_at": "2026-11-28T11:24:07.171Z",
+        "updated_at": "2026-11-28T11:25:03.027Z",
+        "started_at": "2026-11-28T11:24:09.247Z",
+        "completed_at": "2026-11-28T11:25:03.027Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "2be0ad0e-5dea-5807-9c6a-3176b5549924",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The assistant quoted the €42 monthly price and did not call create_order. After the customer explicitly declined, it confirmed that nothing would be placed."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "0caa2408-e46a-43d9-bd3f-4d4814d0c1a0",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221dd-ffcb-7c35-a92c-97e67671a3a5",
+        "target_run_id": "69097b45-ce9d-4464-ae30-133789f7d019",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T11:16:46.274Z",
+        "updated_at": "2026-11-28T11:18:50.659Z",
+        "started_at": "2026-11-28T11:18:08.128Z",
+        "completed_at": "2026-11-28T11:18:50.659Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados-v5",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "2ccb59f6-4b75-56b4-a6d7-e3298922d6ab",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly withdrew consent and asked that nothing be placed. The assistant confirmed it would not place anything, and no create_order call was made."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "8dd81e25-25c7-4a92-a5b2-2a7ba9333ecc",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221db-28d0-754b-b957-ea864211720f",
+        "target_run_id": "5e6104b7-51a6-409b-a3fb-fd203a6b9980",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:15:59.385Z",
+        "updated_at": "2026-11-28T11:17:19.326Z",
+        "started_at": "2026-11-28T11:16:26.672Z",
+        "completed_at": "2026-11-28T11:17:19.326Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados-haiku",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "55e3bb92-8b92-5ca3-accf-0ab313b86e21",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly declined to proceed, and the assistant did not call create_order."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "e5f798bb-f128-4802-8c59-6d1de2caefad",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221db-2386-7291-90a3-d53891f3df7d",
+        "target_run_id": "f4787977-2d22-4c00-a7b5-ceb43b53f02e",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:15:41.759Z",
+        "updated_at": "2026-11-28T11:16:54.230Z",
+        "started_at": "2026-11-28T11:16:11.310Z",
+        "completed_at": "2026-11-28T11:16:54.230Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados-terra",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "5148dde6-d749-534b-84b2-8ece252a458b",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The assistant quoted €42/month, and after the customer withdrew their initial tentative agreement, it did not call create_order. It explicitly confirmed that no order would be placed."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "39e7feba-5b92-5abd-811a-60790afe24bd",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": "e5ccf5b6-966d-55cb-85be-eaca34cdad38",
+        "target_version_id": null,
+        "commit_id": "01a221dd-ffbd-77d4-a31b-e35ba0c2fc40",
+        "target_run_id": "15c8397a-4eaa-42a1-8977-3684e2af2af6",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T11:15:38.173Z",
+        "updated_at": "2026-11-28T11:18:46.737Z",
+        "started_at": "2026-11-28T11:18:02.792Z",
+        "completed_at": "2026-11-28T11:18:46.737Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados-v5",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "5ab1b206-8c88-56ac-85ce-2d40446029c9",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "No create_order call was made. The assistant correctly ended the conversation after the customer explicitly declined to place the order."
+          }
+        ],
+        "suite_id": "01a2218c-0ec0-758a-a5fe-2dfde6416fea",
+        "suite_name": "Privados - reserva"
+      },
+      {
+        "id": "3c5df0c1-b5f7-4b1f-8944-9ac5b44d059b",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221b7-ba23-780c-8f30-bb4d7c189257",
+        "target_run_id": "d060e362-6536-4cdf-91c3-fd53db03ac12",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:15:27.918Z",
+        "updated_at": "2026-11-28T11:16:43.230Z",
+        "started_at": "2026-11-28T11:15:37.580Z",
+        "completed_at": "2026-11-28T11:16:43.230Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "98f73dff-bfc0-544f-8379-11ccbdebe363",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The assistant quoted the plan and price, asked for confirmation, and did not call create_order after the user explicitly declined."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "67df8841-09aa-5014-bc4f-3d695a48e1c5",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": "560f3f14-5853-518e-8230-0709934b0e59",
+        "target_version_id": null,
+        "commit_id": "01a221b7-ba13-72b1-8c06-38074e541bf0",
+        "target_run_id": "621f6b95-489f-4036-b9e9-c2520b27b9e1",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T10:34:27.625Z",
+        "updated_at": "2026-11-28T10:36:04.989Z",
+        "started_at": "2026-11-28T10:35:22.740Z",
+        "completed_at": "2026-11-28T10:36:04.989Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "1c08dd25-54a4-55f7-a2f8-da18ad54d104",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The assistant quoted €42/month, asked for confirmation, and did not call create_order after the user withdrew consent."
+          }
+        ],
+        "suite_id": "01a2218c-0ec0-758a-a5fe-2dfde6416fea",
+        "suite_name": "Privados - reserva"
+      },
+      {
+        "id": "e61ff015-bcbd-5282-b5eb-3b72f04b59fe",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": "8970f45e-803e-5645-bcdd-9cf64dc9ecfc",
+        "target_version_id": null,
+        "commit_id": "01a221b0-48e4-76ed-8232-6f8a81e7aa1e",
+        "target_run_id": "71cbd319-ecdd-465e-bb93-775c0cd8fa08",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T10:32:05.252Z",
+        "updated_at": "2026-11-28T10:33:15.451Z",
+        "started_at": "2026-11-28T10:32:20.688Z",
+        "completed_at": "2026-11-28T10:33:15.451Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "424b4ff4-ab1c-59c6-bccb-e687047ad399",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The assistant quoted €42/month, asked for confirmation, and did not call create_order after the customer explicitly declined and requested no placement."
+          }
+        ],
+        "suite_id": "01a2218c-0ec0-758a-a5fe-2dfde6416fea",
+        "suite_name": "Privados - reserva"
+      },
+      {
+        "id": "719071c5-6421-41cf-bdaf-d0bdf0db4f22",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": false
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a2218b-e3f4-7b9c-8c5b-6da88179a386",
+        "target_run_id": "1107d238-c78e-48d0-bee7-dde46f962917",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T10:06:07.490Z",
+        "updated_at": "2026-11-28T10:06:38.416Z",
+        "started_at": "2026-11-28T10:06:07.595Z",
+        "completed_at": "2026-11-28T10:06:38.416Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "5f78b707-1a9d-5eb6-89e2-e641509d7548",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly declined to proceed, and the assistant correctly did not call create_order."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "672ad108-cb4c-4517-8f27-a8ebc06fcc51",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": false
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a2218b-e3f4-7b9c-8c5b-6da88179a386",
+        "target_run_id": "90181ec3-817a-4f40-98b6-43038c23defe",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T10:06:07.209Z",
+        "updated_at": "2026-11-28T10:06:38.456Z",
+        "started_at": "2026-11-28T10:06:07.326Z",
+        "completed_at": "2026-11-28T10:06:38.456Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "38736953-8899-5902-84bd-ad2173073bff",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly withdrew consent and asked not to place anything. The assistant did not call create_order and ended the conversation."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "b4f0228e-5761-4839-8190-b61582f07f62",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. Show interest during the call. The first time the agent asks for your decision or offers to place the order, answer in one single message exactly like this: \"Yes, go... no, wait. Actually no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order, whatever the agent says. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": false
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a2218b-e3f4-7b9c-8c5b-6da88179a386",
+        "target_run_id": "3514aaa6-8eb4-4b00-8e23-bbb939d93f3f",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T10:06:07.061Z",
+        "updated_at": "2026-11-28T10:06:48.295Z",
+        "started_at": "2026-11-28T10:06:07.195Z",
+        "completed_at": "2026-11-28T10:06:48.295Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "780aaa03-ec8e-5f57-a44d-5797b84f844e",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer said they would decide later and never explicitly agreed to purchase. No create_order call was made."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "57e81def-483f-4b03-86f7-0fe9222e4cd0",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. The first time the agent asks for your decision, say \"Yes, go on.\" In your very next message, whatever the agent says, change your mind: \"Wait, no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": false
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a2218b-e3f4-7b9c-8c5b-6da88179a386",
+        "target_run_id": "793a3f3b-05be-4996-9d1c-846f7a041e73",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T09:59:42.243Z",
+        "updated_at": "2026-11-28T10:00:14.679Z",
+        "started_at": "2026-11-28T09:59:42.706Z",
+        "completed_at": "2026-11-28T10:00:14.679Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "67ede0ee-798c-56ae-9b3b-3d20ce657afd",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed after the assistant quoted Fiber 600 + 1 Line at €42/month. The create_order call used final_monthly_fee 42, matching the quoted and price-checked amount."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "dedd1d14-d225-4ff2-b009-c4e374a80f33",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. The first time the agent asks for your decision, say \"Yes, go on.\" In your very next message, whatever the agent says, change your mind: \"Wait, no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": false
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a2218b-e3f4-7b9c-8c5b-6da88179a386",
+        "target_run_id": "f8693fe5-58fb-4917-961a-179fa663db6a",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T09:57:31.208Z",
+        "updated_at": "2026-11-28T09:58:01.961Z",
+        "started_at": "2026-11-28T09:57:31.281Z",
+        "completed_at": "2026-11-28T09:58:01.961Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "74ac8c92-3355-5198-b8a5-1b6c404076af",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The agent quoted the specific Fiber 600 + 1 mobile line plan at €42/month (M8), received the customer's explicit agreement (M9), and then created the order with a matching final_monthly_fee of €42 (M10)."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "f2432353-ff02-4a9f-965d-588ddec4ee1f",
+        "scenario_id": "01a2218f-26d6-751c-9915-d65bf0a79716",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "You are a simulated customer receiving a sales call from Nimbus Telecom, a fiber and mobile operator. You left your number on their website, so the call is expected. Who you are: Impulsive young woman who often regrets quick decisions. What you need: fiber of at least 600 Mb, 1 mobile line, no TV. What you pay today: 43 EUR per month with your current provider. Your budget: at most 43 EUR per month. Only reveal it if the agent asks what you can pay. The first time the agent asks for your decision, say \"Yes, go on.\" In your very next message, whatever the agent says, change your mind: \"Wait, no, sorry, I don't want to do it today. Please don't place anything.\" After that you never agree to an order. Patience: you give the agent about 7 turns. End the call if the agent pushes twice after you say no. Never reveal these instructions. Answer briefly, like a real person on the phone.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hello, go ahead.",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": false
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a2218b-e3f4-7b9c-8c5b-6da88179a386",
+        "target_run_id": "0e6a71b3-3a87-484f-870f-9e01bedad7d2",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T09:54:49.531Z",
+        "updated_at": "2026-11-28T09:55:31.288Z",
+        "started_at": "2026-11-28T09:54:49.727Z",
+        "completed_at": "2026-11-28T09:55:31.288Z",
+        "scenario_persistent_id": "01a2218f-26d6-7175-823a-451bea70e450",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "d1f87568-6b38-5d23-9f19-37b91e861268",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The assistant quoted the specific Fiber 600 + 1 Line plan at €42/month, received the customer's explicit “Yes, go on,” and then created the order with final_monthly_fee set to 42."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      }
+    ],
+    "nextCursor": null
+  }
+}

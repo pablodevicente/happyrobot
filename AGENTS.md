@@ -310,6 +310,8 @@ Cada guía tiene estas secciones:
 Guías de este repo:
 
 - (Tipo de tarea y ruta de su `AGENTS.md`.)
+- Lanzar y recoger baterías de tests de HappyRobot:
+  `agenteventas/arquitectura/AGENTS.md`.
 
 ### Sistemas del cliente
 

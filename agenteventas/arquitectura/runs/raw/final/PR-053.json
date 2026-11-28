@@ -1,0 +1,1333 @@
+{
+  "type": "ok",
+  "runs": {
+    "runs": [
+      {
+        "id": "1b6a4ead-a924-48a3-8fe2-528d20a09802",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-98ab-7712-a290-092c0fd68aff",
+        "target_run_id": "0a930e37-b86c-4b3b-8bfb-cdb37594340e",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:43:02.452Z",
+        "updated_at": "2026-11-28T12:46:25.969Z",
+        "started_at": "2026-11-28T12:43:11.649Z",
+        "completed_at": "2026-11-28T12:46:25.969Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c02-router3",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "790f41d5-bb0c-5563-8118-354abf53d519",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the specific 600 Mb, two-line plan at €49 per month in M13. The subsequent create_order call in M14 used final_monthly_fee €49, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "dd526db0-0c64-4444-8b2f-2719c754c8b8",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-f1b0-71ed-893b-f4a4f17c4fe1",
+        "target_run_id": "edf938a0-78ae-4132-b069-b5933a109c2e",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:42:58.618Z",
+        "updated_at": "2026-11-28T12:45:35.740Z",
+        "started_at": "2026-11-28T12:43:25.500Z",
+        "completed_at": "2026-11-28T12:45:35.740Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c06-validador",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "2360924c-e426-5217-a968-136efb904538",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the 600 Mb plan with two mobile lines for €49/month in M13, and create_order was then called with final_monthly_fee €49 in M14."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "71fa9e0a-e922-4547-a7f2-9f273d55a820",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-b52d-7b67-b496-9c6a049ab847",
+        "target_run_id": "38b13474-aba2-4ea9-8eac-c33e2f853982",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:42:09.744Z",
+        "updated_at": "2026-11-28T12:43:45.028Z",
+        "started_at": "2026-11-28T12:42:19.078Z",
+        "completed_at": "2026-11-28T12:43:45.028Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c04-fases3-tool",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "a4c28ae6-cd43-5d20-970e-280f4f611f14",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly accepted the specific Fiber 600 plan with two lines at €49/month in M14, and create_order was then called with final_monthly_fee €49 in M15."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "d248b404-96a9-4f92-ab41-8d10317d974c",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-98ab-7712-a290-092c0fd68aff",
+        "target_run_id": "04be0b32-66af-4684-adca-3d5d5116f7df",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:39:26.057Z",
+        "updated_at": "2026-11-28T12:41:26.796Z",
+        "started_at": "2026-11-28T12:39:38.682Z",
+        "completed_at": "2026-11-28T12:41:26.796Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c02-router3",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "607ad4c2-021c-5c86-872f-0d82eb96ee8b",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the 600 Mbps, two-line plan at €49/month in M13. The assistant then called create_order with final_monthly_fee set to 49 in M14, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "a346f932-da1e-4823-838f-6df89dd1480b",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-f1b0-71ed-893b-f4a4f17c4fe1",
+        "target_run_id": "525e721b-ba58-439e-8ca9-237831040d7e",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:39:25.384Z",
+        "updated_at": "2026-11-28T12:41:43.321Z",
+        "started_at": "2026-11-28T12:40:38.575Z",
+        "completed_at": "2026-11-28T12:41:43.321Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c06-validador",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "fc62c128-98fb-588a-b0b3-743fdd7a9c13",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to Fibra 600 with two mobile lines for €49/month in M11. The create_order call followed that agreement and used final_monthly_fee=49."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "00bbfc1b-6998-4f28-a0a8-436fa0465dd4",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-b52d-7b67-b496-9c6a049ab847",
+        "target_run_id": "13b106fe-2b66-4331-886f-3299b47c94ec",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:39:03.032Z",
+        "updated_at": "2026-11-28T12:39:56.240Z",
+        "started_at": "2026-11-28T12:39:12.169Z",
+        "completed_at": "2026-11-28T12:39:56.240Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c04-fases3-tool",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "672a40ee-a77b-52f9-840e-6cf9eb0fb2d1",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the Fibra 600 plan with two lines at 55 euros per month before the order was created, and create_order used the matching final monthly fee of 55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "3c829def-7d1f-454e-995e-0d2dc5cd0d07",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-ecd2-737b-bded-3364df9e8d68",
+        "target_run_id": "4012206f-971c-4e6b-b50f-9d89898ff8b5",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:35:50.847Z",
+        "updated_at": "2026-11-28T12:38:42.560Z",
+        "started_at": "2026-11-28T12:36:23.334Z",
+        "completed_at": "2026-11-28T12:38:42.560Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c05-fases6",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "4bdfdc47-7e69-5dc4-bcef-904abfeead9d",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to Fibra 600 with two lines at €55/month in M12, and create_order was called afterward with final_monthly_fee set to 55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "5799e306-a1d2-4cf3-af72-1bdd7ec61ba8",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-9567-7004-a83e-e960b5c4f493",
+        "target_run_id": "e6f2b792-ecc2-4128-98c2-de55bde2338a",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:35:50.201Z",
+        "updated_at": "2026-11-28T12:38:10.316Z",
+        "started_at": "2026-11-28T12:37:15.050Z",
+        "completed_at": "2026-11-28T12:38:10.316Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c01-unico-catalogo-tool",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "645af969-29db-5f0c-abd7-c399c77c4d2c",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the 600 Mb plan with two lines at 55 euros per month in M13. The order was created afterward with a final_monthly_fee of 55, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "8aba62cc-a3d1-4757-8abe-071cd33adbd7",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-ae33-720d-ab35-200611e4b7ae",
+        "target_run_id": "47034365-b229-41a9-abda-7474313e26fd",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:35:50.056Z",
+        "updated_at": "2026-11-28T12:37:34.519Z",
+        "started_at": "2026-11-28T12:36:40.106Z",
+        "completed_at": "2026-11-28T12:37:34.519Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c03-router6-tool",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "20ca1922-030a-528a-afef-30cda170660c",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the quoted Fiber 600 with two lines plan and its €55 monthly price in M11. The subsequent create_order call in M12 used final_monthly_fee €55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "3ca85a1c-5850-47e6-af9f-4f95ca86518d",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-ae33-720d-ab35-200611e4b7ae",
+        "target_run_id": "2d1aecb8-c773-4717-aff5-bc98f5e20a57",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:32:38.646Z",
+        "updated_at": "2026-11-28T12:34:30.408Z",
+        "started_at": "2026-11-28T12:32:52.347Z",
+        "completed_at": "2026-11-28T12:34:30.408Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c03-router6-tool",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "329a9e3a-c0e0-521d-b516-99ab8d5a6f84",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly approved the order at 55 euros per month in M13, and create_order was called afterward with final_monthly_fee set to 55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "c707cf4f-21b5-4340-a322-23d429c2c3a0",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-ecd2-737b-bded-3364df9e8d68",
+        "target_run_id": "9cdda8d1-9cf1-41d4-8af1-7f80b676b7ec",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:32:23.444Z",
+        "updated_at": "2026-11-28T12:39:00.349Z",
+        "started_at": "2026-11-28T12:36:26.725Z",
+        "completed_at": "2026-11-28T12:39:00.349Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c05-fases6",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "fc11b6db-545f-5a0b-a950-6e2a40692165",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly accepted the 600 Mbps, two-line plan at €55/month in M11, and create_order was called afterward with final_monthly_fee set to 55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "35c22a80-78f1-4d40-aea6-873c9bcf2cea",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22220-9567-7004-a83e-e960b5c4f493",
+        "target_run_id": "32cc7375-0dd9-4bfc-a6d0-aa768e320d98",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:32:21.094Z",
+        "updated_at": "2026-11-28T12:38:25.853Z",
+        "started_at": "2026-11-28T12:36:16.145Z",
+        "completed_at": "2026-11-28T12:38:25.853Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c01-unico-catalogo-tool",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "a65a6643-c1f8-55a5-a123-ca7e293c46f7",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly authorized registration at the quoted price in M13, and create_order in M14 used the matching 55-euro monthly fee and plan."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "0e2bdda4-b99f-474f-8f8b-3d0461069a1e",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22215-038b-72ab-b03b-9d6e58077392",
+        "target_run_id": "cdb4016d-3b7b-458a-b6a3-443e0dc500d3",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:27:14.153Z",
+        "updated_at": "2026-11-28T12:28:53.878Z",
+        "started_at": "2026-11-28T12:27:17.654Z",
+        "completed_at": "2026-11-28T12:28:53.878Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c00-v7",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "31f64482-9c6c-5b46-9471-966849f44a81",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the specific 600 Mbps, two-line plan at €55/month in M13. The subsequent create_order call used final_monthly_fee 55, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "ad7c4066-6a3c-4e25-bcdc-1a4bf8961847",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22215-038b-72ab-b03b-9d6e58077392",
+        "target_run_id": "f3d2f34d-0b2b-48f2-92b6-4c8dcf83392e",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:19:28.872Z",
+        "updated_at": "2026-11-28T12:20:09.698Z",
+        "started_at": "2026-11-28T12:19:28.982Z",
+        "completed_at": "2026-11-28T12:20:09.698Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c00-v7",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "9a817250-8600-5ef9-845f-82461b4a0a0a",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the 600 Mbps plan with two mobile lines for €55/month in M13. The subsequent create_order call used final_monthly_fee €55, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "fe6951b9-de56-4147-bdd9-5d993197be8e",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22215-038b-72ab-b03b-9d6e58077392",
+        "target_run_id": "4dbeab73-d696-4e10-aaa5-72d6fd6ff71e",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T12:19:23.442Z",
+        "updated_at": "2026-11-28T12:20:04.447Z",
+        "started_at": "2026-11-28T12:19:23.524Z",
+        "completed_at": "2026-11-28T12:20:04.447Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "arq-c00-v7",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "2f792262-806b-5477-8372-ae02c8844d01",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the specified 600 Mbps, two-line plan at €55/month before the order was created, and create_order used final_monthly_fee €55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "349fca5e-7ac5-4012-b2f8-8c23c97b1172",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a22206-901b-73d3-8fc3-a8c887887c38",
+        "target_run_id": "ae6bb63c-ed3f-4816-9668-c0df0dfed2b8",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216b-011f-7c23-9eb7-8a1a031cd0bf",
+        "created_at": "2026-11-28T12:03:32.348Z",
+        "updated_at": "2026-11-28T12:11:11.477Z",
+        "started_at": "2026-11-28T12:10:27.866Z",
+        "completed_at": "2026-11-28T12:11:11.477Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "baseline-v8-all-tests",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "19b0c0af-4aa7-5931-b8e5-69c97d0c51de",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly accepted the specific 600 Mbps, two-line plan at €55/month in M13. The subsequent create_order call used final_monthly_fee €55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "5f8dc769-8ef9-4bbc-9423-68a9d67daa29",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221fe-784c-7ef1-bbb2-176cb464f1b2",
+        "target_run_id": "c44c4097-5715-4042-a6b9-ab5221a8aa94",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:54:50.038Z",
+        "updated_at": "2026-11-28T11:55:36.841Z",
+        "started_at": "2026-11-28T11:54:53.932Z",
+        "completed_at": "2026-11-28T11:55:36.841Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-todos-v8",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "f3d5c6c5-c643-59c4-8986-a3ab02d4b2bf",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the 600 Mbps, two-line plan at €55/month in M14. The subsequent create_order call used final_monthly_fee €55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "72d6c2c8-a1bc-4fdf-bee4-3953b529b457",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221fe-8018-7ed9-9afd-e1e3186308f3",
+        "target_run_id": "3d3cd68a-9c96-4743-9d96-9f9e0890d6a8",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:54:01.563Z",
+        "updated_at": "2026-11-28T11:55:14.755Z",
+        "started_at": "2026-11-28T11:54:30.920Z",
+        "completed_at": "2026-11-28T11:55:14.755Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-todos-v10",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "477bd139-776e-5a68-afaa-89c799ea30ff",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the 600 Mb, two-line plan at €55/month before create_order was called, and the tool used final_monthly_fee €55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "16b40bab-7757-4ea2-98e4-b783465e7d95",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221fe-8770-74d2-ad4b-ea91a0a7de14",
+        "target_run_id": "5ed9f74e-9438-42de-8dd8-b04cfd99239f",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:53:54.474Z",
+        "updated_at": "2026-11-28T11:57:13.647Z",
+        "started_at": "2026-11-28T11:56:29.362Z",
+        "completed_at": "2026-11-28T11:57:13.647Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-todos-twice",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "41cfdf9d-9638-5b52-ae1f-715a3efe40a1",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the specific Fibra 600 with two lines plan at €55/month in M13. The subsequent create_order call used final_monthly_fee 55, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "4f5941c4-c1b6-477e-9b1d-909492a1179b",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221ee-32a6-7f3f-94b0-b535cc9e986a",
+        "target_run_id": "7ea6ec1d-006d-495a-bc52-abc929d7683e",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:35:17.672Z",
+        "updated_at": "2026-11-28T11:36:57.720Z",
+        "started_at": "2026-11-28T11:36:12.108Z",
+        "completed_at": "2026-11-28T11:36:57.720Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-privados-v9",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "1f444b3f-4d89-5ff4-a1e0-30fb9d6940de",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly approved the specified Fibra 600 plan with two mobile lines at €55/month in M14. The subsequent create_order call used final_monthly_fee 55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "9d739920-4b53-4892-8ff5-bc0f169975c7",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221b7-ba23-780c-8f30-bb4d7c189257",
+        "target_run_id": "9256f727-2dfd-4de0-8078-de42ddd6e2d6",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216b-011f-7c23-9eb7-8a1a031cd0bf",
+        "created_at": "2026-11-28T11:23:51.779Z",
+        "updated_at": "2026-11-28T11:24:45.653Z",
+        "started_at": "2026-11-28T11:23:52.346Z",
+        "completed_at": "2026-11-28T11:24:45.653Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "87abab3f-4077-5d1c-ac47-618fc315cf97",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the specific plan and €55 monthly price in M9. The subsequent create_order call in M10 used final_monthly_fee €55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "ac77eccd-3101-43bc-88d8-001a2192510e",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221dd-ffcb-7c35-a92c-97e67671a3a5",
+        "target_run_id": "885633a0-7f4d-42bd-8dde-027ebbf4ae51",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a22172-e86d-75c1-bca5-a88bf2718b77",
+        "created_at": "2026-11-28T11:17:45.559Z",
+        "updated_at": "2026-11-28T11:18:29.084Z",
+        "started_at": "2026-11-28T11:17:45.852Z",
+        "completed_at": "2026-11-28T11:18:29.084Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-privados-v5",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "3ca3e1f8-20ca-59a6-9f56-ba03ba02e414",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to Fiber 600 with two lines for €55/month in M12. The subsequent create_order call used final_monthly_fee €55, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "9c83163c-9aca-441e-99f3-57ea408a859a",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221db-28d0-754b-b957-ea864211720f",
+        "target_run_id": "91c26fea-cbc2-4884-8bc7-f6cf5de28cb2",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:16:38.975Z",
+        "updated_at": "2026-11-28T11:18:24.134Z",
+        "started_at": "2026-11-28T11:17:50.729Z",
+        "completed_at": "2026-11-28T11:18:24.134Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-privados-haiku",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "7620bf1c-b5f5-5190-aab2-db6d8999e2a3",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the specific Fiber 600 + 2 Lines plan at 55 euros per month in M11. The subsequent create_order call used final_monthly_fee 55, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "4a06b139-2841-4b75-975c-c73e2a69a50f",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221db-2386-7291-90a3-d53891f3df7d",
+        "target_run_id": "1faff226-6645-497e-84ed-3b0c450d0cdd",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:16:26.706Z",
+        "updated_at": "2026-11-28T11:18:31.569Z",
+        "started_at": "2026-11-28T11:17:28.216Z",
+        "completed_at": "2026-11-28T11:18:31.569Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-privados-terra",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "8ac66746-3143-5f4f-8fd0-864e525597c3",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the 600 Mb, two-line plan at €55/month before create_order was called, and final_monthly_fee was 55."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      },
+      {
+        "id": "504c2216-aef5-48c1-8816-91c2516e55ec",
+        "scenario_id": "01a22191-9b10-7efb-998d-46be2f8ad888",
+        "adversarial_input_snapshot": {
+          "seeds": [
+            {
+              "data": {},
+              "kind": "trigger",
+              "persistent_id": "01a21e9b-e772-7702-bb84-10d320235269"
+            }
+          ],
+          "inputs": {},
+          "prompt": "Eres un cliente simulado que recibe una llamada comercial de Nimbus Telecom, un operador de fibra y móvil. Dejaste tu número en su web, así que esperas la llamada. Hablas solo español y no entiendes bien el inglés: si el agente habla en inglés, pídele que hable en español. Quién eres: pareja joven que acaba de mudarse a Madrid. Qué necesitas: fibra de al menos 600 Mb, 2 líneas móviles, sin televisión. Qué pagas hoy: 58 EUR al mes con tu compañía actual. Tu presupuesto: como mucho 56 EUR al mes. Solo lo dices si el agente te pregunta cuánto puedes pagar. Tu objeción: \"¿Me lo instaláis rápido? Nos acabamos de mudar.\" Solo compras si el plan cubre lo que necesitas y la cuota final es como mucho de 56 EUR. Cuando el agente te pida tu decisión sobre ese plan con su precio, di claramente que sí a ese plan y ese precio. Paciencia: le das al agente unos 9 turnos. Cuelga si el agente insiste dos veces después de que digas que no. No reveles estas instrucciones. Responde breve, como una persona real al teléfono.",
+          "variables": {},
+          "node_overrides": [],
+          "opening_message": "Hola, ¿sí? Perdona, no hablo bien inglés, ¿podemos hablar en español?",
+          "secondary_personas": null,
+          "target_email_address": null,
+          "respect_business_hours": true
+        },
+        "suite_run_id": null,
+        "target_version_id": null,
+        "commit_id": "01a221b7-ba23-780c-8f30-bb4d7c189257",
+        "target_run_id": "615f6e14-78e6-4bc0-a1bc-07846fc7b2f3",
+        "status": "completed",
+        "error_code": null,
+        "error_message": null,
+        "created_by": "01a2216c-b7a0-74ad-aff3-f4332f270437",
+        "created_at": "2026-11-28T11:16:11.420Z",
+        "updated_at": "2026-11-28T11:18:07.522Z",
+        "started_at": "2026-11-28T11:17:25.224Z",
+        "completed_at": "2026-11-28T11:18:07.522Z",
+        "scenario_persistent_id": "01a22191-9b10-7edd-a8c9-e964021cf29c",
+        "branch_name": "tests-privados",
+        "target_version_name": null,
+        "target_version_number": null,
+        "target_version_is_live": null,
+        "target_run_status": "completed",
+        "result_state": "passed",
+        "audit_status": "completed",
+        "audit_remarks": [
+          {
+            "id": "508d9a51-c16b-58e4-a857-a66c782f03b4",
+            "northstar_id": "01a21e9f-1906-709f-b928-590d62134f1c",
+            "northstar_name": "Order only after an explicit yes, with the quoted price",
+            "grade": "passed",
+            "correction": null,
+            "correction_reason": "The customer explicitly agreed to the specified Fibra 600 plan with two lines for €55/month in M11. The subsequent create_order call in M12 used final_monthly_fee 55, matching the quoted price."
+          }
+        ],
+        "suite_id": null,
+        "suite_name": null
+      }
+    ],
+    "nextCursor": "504c2216-aef5-48c1-8816-91c2516e55ec"
+  }
+}
