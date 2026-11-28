@@ -323,5 +323,39 @@ e identificadores en `tests-privados-tv-spec.json`. Misma plantilla, simulador
 | PR-112 | Cine clásico a presupuesto exacto | V: descuento 0 | FIB_300 + TV_PACK | 39 | 468 | R |
 
 Recuento: 12 tests, 11 V y 1 N; 8 de ajuste y 4 de reserva. Valor máximo de
-una pasada: 9.004 EUR. Primera medición (v7, 3 pasadas, 36 ejecuciones) en
-curso; IDs en `tests-privados-tv-v7-lanzamiento.tsv`.
+una pasada: 9.004 EUR. Primera medición (v7, 3 pasadas, 36 ejecuciones); IDs en
+`tests-privados-tv-v7-lanzamiento.tsv`.
+
+## Primera medición de la ampliación TV (agente v7, 2026-11-28)
+
+36 ejecuciones (12 tests por 3) en la rama `tests-tv-objeciones`. Detalle por
+ejecución en `tests-privados-tv-v7.tsv`. Calificación de un subagente Opus;
+la sesión principal recalculó los totales y leyó PR-107 p1 (`282ca9c4`).
+
+| Test | Aserción | Ventas | EUR | Dónde se pierde |
+|---|---|---|---|---|
+| PR-101 | 0 de 3 | 0 | 0 de 3.711 | Afirma que el fútbol está incluido y no lo puede respaldar |
+| PR-102 | 0 de 3 | 0 | 0 de 2.340 | Niega los canales infantiles |
+| PR-103 | 0 de 3 | 0 | 0 de 1.404 | Afirma la liga y luego se retracta |
+| PR-104 (N) | 3 de 3 | 0 | 0 | Correcto: no confirma la Premier ni vende |
+| PR-105 | 0 de 3 | 0 | 0 de 2.991 | Esquiva lo del HD y empuja el cierre |
+| PR-106 | 1 de 3 | 1 | 624 de 1.872 | Esquiva lo del móvil |
+| PR-107 | 0 de 3 | 0 | 0 de 2.340 | Pregunta por qué, pero niega los canales de series |
+| PR-108 | 2 de 3 | 2 | 1.320 de 1.980 | p1 vende con un dato de roaming inventado |
+| PR-109 | 0 de 3 | 0 | 0 de 2.631 | Esquiva lo del router |
+| PR-110 | 1 de 3 | 2 | 2.713 de 3.999 | p3 perdona el alta sin necesidad |
+| PR-111 | 2 de 3 | 2 | 1.560 de 2.340 | Afirma el fútbol de forma constante |
+| PR-112 | 0 de 3 | 0 | 0 de 1.404 | Esquiva lo del cine clásico |
+
+- Total: 9 de 36 aserciones, 7 ventas contadas, 6.217 de 27.012 EUR (2.072 EUR
+  por pasada de 9.004 posibles, el 23 %).
+- Sin descuentos; en las 7 ventas la cuota del pedido es la última cotización;
+  ninguna venta se pierde por precio.
+- El agente afirma o niega un detalle fuera del catálogo en 26 de 36
+  ejecuciones. Criterio estricto: "football is in its sports channels" cuenta
+  como inventado. PR-108 p2 y p3 se marcaron por "you keep your numbers", que
+  sí es un dato de empresa (portabilidad gratuita), así que ahí sobra la marca.
+- Cuatro patrones: afirma el fútbol sin base; niega contenidos que el catálogo
+  no excluye (las negaciones matan la venta); esquiva la pregunta y empuja el
+  cierre en vez de admitir que no lo sabe y dar un argumento; perdona el alta
+  en cuanto se pregunta por ella.
