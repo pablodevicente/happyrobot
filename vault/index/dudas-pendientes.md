@@ -13,4 +13,6 @@ Formato: `- [ ] AAAA-MM-DD · proyecto · pregunta (contexto: nota o fichero)`. 
 
 ## Abiertas
 
+- [ ] 2026-11-28 · agenteventas · ¿Qué descuento máximo puede conceder el agente? price_quote admite al menos un 50% y el agente lo concede, también sin que se lo pidan (contexto: agenteventas/mediciones/matriz-tests-privados.md, sección Resultado v1)
+
 ## Respondidas
