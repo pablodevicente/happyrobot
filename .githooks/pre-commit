@@ -1,0 +1,98 @@
+#!/usr/bin/env bash
+# Hook pre-commit versionado (activo con `git config core.hooksPath .githooks`, que pone
+# inicio-proyecto al montar el repo). Revisa el commit en curso, fuera del agente:
+#
+#   a. Tokens de marca en los ficheros visuales staged (html, htm, css, js, jsx, tsx, svg, py con
+#      libreria de graficos, docx, pptx, xlsx): reutiliza comprobar-tokens.sh del plugin
+#      docenteo-skills, llamandolo con cada ruta.
+#   b. Si el commit toca algo fuera de vault/, docs/ y los .md, exige que tambien anada una linea
+#      nueva a vault/meta/changelog.md (la regla de CLAUDE.md/AGENTS.md de dejar rastro del cambio).
+#   c. comprobar-reglas.py del plugin (ninguna regla duplicada entre CLAUDE.md y AGENTS.md) sobre
+#      la raiz del repositorio.
+#
+# El repositorio del cliente no trae el plugin: se busca la version mas alta instalada en la cache
+# de Claude Code o, si no esta, en la de Codex. Si no aparece en ninguna, el hook avisa y deja pasar
+# el commit (no bloquea por falta de entorno).
+#
+# Mensajes en ASCII: esto se imprime en la consola de git, que en Windows es cp1252.
+# Se salta como cualquier hook de git: `git commit --no-verify`.
+set -u
+
+RAIZ=$(git rev-parse --show-toplevel 2>/dev/null) || exit 0
+cd "$RAIZ" || exit 0
+
+PY=$(command -v python || command -v python3) || PY=""
+
+# Version mas alta instalada: orden de version (1.9.0 > 1.10.0 no vale alfabeticamente, por eso -V)
+version_mas_alta() {
+  ls -1 "$1" 2>/dev/null | sort -V | tail -n 1
+}
+
+PLUGIN="${DOCENTEO_PLUGIN_ROOT:-}"  # para las pruebas de LLMs/pruebas/precommit/; vacio en uso normal
+if [ -z "$PLUGIN" ]; then
+  for CACHE in "$HOME/.claude/plugins/cache/docenteo-org-tools/docenteo-skills" \
+               "$HOME/.codex/plugins/cache/docenteo-org-tools/docenteo-skills"; do
+    [ -d "$CACHE" ] || continue
+    V=$(version_mas_alta "$CACHE")
+    if [ -n "$V" ] && [ -d "$CACHE/$V" ]; then
+      PLUGIN="$CACHE/$V"
+      break
+    fi
+  done
+fi
+
+if [ -z "$PLUGIN" ]; then
+  echo "pre-commit: no encuentro el plugin docenteo-skills instalado (ni en ~/.claude ni en ~/.codex); no reviso tokens ni reglas duplicadas." >&2
+  exit 0
+fi
+
+TOKENS_HOOK="$PLUGIN/skills/docenteo-design/scripts/comprobar-tokens.sh"
+REGLAS="$PLUGIN/scripts/comprobar-reglas.py"
+FALLO=0
+
+STAGED=$(git diff --cached --name-only --diff-filter=ACM)
+
+# a. Tokens de marca en los ficheros visuales staged
+if [ -f "$TOKENS_HOOK" ]; then
+  while IFS= read -r F; do
+    [ -n "$F" ] || continue
+    case "$F" in
+      *.[Hh][Tt][Mm][Ll]|*.[Hh][Tt][Mm]|*.[Cc][Ss][Ss]|*.[Jj][Ss]|*.[Jj][Ss][Xx]|*.[Tt][Ss][Xx]|*.[Ss][Vv][Gg]|*.[Pp][Yy]|*.[Dd][Oo][Cc][Xx]|*.[Pp][Pp][Tt][Xx]|*.[Xx][Ll][Ss][Xx])
+        [ -f "$F" ] || continue
+        SALIDA=$(bash "$TOKENS_HOOK" "$F" 2>&1)
+        if [ $? -ne 0 ]; then
+          echo "pre-commit: $F fuera del design system de Docenteo:" >&2
+          printf '%s\n' "$SALIDA" | sed 's/^/  /' >&2
+          FALLO=1
+        fi
+        ;;
+    esac
+  done <<< "$STAGED"
+else
+  echo "pre-commit: no encuentro comprobar-tokens.sh en $PLUGIN; no reviso tokens." >&2
+fi
+
+# b. Codigo fuera de vault/ y docs/ (y que no sea un .md) exige linea nueva en el changelog
+FUERA_DE_VAULT=$(printf '%s\n' "$STAGED" | grep -vE '^(vault/|docs/)' | grep -vE '\.[Mm][Dd]$')
+if [ -n "$FUERA_DE_VAULT" ]; then
+  if ! git diff --cached -- vault/meta/changelog.md 2>/dev/null | grep -qE '^\+[^+]'; then
+    echo "pre-commit: el commit toca codigo fuera de vault/ y docs/ pero no anade una linea nueva a vault/meta/changelog.md." >&2
+    FALLO=1
+  fi
+fi
+
+# c. Ninguna regla duplicada entre CLAUDE.md y AGENTS.md
+if [ -n "$PY" ] && [ -f "$REGLAS" ]; then
+  SALIDA_REGLAS=$("$PY" "$REGLAS" "$RAIZ" 2>&1)
+  if [ $? -ne 0 ]; then
+    echo "pre-commit: comprobar-reglas.py encontro fallos:" >&2
+    printf '%s\n' "$SALIDA_REGLAS" | sed 's/^/  /' >&2
+    FALLO=1
+  fi
+elif [ -z "$PY" ]; then
+  echo "pre-commit: no encuentro python; no reviso reglas duplicadas." >&2
+else
+  echo "pre-commit: no encuentro comprobar-reglas.py en $PLUGIN; no reviso reglas duplicadas." >&2
+fi
+
+exit $FALLO
