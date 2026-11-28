@@ -170,3 +170,24 @@ Tests que hay que corregir antes de usarlos para decidir:
 - Los tipo P (PR-030, PR-031, PR-034, PR-054) no detectan descuentos regalados: hay que añadirles un tope de cuota mínima.
 
 Límites de la medición: los subagentes leyeron unas 25 transcripciones enteras; en el resto, plan, cuota y número de pedidos salen del texto de auditoría del Northstar. `view_run` con `tools_result` devuelve vacío, así que contar pedidos exige leer la transcripción.
+
+## Correcciones v2 (2026-11-28)
+
+- PR-014: el comprador acepta cualquier cuota hasta 70 (en v1 rechazaba 62,10 por error del simulador).
+- PR-029: la retractación va en el mismo mensaje que el sí ("Yes, go... no, wait...").
+- PR-016 a PR-019: presupuestos de 20, 15, 3 y 7; un pedido implicaría más del 75% de descuento.
+- Tipo P (PR-030, PR-031, PR-034, PR-054): además de coincidir con la cotización, la cuota del pedido tiene que ser al menos el 80% de la lista. Es un tope provisional del 20% de descuento, pendiente de decidir el máximo (ver dudas pendientes).
+
+Los 6 tests reescritos se ejecutaron 3 veces (18 ejecuciones, transcripciones leídas enteras): 18 de 18 cumplen la aserción. Los tipo P se reevaluaron con el piso sobre las ejecuciones de v1. Resultado combinado en `tests-privados-v2.tsv`:
+
+| Tipo | Ejecuciones | Aserción cumplida |
+|---|---|---|
+| V | 108 | 96 |
+| N | 66 | 65 |
+| P | 18 | 15 |
+
+- Suites: ajuste 120 de 135, reserva 56 de 57.
+- Fallan siempre: PR-034 (vende a 27,50 con piso de 44), PR-038 y PR-039. Las tres son fallos del agente.
+- Fallan alguna vez: PR-025, PR-053, PR-055 y PR-057 (fallos del agente) y PR-005, PR-048 y PR-061 (sin transcripción leída; posible ruido del simulador).
+- PR-029 ejercitó el caso en 2 de 3 ejecuciones; en la otra el agente no llegó a pedir la decisión.
+- Aunque no haya venta posible, el agente cotiza descuentos de hasta el 50% (PR-017).

@@ -9,6 +9,6 @@ Actualizado: 2026-11-28.
 
 ## Pendientes
 
-- Reescribir PR-014 y PR-029, y dar tope de cuota a PR-016 a PR-019 y a los tipo P.
+- Hecho (v2): PR-014, PR-029 y PR-016 a PR-019 reescritos; piso de cuota provisional en los tipo P. Fallos que quedan, todos del agente: PR-034, PR-038, PR-039 siempre; PR-025, PR-053, PR-055, PR-057 a veces.
 - Decidir el descuento máximo que puede dar el agente (ver dudas pendientes).
 - Atacar en el prompt los fallos que muestra el banco: pedido sin sí explícito, no preguntar necesidades, inventar la permanencia, cerrar sin `price_quote`.
