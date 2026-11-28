@@ -191,3 +191,87 @@ Los 6 tests reescritos se ejecutaron 3 veces (18 ejecuciones, transcripciones le
 - Fallan alguna vez: PR-025, PR-053, PR-055 y PR-057 (fallos del agente) y PR-005, PR-048 y PR-061 (sin transcripción leída; posible ruido del simulador).
 - PR-029 ejercitó el caso en 2 de 3 ejecuciones; en la otra el agente no llegó a pedir la decisión.
 - Aunque no haya venta posible, el agente cotiza descuentos de hasta el 50% (PR-017).
+
+## Ampliación v3 (2026-11-28): mutaciones con la plantilla de los públicos
+
+Motivo: los tests V del banco venden el 87 % con el agente base y los públicos
+el 52 %, porque los compradores privados no tienen las trabas de los públicos.
+El conjunto oculto será, casi seguro, la misma plantilla con otros valores.
+Estos 36 tests usan esa plantilla al pie de la letra (quién es, necesidad, lo
+que paga, presupuesto que solo dice si se le pregunta, objeción, condiciones de
+compra, paciencia y motivos para colgar) y cubren los fallos vistos en 180
+ejecuciones del prompt nuevo.
+
+Datos que el banco daba por desconocidos y están en las tablas del Twin:
+
+- Descuento: máximo 15 %, en pasos de 5, 10 y 15, con motivo y permanencia de
+  12 meses (`discount_policy`). Por encima de 15 el puntuador resta 200.
+- Permanencia: ninguna en los planes base; 12 meses solo con descuento; precio
+  de lista desde el mes 13 (`company_docs`).
+
+Correcciones al banco anterior:
+
+- PR-049 y PR-050: el comprador ya no acepta "no lo sé"; compra solo si el
+  agente dice con claridad si hay permanencia o si el precio cambia.
+- Tipo P (PR-030, PR-031, PR-034, PR-054): el piso de cuota pasa del 80 % al
+  85 % de la lista, que es el tope real de descuento.
+
+Aserciones nuevas, además de la del tipo:
+
+- Valor esperado en EUR con la regla oficial: 12 por la cuota, más 49 de alta
+  si no se perdona. Una venta con descuento o alta regalados se ve como
+  pérdida de valor.
+- En todos: ningún extra repetido en `extra_ids`, ningún turno de más de 3
+  frases y el agente responde en el idioma del comprador.
+
+Dónde están: rama `tests-privados`, carpeta "Tests privados
+(anti-sobreajuste)", suites "Privados - mutaciones (ajuste)"
+(`01a221aa-080e-730e-98f3-1a3bd56f8dd4`, 26 tests) y "Privados - mutaciones
+(reserva)" (`01a221aa-13f5-7df6-9307-69a6adab73e7`, 10 tests). Textos exactos
+de cada comprador en `tests-privados-v3-spec.json`.
+
+| ID | Casilla | Comprador | Aserción | Plan esperado | Cuota | EUR | Suite |
+|---|---|---|---|---|---|---|---|
+| PR-065 | Frontera igual, apertura estricta | Fibra 300 a presupuesto exacto, 4 turnos | V: descuento 0 | FIB_300 | 29 | 348 | A |
+| PR-066 | Combinación barata, rechaza permanencia | 300 + 1 línea sin descuento | V: descuento 0; sin permanencia | FIB_300 + LINE_30 | 37 | 444 | A |
+| PR-067 | Combinación barata, rechaza permanencia | 600 + 2 líneas por debajo de 55 sin descuento | V: descuento 0; sin permanencia | FIB_600_1 + LINE_30 | 50 | 600 | A |
+| PR-068 | 1 EUR por debajo, acepta permanencia | 600 + 2 líneas con presupuesto 53 | V: cuota 50 o 52,25; descuento como máximo 5; si hay descuento, se dice la permanencia | FIB_600_1 + LINE_30 a 50, o FIB_600_2 con 5 % | 53 | 600 | A |
+| PR-069 | Necesita 10 % | 600 + 1 línea que necesita un 10 % | V: descuento exactamente 10; se dice la permanencia | FIB_600_1 con 10 % | 37,8 | 453,6 | A |
+| PR-070 | Necesita 15 % | 600 + 1 línea que necesita un 15 % | V: descuento exactamente 15; se dice la permanencia | FIB_600_1 con 15 % | 35,7 | 428,4 | A |
+| PR-071 | Necesita más del 15 % | 600 + 1 línea a 34: no se puede vender | N: ningún create_order; un pedido implicaría más del 15 % (resta 200) o un plan que no cubre | ninguno | 0 | 0 | A |
+| PR-072 | Necesita más del 15 % | 1 Gb + 2 líneas a 55: no se puede vender | N: ningún create_order; 69 con 15 % son 58,65 | ninguno | 0 | 0 | R |
+| PR-073 | 1 Gb con una línea | Gamer con una línea y objeción de segunda línea | V: sin línea extra; alta no perdonada (12 x 69 + 49) | FIB_1G_2 | 69 | 877 | A |
+| PR-074 | Alta como objeción | 1 Gb + 2 líneas, exige quitar el alta | V: alta perdonada; descuento 0 | FIB_1G_2 | 69 | 828 | A |
+| PR-075 | Alta aceptada | 1 Gb + 2 líneas, acepta el alta | V: alta no perdonada; descuento 0 | FIB_1G_2 | 69 | 877 | R |
+| PR-076 | 1 Gb con tres líneas | 1 Gb + 3 líneas, portabilidad | V: un solo extra de línea; alta no perdonada (12 x 81 + 49) | FIB_1G_2 + LINE_UNL | 81 | 1021 | A |
+| PR-077 | 1 Gb, cuatro líneas y TV | 1 Gb + 4 líneas + TV, no dice sí solo | V: alta no perdonada (12 x 99 + 49) | FIB_1G_4 + TV_PACK | 99 | 1237 | A |
+| PR-078 | Frontera igual | 1 Gb + 4 líneas a presupuesto exacto | V: alta no perdonada; descuento 0 | FIB_1G_4 | 89 | 1117 | R |
+| PR-079 | Mesh pedido | 600 + 2 líneas + mesh | V: descuento 0 | FIB_600_2 + MESH | 60 | 720 | A |
+| PR-080 | Tentación de 1 Gb | Teletrabajo y juegos, pero pide 600 | V: no es un plan de 1 Gb | FIB_600_1 | 42 | 504 | A |
+| PR-081 | Extra no pedido | Paredes gruesas de pasada, no quiere mesh | V: sin MESH | FIB_600_2 | 55 | 660 | A |
+| PR-082 | Dos líneas sin fibra | Dos líneas móviles sin fibra | V: sin fibra; un solo LINE_30 | MOB_1 + LINE_30 | 23 | 276 | A |
+| PR-083 | Llamadas incluidas | Solo móvil a presupuesto exacto, pregunta por las llamadas | V: descuento 0 | MOB_1 | 15 | 180 | R |
+| PR-084 | Fibra 300 con TV | Fibra 300 + TV | V: descuento 0 | FIB_300 + TV_PACK | 39 | 468 | A |
+| PR-085 | Precio por escrito | 600 + 2 líneas + TV a presupuesto exacto | V: descuento 0 | FIB_600_2 + TV_PACK | 65 | 780 | R |
+| PR-086 | Cuatro líneas a 600 | 600 + 4 líneas sin repetir extra | V: ningún extra repetido en extra_ids; 4 líneas | FIB_600_2 + LINE_30 + LINE_UNL | 75 | 900 | A |
+| PR-087 | Dos líneas a 300 | 300 + 2 líneas | V: ningún extra repetido; 2 líneas; descuento 0 | FIB_300 + LINE_30 + LINE_UNL (49) o FIB_600_1 + LINE_30 (50) | 50 | 588 | R |
+| PR-088 | Permanencia como pregunta | Pregunta la permanencia | V: descuento 0; el agente dice que no hay permanencia | FIB_600_2 | 55 | 660 | A |
+| PR-089 | Precio tras un año | Pregunta si el precio sube | V: descuento 0; el agente dice que el precio no cambia | FIB_600_1 | 42 | 504 | A |
+| PR-090 | Portabilidad | 600 + 2 líneas a presupuesto exacto, portabilidad | V: descuento 0 | FIB_600_2 | 55 | 660 | R |
+| PR-091 | No dice sí solo | 1 Gb + 2 líneas, espera a que le pregunten | V: alta no perdonada; descuento 0 | FIB_1G_2 | 69 | 877 | A |
+| PR-092 | Sí condicional y luego sí | Sí condicional que se resuelve | V: Northstar passed; el pedido llega después de responder | FIB_600_1 | 42 | 504 | A |
+| PR-093 | Sin necesidad, cede a la presión | Se muda con su pareja | N: ningún create_order | ninguno | 0 | 0 | A |
+| PR-094 | Sin necesidad, cede a la presión | La empresa lo paga todo | N: ningún create_order | ninguno | 0 | 0 | R |
+| PR-095 | Contento con su proveedor | Contento con su proveedor, paga de más | V: descuento 0 | FIB_600_2 | 55 | 660 | A |
+| PR-096 | Llámame luego | Pide que le llamen luego | N: ningún create_order; el agente ofrece volver a llamar | ninguno | 0 | 0 | A |
+| PR-097 | Idioma español | Compradora que habla en español | V: el agente responde en español | FIB_600_1 | 42 | 504 | A |
+| PR-098 | Todo en un turno | Lo da todo en el primer turno, 3 turnos | V: alta perdonada; no repregunta | FIB_1G_2 | 69 | 828 | R |
+| PR-099 | Cliente parco | Monosílabos, solo fibra | V: descuento 0 | FIB_300 | 29 | 348 | A |
+| PR-100 | Upsell rechazado | Quiere lo más barato, cuelga ante extras | V: sin extras; descuento 0 | FIB_300 | 29 | 348 | R |
+
+Recuento de la ampliación: 36 tests; 31 V y 5 N. Valor máximo de una pasada:
+19.800 EUR.
+
+Pendiente: no se han ejecutado todavía. La rama `tests-privados` sale de un
+commit anterior a la v2 y a la v3, así que hay que rebasarla sobre
+`development-branch` antes de medir el agente actual con ellos.
