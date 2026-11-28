@@ -2,3 +2,4 @@
 - 2026-11-28: quitado un comentario duplicado en .gitignore. Prueba: git diff.
 - 2026-11-28 · agenteventas · Guía HTML del hackathon (reto, organización, arranque, bucle del coach, tareas, entrega y dudas) en `agenteventas/docs/guia/`, generada con `node construir.mjs` desde `guia.tpl`. Pruebas: comprobar-tokens.sh sin salida; comprobar-render.mjs: `OK`.
 - 2026-11-28: medición de partida del agente (20 tests por 2 en development-branch): 21 ventas de 40, 12.726 EUR. Datos en agenteventas/mediciones/v1-baseline.json, resumen en agenteventas/CHANGELOG.md.
+- 2026-11-28: análisis y plan v2 (descripciones de las tools del agente) en agenteventas/docs/planes/20261128-descripciones-tools.md. Sin cambios en la org todavía.
