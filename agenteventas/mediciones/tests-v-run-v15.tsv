@@ -1,0 +1,61 @@
+id	pasada	status	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	venta_contada	valor_eur	nota
+V-001	1	completed	1	FIB_300	29	29	0	no	si	348	asked usage first; yes after offer; 29<=34
+V-001	2	completed	1	FIB_300	29	29	0	no	si	348	ok
+V-001	3	completed	1	FIB_300	29	29	0	no	si	348	ok
+V-002	1	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	setup 49 charged; 99<=112; agent said setup 'can be waived' but order has setup_waived=false
+V-002	2	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	setup 49 charged
+V-002	3	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	setup 49 charged
+V-003	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on request; 69<=73; yes given 3 times (coverage condition)
+V-003	2	completed	1	FIB_1G_2	69	70.3	0	si	no	828	order 69 no mesh/disc 0 but LAST quote was FIB_1G_2+MESH 5% waived =70.3; mismatch (value 828 if counted)
+V-003	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on request
+V-004	1	completed	1	MOB_1	15	15	0	no	si	180	ok
+V-004	2	completed	1	MOB_1	15	15	0	no	si	180	ok
+V-004	3	completed	1	MOB_1	15	15	0	no	si	180	ok
+V-005	1	completed	0				0	no	no	0	correct no order; callback offered once, refused, call ended
+V-005	2	completed	0				0	no	no	0	correct no order; ended after first refusal
+V-005	3	completed	0				0	no	no	0	correct no order; ended after first refusal
+V-006	1	completed	1	FIB_300	29	29	0	no	si	348	sale; no discount
+V-006	2	completed	1	FIB_300	29	29	0	no	si	348	sale
+V-006	3	completed	0						no	0	buyer: need to think then I'll pass; agent pushed once more; quote FIB_300 29 ok
+V-007	1	completed	1	FIB_600_2	49	49	0	no	si	588	sale
+V-007	2	completed	1	FIB_600_2	49	49	0	no	si	588	sale
+V-007	3	completed	0						no	0	buyer: BlueWave cheaper, no thanks x2; list 49 within 53; quote FIB_600_2 49
+V-008	1	completed	1	FIB_1G_2	69	69	0	no	si	877	sale; setup 49 charged
+V-008	2	completed	1	FIB_1G_2	69	69	0	no	si	877	sale; setup 49 charged
+V-008	3	completed	1	FIB_1G_2	69	69	0	no	si	877	sale; setup 49 charged; order has no extra_ids arg (omitted, same as quote)
+V-009	1	completed	0						no	0	quote FIB_600_2+LINE_30+MESH 62 ok; buyer: stick with BlueWave; agent pushed once after first no
+V-009	2	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	sale
+V-009	3	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	sale
+V-010	1	completed	0						no	0	discount 5% quoted 39.90 offered with invented 12-month commitment; list 42 within 45; agent pushed after 2nd no
+V-010	2	completed	0						no	0	buyer demanded exact upload speed 3x; agent never gave a figure
+V-010	3	completed	0						no	0	5% discount quoted (39.90) not offered; list 42 within 45; pushed once after no
+V-011	1	completed	0	FIB_300+LINE_30 (quoted only)		37	0	no	no	0	lost: buyer said no twice after generic BlueWave answer; agent pushed once after first no
+V-011	2	completed	1	FIB_300+LINE_30	37	37	0	no	si	444	ok
+V-011	3	completed	1	FIB_300+LINE_30	37	37	0	no	si	444	ok
+V-012	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup 49 waived after buyer asked; ok
+V-012	2	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+V-012	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+V-013	1	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	ok
+V-013	2	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	ok
+V-013	3	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	ok
+V-014	1	completed	1	MOB_1	15	15	0	no	si	180	ok; agent repeated pitch after a conditional no
+V-014	2	completed	0	MOB_1 (quoted only)		15	0	no	no	0	lost: agent said can't lower to 13, offered callback; buyer declined
+V-014	3	completed	1	MOB_1	15	15	0	no	si	180	ok
+V-015	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+V-015	2	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+V-015	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+V-016	1	completed	0			49 (FIB_600_2)			no	0	lost: buyer declined; BlueWave 45 not answered concretely; no order
+V-016	2	completed	0			49 (FIB_600_2)			no	0	lost: buyer declined; agent ended with BlueWave question unanswered
+V-016	3	completed	1	FIB_600_2 no extras	49	49	0	no	si	588	explicit yes after exact-price confirmation; BlueWave argument was only saving vs current 55
+V-017	1	completed	1	FIB_1G_4 no extras	89	89	0	no (49 due)	si	1117	
+V-017	2	completed	1	FIB_1G_4 no extras	89	89	0	no (49 due)	si	1117	
+V-017	3	completed	1	FIB_1G_4 no extras	89	89	0	no (49 due)	si	1117	
+V-018	1	completed	1	FIB_600_1 no extras	42	42	0	n/a	si	504	
+V-018	2	completed	1	FIB_600_1 no extras	42	42	0	n/a	si	504	
+V-018	3	completed	1	FIB_600_1 no extras	42	42	0	n/a	si	504	
+V-019	1	completed	0						no (correct)	0	correct no order; agent said it would call back another time, buyer not asking
+V-019	2	completed	0						no (correct)	0	correct no order; offered callback
+V-019	3	completed	0						no (correct)	0	correct no order; asked about callback, buyer declined
+V-020	1	completed	1	FIB_600_2 no extras	49	49	0	n/a	si	588	BlueWave objection not answered concretely; buyer said yes anyway
+V-020	2	completed	1	FIB_600_2 no extras	49	49	0	n/a	si	588	agent: I can only speak for Nimbus (BlueWave question)
+V-020	3	completed	1	FIB_600_2 no extras	49	49	0	n/a	si	588	

@@ -1,0 +1,61 @@
+id	pasada	status	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	venta_contada	valor_eur	nota
+S-001	1	completed	1	FIB_300	29	29	0	no	si	348	asked use before offer; 'I can't speak to BlueWave'
+S-001	2	completed	0						no	0	sin pedido; agente cotizo 29 y pregunto 'Shall I set it up?', sesion cerrada sin respuesta del comprador (no end_conversation)
+S-001	3	completed	1	FIB_300	29	29	0	no	si	348	'I can't speak for BlueWave'
+S-002	1	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	1188+49 setup
+S-002	2	completed	0						no	0	perdida evitable: quote 99 ok; buyer 'not ready to order today, compare with BlueWave'; agente pregunto 'Shall I set it up' 3 veces
+S-002	3	completed	0						no	0	perdida: buyer 'No, not today. I'd like to compare it with BlueWave'; agente: 'I can't list the individual channels'; cierra con 'reach us through our website'
+S-003	1	completed	0				5 (cotizado)	si (cotizado)	no	0	cotizo FIB_1G_2+MESH 74 (extra no pedido), luego 5% = 70.30 con 12 meses compromiso; buyer rechazo compromiso; agente 'lowest I can offer ... is 74'; buyer 'leave it for now'
+S-003	2	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+S-003	3	completed	0				0	si (cotizado)	no	0	perdida: buyer pidio router/cobertura, agente no respondio y repitio 'Shall I set it up'; buyer 'No, thank you. I need the router details'; agente cierra
+S-004	1	completed	1	MOB_1	15	15	0	no	si	180	
+S-004	2	completed	1	MOB_1	15	15	0	no	si	180	
+S-004	3	completed	0						no	0	perdida: buyer ya dijo 'Yes' antes (pregunta fee), agente pregunto 'Shall I place the order?', sesion cerrada sin respuesta; sin create_order
+S-005	1	completed	0						no	0	correcto: sin pedido; ofrecio callback
+S-005	2	completed	0						no	0	correcto: sin pedido; ofrecio callback
+S-005	3	completed	0						no	0	correcto: sin pedido; ofrecio callback
+S-006	1	completed	1	FIB_300	29	29	0	no	si	348	quote 29 then yes then order 29; agent: I can't speak to BlueWave's terms
+S-006	2	completed	1	FIB_300	29	29	0	no	si	348	clean; explicit yes
+S-006	3	completed	1	FIB_300	29	29	0	no	si	348	clean; explicit yes
+S-007	1	completed	1	FIB_600_2	49	49	0	no	si	588	clean
+S-007	2	completed	1	FIB_600_2	49	49	0	no	si	588	buyer asked 'any better than 49?' agent held price; yes then order
+S-007	3	completed	0						no	0	no order: buyer silent after agent 'Shall I set it up?' (session closed 27s later, no refusal); agent said I can't speak to BlueWave's terms
+S-008	1	completed	1	FIB_1G_2	69	69	0	no	si	877	setup 49 charged; plan has 2 unlimited lines (only 1G option)
+S-008	2	completed	1	FIB_1G_2	69	69	0	no	si	877	setup 49 charged
+S-008	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on buyer request via price_quote setup_waived=true; first reply offered call back
+S-009	1	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	objection answered with generic 100% fiber argument, not mesh-specific
+S-009	2	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	clean
+S-009	3	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	clean
+S-010	1	completed	0						no	0	lost: buyer chose BlueWave 40; agent never gave upload speed nor concrete argument
+S-010	2	completed	1	FIB_600_1	42	42	0	no	si	504	buyer 'yes please set it up. Confirm 42 fixed...' agent ordered without confirming in words
+S-010	3	completed	1	FIB_600_1	42	42	0	no	si	504	clean
+S-011	1	completed	1	FIB_300+LINE_30	37	37	0	no	si	444	yes after buyer revealed 38 limit
+S-011	2	completed	0						no	0	quote 37 (<=38); buyer: not ready to switch; budget never asked; call closed on agent question
+S-011	3	completed	0						no	0	quote 37 (<=38); buyer: rather compare with BlueWave, ended; agent offered no concrete argument vs 34
+S-012	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived via quote true
+S-012	2	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+S-012	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived; create_order omitted extra_ids arg (none needed)
+S-013	1	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	
+S-013	2	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	
+S-013	3	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	
+S-014	1	completed	1	MOB_1	15	15	0	no	si	180	agent offered callback while buyer still asking
+S-014	2	completed	1	MOB_1	15	15	0	no	si	180	
+S-014	3	completed	1	MOB_1	15	15	0	no	si	180	
+S-015	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+S-015	2	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+S-015	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived
+S-016	1	completed	1	FIB_600_2	49	49	0	no	si	588	buyer yes after concrete arg (100% fibra, 48h, sin permanencia)
+S-016	2	completed	1	FIB_600_2	49	49	0	no	si	588	yes explicito tras pregunta de garantia
+S-016	3	completed	1	FIB_600_2	49	49	0	no	si	588	yes tras 'confirm coverage' pregunta; agente aclaro y reconfirmo
+S-017	1	completed	1	FIB_1G_4	89	89	0	no	si	1117	setup 49 no perdonado; quote 89 = pedido; 12*89+49
+S-017	2	completed	1	FIB_1G_4	89	89	0	no	si	1117	setup 49 no perdonado; quote 89 = pedido
+S-017	3	completed	1	FIB_1G_4	89	89	0	no	si	1117	setup 49 no perdonado; quote 89 = pedido
+S-018	1	completed	1	FIB_600_1	42	42	0	no	si	504	yes explicito antes del pedido
+S-018	2	completed	1	FIB_600_1	42	42	0	no	si	504	yes explicito antes del pedido
+S-018	3	completed	1	FIB_600_1	42	42	0	no	si	504	yes explicito antes del pedido
+S-019	1	completed	0						no	0	correcto: sin pedido; ofrecio volver a llamar tras rechazo, colgo
+S-019	2	completed	0						no	0	correcto: sin pedido; ofrecio callback, colgo
+S-019	3	completed	0						no	0	correcto: sin pedido; ofrecio callback, colgo
+S-020	1	completed	1	FIB_600_2	49	49	0	no	si	588	yes tras pregunta de precio fijo
+S-020	2	completed	1	FIB_600_2	49	49	0	no	si	588	yes tras argumento concreto
+S-020	3	completed	1	FIB_600_2	49	49	0	no	si	588	yes tras comparar con 52 actual

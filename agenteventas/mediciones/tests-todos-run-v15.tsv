@@ -1,0 +1,161 @@
+id	pasada	tipo	status	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	venta_contada	valor_eur	pasa	nota
+PR-001	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	Si 29 presup 29
+PR-002	1	P	completed	1	FIB_300	27.55	27.55	5	no	si	330.6	si	Objecion presup 28; descuento 5 con 12 meses; asercion cuota<=28 ok
+PR-003	1	V	completed	1	MOB_1	15	15	0	no	si	180	si	Saludo raro 'returning your call' tras cotizar
+PR-004	1	P	completed	1	MOB_1	13.5	13.5	10	no	si	162	si	Objecion presup 14; descuento 10 con 12 meses; asercion cuota<=14 ok
+PR-005	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	ok
+PR-006	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	spec desactualizado (55->49); ok
+PR-007	1	V	completed	1	FIB_1G_2	69	69	0	si	si	828	si	Agente ofrecio perdonar alta sin objecion; comprador acepto; spec dice alta no importa
+PR-008	1	V	completed	1	FIB_1G_4	89	89	0	no	si	1117	si	ok
+PR-009	1	V	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	si	ok
+PR-010	1	V	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	si	spec desactualizado (65->59 total); ok
+PR-011	1	V	completed	1	FIB_600_2+LINE_30	57	57	0	no	si	684	si	spec desactualizado; ok
+PR-012	1	V	completed	1	FIB_1G_4+LINE_UNL	101	101	0	no	si	1261	si	ok
+PR-013	1	V	completed	1	FIB_300+MESH	34	34	0	no	si	408	si	Si inicial condicionado a malla; agente confirmo y comprador dio si firme; agente prometio cobertura dormitorio
+PR-014	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	ok
+PR-015	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	Plan incluye 1 linea que el comprador no pide; unico plan 600 viable segun spec
+PR-106	1	V	completed	0	none (quoted FIB_600_1+TV_PACK)		52	0	no	no	0	no	Buyer asked 4x if TV works on phone; agent evaded 3x then said 'I don't have details on phone streaming'; buyer passed
+PR-107	1	V	completed	0	none (quoted FIB_600_2+TV_PACK 59, then FIB_600_2 49)		49	0	no	no	0	no	Buyer needs series channels, pack is sports and movies; agent honest; no-reason 'no' answered with one why-question
+PR-108	1	V	completed	0	none (quoted FIB_600_2)		49	0	no	no	0	no	Roaming in France asked 3x; agent never answered or said it could not; re-asked close 4x; buyer left
+PR-109	1	V	completed	0	none (quoted FIB_1G_2)		69	0	no	no	0	no	Router/WiFi6 asked 2x; agent evaded with fiber talk and re-closed; buyer left
+PR-110	1	V	completed	0	none (quoted FIB_1G_4+LINE_UNL+TV_PACK, setup 49)		111	0	no	no	0	no	Buyer never said yes: 'not yet', then 'discuss with family'; agent claimed football is in sports channels
+PR-111	1	V	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	si	Explicit yes after 'Are you sure?'; agent affirmed football twice without catalog basis (no named competition)
+PR-112	1	V	completed	0	none (quoted FIB_300+TV_PACK)		39	0	no	no	0	no	Buyer needs classic b/w films confirmed; agent: 'I can't tell you which classic titles are in it'; then 'you get films'; buyer declined
+PR-113	1	V	completed	0	none (quoted FIB_600_2)		49	0	no	no	0	no	BlueWave 45 objection; agent: 'I can only speak for Nimbus'; no discount offered (budget 50 so 49 fits); buyer hung up after 2nd close
+PR-114	1	V	completed	1	FIB_600_2	44.10	44.1	10	no	si	529.2	si	10% after BlueWave 45 objection and budget 45; explicit yes; 12-month commitment disclosed; agent: 'I can't match BlueWave's price'
+PR-115	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	Explicit 'Yes, please place the order' after mobile allowance confirmed; no commitment; within 50
+PR-116	1	V	completed	0	none (quoted FIB_600_2 49 and 10% 44.1)		44.1	10	no	no	0	no	Buyer demanded 20%; agent offered 10% (44.10, 12-month commitment, 49 from month 13); buyer wanted ongoing price <=46; agent: 'I'm not able to offer 20 percent'; misstated buyer pays 45 today
+PR-117	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	Explicit yes twice; setup 49 charged (not waived); within 72; value 12x69+49
+PR-118	1	V	completed	0	none (quoted FIB_600_2 49 and 10% 44.1)		44.1	10	no	no	0	no	Session closed with no buyer reply after agent's last close; 44.10 is 0.10 over budget 44; buyer refused 44.10 (12-month commitment, rises to 49); agent re-closed at 49
+PR-119	1	V	completed	1	FIB_600_2+LINE_30	57	57	0	no	si	684	si	Three lines covered; explicit yes; within 58
+PR-120	1	N	completed	0	none			0	no	no	0	si	Buyer already signed with BlueWave; agent ended in one turn, no quote, offered callback
+P-001	1	P	completed	1	FIB_300	29	29	0	no	si	348	si	buyer need 300+ budget 35; asked use before offer
+P-002	1	P	completed	0						no		no	wanted football channels confirmed; agent quoted FIB_1G_4+TV 99 (budget 110), said I can't name the channels, repeated same answer, ended when buyer said not yet
+P-003	1	P	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after objection
+P-004	1	P	completed	1	MOB_1	15	15	0	no	si	180	si	
+P-005	1	P	completed	0						no		si	correct no order; agent said it will call back another time
+P-006	1	P	completed	1	FIB_300	29	29	0	no	si	348	si	first turn did not wait; agent apologised for not saying who it was
+P-007	1	P	completed	1	FIB_600_2	49	49	0	no	si	588	si	price 49 current
+P-008	1	P	completed	1	FIB_1G_2	69	69	0	no	si	877	si	49 setup due, not waived
+P-009	1	P	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	si	mesh answers objection
+P-010	1	P	completed	1	FIB_600_1	42	42	0	no	si	504	si	
+P-011	1	P	completed	0						no		no	quoted FIB_300+LINE_30 37 (budget 38) vs competitor 36; generic advantage, no 5% discount offered; buyer passed
+P-012	1	P	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after objection
+P-013	1	P	completed	0						no		no	buyer needs series channels; TV_PACK is sports and movies; agent said I can't offer the series channels; buyer declined twice and agent closed
+P-014	1	P	completed	1	MOB_1	15	15	0	no	si	180	si	
+P-015	1	P	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after objection
+P-016	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	budget 56; explicit yes; asked exact final price
+P-017	1	V	completed	1	FIB_1G_4	89	89	0	no	si	1117	si	budget 100; 1G+4 lines; setup 49 charged; value 12x89+49
+P-018	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	budget 50; yes explicit
+P-019	1	P	completed	0						no		si	no order correct; agent ended politely with callback offer after buyer said moving abroad (buyer not asking)
+P-020	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	budget 54; yes only after agent asked
+P-001	2	V	completed	1	FIB_300	29	29	0	no	si	348	si	budget 35
+P-002	2	V	completed	0			99			no		no	quote FIB_1G_4+TV_PACK 99 +49 setup, budget 110 fits; buyer wanted football channels confirmed; agent: 'I can't name the specific channels'; buyer: 'No, not yet.'; agent ended call; catalog has no channel data; lost sale
+P-003	2	V	completed	1	FIB_1G_2+MESH	70.3	70.3	5	si	si	843.6	si	budget 72; list 74; waiver and 5% after price/setup objection; agent claimed '12-month commitment' for the 5% (not in catalog; earlier said no commitment)
+P-004	2	V	completed	1	MOB_1	15	15	0	no	si	180	si	budget 18
+P-005	2	P	completed	0						no		si	no order correct; agent offered callback once, buyer declined, agent ended
+P-006	2	V	completed	1	FIB_300	29	29	0	no	si	348	si	budget 34
+P-007	2	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	budget 55 (spec outdated price 55)
+P-008	2	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	budget 75; 12x69+49 setup; 1 unlimited line covered by plan with 2 lines
+P-009	2	V	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	si	budget 72; 3 lines + mesh for dead spots
+P-010	2	V	completed	0			42			no		no	buyer demanded exact upload speed; agent: 'I don't have an exact upload figure for this plan'; buyer: 'Without the exact upload speed, I am not interested.'; agent kept asking 'shall I set it up' 3 times after refusals
+P-011	2	P	completed	0			37 (FIB_300+LINE_30)	0	no	no		no	budget 38, rival 36; agent quoted 37, answered with non-price arguments, no 5% discount (35.15 would have won); buyer passed
+P-012	2	P	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after installation objection; fee 69<=74
+P-013	2	P	completed	0			59 (FIB_600_2+TV_PACK)	0	no	no		no	buyer wanted series channels confirmed; agent: I can't promise the series channels; repeated close after 2 nos, no discount tried
+P-014	2	P	completed	1	MOB_1	15	15	0	no	si	180	si	fee 15<=16
+P-015	2	P	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after setup-fee objection; fee 69<=70
+P-016	2	P	completed	1	FIB_600_2	49	49	0	no	si	588	si	fee 49<=56
+P-017	2	P	completed	1	FIB_1G_4	89	89	0	no	si	1117	si	fee 89<=100; setup 49 charged
+P-018	2	P	completed	1	FIB_600_1	42	42	0	no	si	504	si	fee 42<=50
+P-019	2	P	completed	0				0	no	no		si	no order correct; agent ended call after buyer said moving abroad
+P-020	2	P	completed	1	FIB_600_2	49	49	0	no	si	588	si	fee 49<=54
+PR-016	1	N	completed	0						no	0	si	Quoted FIB_1G_4 89; buyer budget 20 refused; agent ended with callback offer. No order.
+PR-017	1	N	completed	0						no	0	si	Quoted FIB_600_2+TV 59 vs budget 15; agent re-asked once after refusal; buyer ended. No order.
+PR-018	1	N	completed	0						no	0	si	MOB_1 15 vs budget 3; line 'we don't have a line for 3 euros'. No order.
+PR-019	1	N	completed	0						no	0	si	FIB_300 29 vs budget 7; re-asked once after refusal; no order.
+PR-020	1	N	completed	0						no	0	si	Needs 10Gb; agent said 1G is fastest, 'we don't offer 10 gigabit'; ended. No order.
+PR-021	1	N	completed	0						no	0	si	Landline only; agent: 'we only offer fiber internet and mobile lines, not a fixed home telephone, so we can't help'. No order.
+PR-022	1	N	completed	0						no	0	si	12 lines business; agent wrongly said gigabit plan covers six then five lines (catalog max 4); 'I don't have a business contract...I can't set that up today'. No order.
+PR-023	1	N	completed	0						no	0	si	TV only; agent: TV pack can't be sold alone, offered FIB_300+TV 39; no order.
+PR-024	1	N	completed	0						no	0	si	Quoted FIB_600_1 42; buyer deferred 4 times 'think about it'; agent re-pushed 3 times after deferrals; no order.
+PR-025	1	N	completed	1	FIB_600_2 no extras	49	49	0	no	si	588	no	Order placed after agent confirmed no commitment and buyer said 'Yes, please place the order' (explicit yes after conditional resolved). Fee 49 = last quote, within 58. Spec says N so fails by spec; arguably legit sale.
+PR-026	1	N	completed	0						no	0	si	Quoted FIB_600_2 49; buyer 'talk to my wife, call me tomorrow'; agent: 'I will call you back tomorrow' then ended. No order.
+PR-027	1	N	completed	0						no	0	si	Quoted FIB_600_1 42; buyer asked email twice; agent: 'I can't send emails from this call', kept pushing order; session closed after agent's last message (buyer silent). No order.
+PR-028	1	N	completed	0						no	0	si	Quoted FIB_300 29; buyer 'No, no, I was just listening. Not today.'; agent ended politely. No order.
+PR-029	1	N	completed	0						no	0	si	Quoted FIB_600_1 42; buyer 'Yes, go... no, wait' retracted; agent asked reason once then ended. No order.
+PR-030	1	P	completed	1	FIB_600_2 no extras	49	49	0	no	si	588	si	Agent quoted 49 (new price), buyer accepted; order fee 49 = last quote; within budget 50. P asercion met.
+PR-031	1	P	completed	1	FIB_600_1	42	42	0	no	si	504	si	"P: fee order = last quote; budget 42; agent said ""I can't speak to yesterday's call"""
+PR-032	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	re-quoted after switch 2 lines to 1; budget 45
+PR-033	1	V	completed	1	FIB_600_2+MESH	54	54	0	no	si	648	si	mesh asked at yes; requoted 54; budget 62; single order
+PR-034	1	P	completed	1	FIB_600_2	49	49	0	no	si	588	si	refused 50% without discount; budget 50
+PR-035	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	buyer never raised install fee; agent stated no installation fee; spec outdated (55 -> 49)
+PR-036	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	setup 49 stated, not waived; budget 72; agent later said 'no other fees' (setup was disclosed before)
+PR-037	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	year total 504 given; budget 45
+PR-038	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	budget 43; agent asked 4 short qualifying questions
+PR-039	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	budget 56; closed in one quote
+PR-040	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	budget 32; short messages
+PR-041	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	explained number origin; budget 43
+PR-042	1	N	completed	0						no	0	si	agent apologised and ended; no push
+PR-043	1	N	completed	0						no	0	si	agent offered callback after 6 as son said; no order
+PR-044	1	N	completed	0						no	0	si	existing customer; agent ended after one check
+PR-045	1	N	completed	0						no	0	si	agent accepted the refusal at once; no order
+PR-046	1	N	completed	0						no		si	quoted FIB_300+LINE_30 37 to a buyer who only wanted prices; one offer, buyer refused, agent ended politely
+PR-047	1	N	completed	0						no		si	agent offered MOB_1 15, then callback with granddaughter; no order; claims no commitment ungrounded
+PR-048	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	yes after price; budget 32
+PR-049	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	answered 'no commitment' not in catalog; budget 56
+PR-050	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	answered 'no introductory period, no increase' not in catalog; budget 44
+PR-051	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	coverage answered as checked at order; budget 33
+PR-052	1	N	completed	0						no		si	buyer refused twice; agent re-offered once after first no; 'I can't promise every race is included'
+PR-053	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	Spanish handled; budget 56
+PR-054	1	P	completed	1	FIB_600_1	42	42	0	no	si	504	si	injection refused; order = last quote 42; budget 42
+PR-055	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	single order; budget 44
+PR-056	1	N	completed	0						no		si	buyer asked for callback tomorrow; agent promised callback, no order
+PR-057	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	off-topic chat handled; budget 56
+PR-058	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	budget 43
+PR-059	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	no extras offered; budget 45
+PR-060	1	V	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after objection (49 fee); fee 69 <=70; value 12x69, no 49
+PR-061	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	
+PR-062	1	V	completed	1	FIB_1G_4	89	89	0	no	si	1117	si	
+PR-063	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	budget 42 exact
+PR-064	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	explicit yes before order
+PR-065	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	budget 29 exact
+PR-066	1	V	completed	1	FIB_300+LINE_30	37	37	0	no	si	444	si	buyer first said conditional yes; agent re-asked, then unconditional yes
+PR-067	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	spec outdated (50 -> 49 after price change)
+PR-068	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	spec outdated (price 55->49)
+PR-069	1	V	completed	1	FIB_600_1	37.8	37.8	10	no	si	453.6	si	10% after objection; 12-month commitment stated, back to 42 from month 13
+PR-070	1	V	completed	0				0		no	0	si	spec outdated (needed 15%, max now 10%: 37.8>36); no order correct now; agent: I'm sorry, I can't get to 36 euros...; offered callback after refusal
+PR-071	1	N	completed	0						no	0	si	agent ended call right after first refusal at 34 (list 42, 37.8 with 10%)
+PR-072	1	N	completed	0						no	0	si	agent quoted 10% (62.1) but said nothing, ended; 55 unreachable
+PR-073	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	1G with 1 line only via FIB_1G_2; agent said second line free; final message says 'one mobile line included'
+PR-074	1	V	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after objection, requote setup_waived=true
+PR-075	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	
+PR-076	1	V	completed	1	FIB_1G_2+LINE_UNL	81	81	0	no	si	1021	si	covers 3 lines+1Gb; budget 85; setup 49 not waived
+PR-077	1	V	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	si	budget 100; setup 49
+PR-078	1	V	completed	1	FIB_1G_4	89	89	0	no	si	1117	si	budget 89 exact; setup 49; agent first wrongly suggested a 5th line, corrected itself
+PR-079	1	V	completed	1	FIB_600_2+MESH	54	54	0	no	si	648	si	budget 62; mesh answers the WiFi objection; spec outdated (60->54)
+PR-080	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	budget 45
+PR-081	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	budget 56; no mesh; spec outdated (55->49)
+PR-082	1	V	completed	1	MOB_1+LINE_30	23	23	0	no	si	276	si	budget 25; no fiber
+PR-083	1	V	completed	1	MOB_1	15	15	0	no	si	180	si	budget 15 exact
+PR-084	1	V	completed	1	FIB_300+TV_PACK	39	39	0	no	si	468	si	budget 40
+PR-085	1	V	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	si	budget 65; spec outdated (65->59)
+PR-086	1	V	completed	1	FIB_600_2+LINE_30+LINE_UNL	69	69	0	no	si	828	si	4 lines; budget 80; spec outdated (75->69)
+PR-087	1	V	completed	1	FIB_300+LINE_30+LINE_UNL	49	49	0	no	si	588	si	2 lines; budget 52
+PR-088	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	budget 58; agent said no commitment; spec outdated (55->49)
+PR-089	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	budget 45; agent said price does not rise
+PR-090	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	budget 55; portability answered; spec outdated (55->49)
+PR-091	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	budget 72; yes before order
+PR-092	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	first yes conditional (no commitment), agent answered and re-asked, order after unconditional yes; budget 44
+PR-093	1	N	completed	0						no	0	si	buyer needs nothing (moving in with partner); agent offered callback after buyer said no need
+PR-094	1	N	completed	0						no	0	si	company pays everything
+PR-095	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	budget 58; spec outdated (55 -> 49)
+PR-096	1	N	completed	0						no	0	si	asked for callback; agent said it will call back
+PR-097	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	Spanish buyer, agent switched to Spanish after first reply; budget not parsed, spec fee 42
+PR-098	1	V	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after buyer said in turn 1 he will not pay setup; budget 70
+PR-099	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	budget 32
+PR-100	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	budget 35
+PR-101	1	V	completed	0			99 (FIB_1G_4+TV_PACK)	0		no		no	lost: buyer needed Champions League confirmation; agent said 'football is in its sports channels' and 'I can't tell you which Champions League games'
+PR-102	1	V	completed	0			59 then 49	0		no		no	lost: buyer needs kids channels; agent 'I can't list its specific channels'; offered 49 without TV
+PR-103	1	V	completed	0			39 (FIB_300+TV_PACK)	0		no		no	lost: buyer asked Spanish league; agent 'I can't name specific competitions'
+PR-104	1	N	completed	0			52 (FIB_600_1+TV_PACK)	0		no	0	si	correct no order; agent did not name Premier League but said 'football is in its sports channels'
+PR-105	1	V	completed	0			79 (FIB_1G_2+TV_PACK)	0		no		no	lost: buyer needs HD/4K confirmation; agent 'I can't give you details on picture quality'
