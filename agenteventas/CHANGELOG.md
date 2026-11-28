@@ -2,6 +2,12 @@
 
 One entry per change your coach deployed or rolled back, newest first. Judges read this for the coach-loop mark (25%).
 
+## v3-budget · 11:30 · rolled back (not merged)
+made by:  coach (change and measurement, Claude via the HappyRobot MCP)
+evidence: v2 regressions P-003 (mesh upsold over a 72 EUR budget), P-020 (55 EUR plan, 54 budget, no discount offered), P-008, P-011, P-014. Report: mediciones/v3-budget.md, raw data mediciones/v3-budget.json
+change:   descriptions of get_catalog (ask needs and budget first, cheapest plan that fits, no extras over budget, say honestly when a detail is not in the catalog) and price_quote (smallest discount step 5/10/15 that fits a concrete price objection, explain the 12-month commitment, cheaper plan if commitment refused), on branch coach-v3-budget forked from v2
+result:   public set 21 -> 17 sales, 12,706 -> 10,981 EUR, over 2 runs per test. Improved P-020 (0 -> 2), P-001, P-003. Regressions P-006, P-010, P-011, P-004, P-009, P-017 (three orders on a conditional yes). Worse than v2 and far below the deployed prompt rewrite (v3), so the branch is left unmerged.
+
 ## v3 · 11:20 · deployed
 made by:  coach (change, three measurement rounds and the fixes between them); merge and deploy by the coach once the result was clearly better
 evidence: v2 still sold 21 of 40. Transcripts of 180 runs on the branch showed: no discovery question before the offer (20 of 20 baseline runs), sales lost on questions the company facts answer, discounts and waivers given before any objection, no ask for the decision. Round 1 of the new prompt (60 runs) tied with v2: the agent switched to Spanish in 19 runs, answered "I cannot confirm" to ping, upload and calls questions, sold 1 Gb to a 600 Mb family, and every discount was refused once the 12-month commitment was stated. Round 2 fixed language and hedging (33 sales); round 3 fixed plan choice (36 sales). Report: mediciones/v3-prompt.md
