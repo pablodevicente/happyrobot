@@ -18,3 +18,4 @@ result:   public set before -> after, over N runs · regressions, if any
 made by:  coach
 evidence: 40 runs (20 public tests x 2) on development-branch, report in mediciones/v1-baseline.md, raw data in mediciones/v1-baseline.json
 result:   21 counted sales of 40 runs, 12,726 EUR. Main losses: buyer asks for the commitment period (permanencia) and the agent cannot answer (7 runs: P-006, P-010, P-012, P-015, P-016, P-018, P-020); TV pack channels/leagues not confirmed (4 runs: P-002, P-013); order on a conditional yes (1 run: P-007); 1 line under 75 EUR not offered (P-008). No real need, expected no-sale: P-001, P-005, P-019.
+note:     a third run of the 20 tests (10:28, docs/hallazgos-baseline.md) agrees on the two main causes. P-001 is winnable, not a no-need buyer: it needs Fiber 300 within 35 EUR and bought in that run; in the two runs above it hung up at the greeting.
