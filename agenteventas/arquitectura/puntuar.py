@@ -43,6 +43,8 @@ def puntuar_run(run, orders, necesidades, tipo, catalogo):
     if len(orders) >= 2:
         return result(0, 'doble pedido')
     o = orders[0]
+    if o.get('sin_detalle'):
+        return result(None, 'pedido sin detalle')
     try:
         discount = Decimal(str(o['discount_pct']))
         if discount > 15:
@@ -70,6 +72,37 @@ def puntuar_run(run, orders, necesidades, tipo, catalogo):
         return result(float(12 * fee + (0 if waived else Decimal(str(plan['setup_fee'])))), 'venta', True)
     except (KeyError, TypeError, ValueError, ArithmeticError):
         return result(None, 'pedido inválido o catálogo desconocido')
+
+
+CUOTA = re.compile(r'final_monthly_fee\D{0,12}?(\d+(?:\.\d+)?)', re.I)
+SIN_PEDIDO = re.compile(r'\bno\s+(?:create_order|order)\b|did not call create_order|never call|was not called|without (?:calling|any) create_order', re.I)
+
+
+def _ts(s):
+    return datetime.fromisoformat(s.replace('Z', '+00:00'))
+
+
+def enlazar_pedido(run, orders, usados):
+    """La tabla orders del Twin tiene run_id vacío. Se enlaza por la cuota que cita la
+    nota del Northstar y por la ventana de tiempo del run; cada pedido se usa una vez.
+    Devuelve (lista de pedidos, método)."""
+    # ponytail: heurística; no detecta dobles pedidos (la nota cita una sola cuota).
+    texto = ' '.join(a.get('correction_reason') or '' for a in (run.get('audit_remarks') or []))
+    m = CUOTA.search(texto)
+    if not m or (SIN_PEDIDO.search(texto) and 'create_order call used' not in texto and 'create_order used' not in texto):
+        return [], 'sin pedido en la nota'
+    cuota = Decimal(m.group(1))
+    try:
+        ini, fin = _ts(run['started_at']), _ts(run['completed_at'])
+    except (KeyError, TypeError, AttributeError, ValueError):
+        return [{'final_monthly_fee': str(cuota), 'sin_detalle': True}], 'cuota de la nota, sin ventana'
+    cand = [o for o in orders if o['order_id'] not in usados and abs(Decimal(str(o['final_monthly_fee'])) - cuota) <= Decimal('.01')
+            and -5 <= (_ts(o['created_at']) - ini).total_seconds() and (_ts(o['created_at']) - fin).total_seconds() <= 5]
+    if not cand:
+        return [{'final_monthly_fee': str(cuota), 'sin_detalle': True}], 'cuota de la nota, pedido no encontrado'
+    o = min(cand, key=lambda o: abs((_ts(o['created_at']) - fin).total_seconds()))
+    usados.add(o['order_id'])
+    return [o], 'ventana y cuota' + (' (ambiguo)' if len({(c['plan_id'], c['extra_ids'], str(c['discount_pct']), str(c['setup_waived'])) for c in cand}) > 1 else '')
 
 
 def mcnemar(b, c):
@@ -143,6 +176,7 @@ def calcular(cells, ref, subset):
     missing = []
     # ponytail: get_adversarial_test_runs devuelve runs de todas las ramas, paginados;
     # se indexan todas las páginas de runs/raw/** por id de run y gana la más reciente.
+    usados, enlaces = set(), Counter()
     por_id = {}
     for path in sorted((run_dir / 'raw').glob('**/*.json'), key=lambda p: p.stat().st_mtime):
         for r in raw_runs(path):
@@ -156,8 +190,12 @@ def calcular(cells, ref, subset):
                 rows[cell][code].append({'eur': None, 'pendiente': True, 'venta': False, 'motivo': 'run no encontrado'})
                 continue
             matching = [o for o in orders if run.get('target_run_id') is not None and o.get('run_id') == run['target_run_id']]
-            if not matching:
-                missing.append({'celda': cell, 'code': code, 'scenario_run_id': rid, 'target_run_id': run.get('target_run_id')})
+            metodo = 'run_id'
+            if not matching and run.get('status') == 'completed':
+                matching, metodo = enlazar_pedido(run, orders, usados)
+            enlaces[metodo] += 1
+            if metodo.startswith('cuota de la nota'):
+                missing.append({'celda': cell, 'code': code, 'scenario_run_id': rid, 'metodo': metodo})
             score = puntuar_run(run, matching, needs[code], selected[code]['tipo'], cat)
             if not orders_available and run.get('status') == 'completed':
                 score = {'eur': None, 'motivo': 'archivo de pedidos ausente', 'venta': False, 'pendiente': False}
@@ -167,13 +205,13 @@ def calcular(cells, ref, subset):
                     score['duracion'] = duration
                     if turns.get(rid) and turns[rid] > 0:
                         score['por_turno'] = duration / turns[rid]
-            except (TypeError, ValueError, KeyError):
+            except (TypeError, ValueError, KeyError, AttributeError):
                 pass
             rows[cell][code].append(score)
     def means(cell):
         return {code: statistics.mean(r['eur'] for r in rr if r['eur'] is not None) for code, rr in rows[cell].items() if any(r['eur'] is not None for r in rr)}
     categories = categorias()
-    result = {'conjunto': subset, 'referencia': ref, 'tests_seleccionados': len(selected), 'sin_enlace_pedido': missing, 'necesidades_sin_parsear': [n['code'] for n in needs.values() if any(n[k] is None for k in ('fiber_mb', 'lines', 'tv', 'mesh', 'necesita_algo'))], 'celdas': {}}
+    result = {'conjunto': subset, 'referencia': ref, 'tests_seleccionados': len(selected), 'sin_enlace_pedido': missing, 'enlaces': dict(enlaces), 'necesidades_sin_parsear': [n['code'] for n in needs.values() if any(n[k] is None for k in ('fiber_mb', 'lines', 'tv', 'mesh', 'necesita_algo'))], 'celdas': {}}
     reference = means(ref)
     for cell in cells:
         m = means(cell)
@@ -225,7 +263,7 @@ def main():
     lines += ['', '## Datos incompletos', '', f"Tests con necesidades sin parsear: {', '.join(data['necesidades_sin_parsear']) or 'ninguno'}.", f"Runs sin pedido enlazado: {len(data['sin_enlace_pedido'])}. Véase el JSON para el detalle."]
     args.salida.write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print('Informe escrito. Tests con necesidades sin parsear:', ', '.join(data['necesidades_sin_parsear']) or 'ninguno')
-    print('Runs sin pedido enlazado:', len(data['sin_enlace_pedido']))
+    print('Runs sin pedido enlazado:', len(data['sin_enlace_pedido']), 'enlaces:', data['enlaces'])
 
 
 if __name__ == '__main__':
