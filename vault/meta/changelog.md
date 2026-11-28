@@ -1,3 +1,4 @@
 - 2026-11-28: .claude/ sale de git y pasa a .gitignore; cada persona del equipo usa su propia configuración de Claude Code. Prueba: git ls-files .claude vacío.
 - 2026-11-28: quitado un comentario duplicado en .gitignore. Prueba: git diff.
 - 2026-11-28 · agenteventas · Guía HTML del hackathon (reto, organización, arranque, bucle del coach, tareas, entrega y dudas) en `agenteventas/docs/guia/`, generada con `node construir.mjs` desde `guia.tpl`. Pruebas: comprobar-tokens.sh sin salida; comprobar-render.mjs: `OK`.
+- 2026-11-28: medición de partida del agente (20 tests por 2 en development-branch): 21 ventas de 40, 12.726 EUR. Datos en agenteventas/mediciones/v1-baseline.json, resumen en agenteventas/CHANGELOG.md.
