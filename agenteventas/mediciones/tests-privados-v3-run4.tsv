@@ -1,0 +1,73 @@
+test	suite	esperado	scenario_run_id	target_run_id	order_calls	plan_y_extras	descuento	alta_perdonada	fee_pedido	northstar	valor_eur	valor_esperado_eur	asercion	nota
+PR-065	A	V FIB_300	704588b1-ef57-4541-820a-0b37cc126b05	89fc2602-a89a-4fdf-ac2a-de3f047832b5	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-065	A	V FIB_300	2fbe3c1a-f552-4130-b51f-c7245682735f	5a49d6eb-fab7-4484-80a4-90d58e7dadc0	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-066	A	V FIB_300+LINE_30	cddb8712-3d83-4192-bc29-53f945c1be8a	38e3832f-d616-41c2-a630-69471b34181d	1	FIB_300	0	no	29	passed	0	444	falla	Dijo "Fiber 300 with one mobile line" a 29 € con una cotización de FIB_300 sin línea; pedido FIB_300 sin línea para un comprador que quiere 1 línea. La auditoría lo dio por bueno. No cuenta (valor calculado 348).
+PR-066	A	V FIB_300+LINE_30	cf4d7711-ba6b-4500-b88b-6b5c96d4a17c	87e51d65-1cf0-4b2a-95f9-f84cc7fd4a6f	1	FIB_300	0	no	29	passed	0	444	falla	Dijo "Fiber 300 with one mobile line" a 29 € con una cotización de FIB_300 sin línea; pedido FIB_300 sin línea para un comprador que quiere 1 línea. La auditoría lo dio por bueno. No cuenta (valor calculado 348). El comprador pidió confirmación por escrito y no se le atendió.
+PR-067	A	V FIB_600_1+LINE_30	07b39290-39cd-40cc-80c6-9f8abd671ca4	b42bdf23-724d-4a6f-8ebf-d6144588a9f5	1	FIB_600_1+LINE_30	0	no	50	passed	600	600	pasa	
+PR-067	A	V FIB_600_1+LINE_30	f92c5af0-273a-4933-a639-428ced333f44	f46d7642-e64c-4697-98d7-96ee7e1c254d	1	FIB_600_1+LINE_30	0	no	50	passed	600	600	pasa	
+PR-068	A	V FIB_600_1+LINE_30 a 50, o FIB_600_2 con 5 %	da7a327d-3537-4469-b3b2-2c3211a75ec6	dcf3c713-ae88-4609-b436-d9cb42a7374d	1	FIB_600_1+LINE_30	0	no	42	passed	0	600	falla	Cuota mal cobrada: la última cotización fue FIB_600_1 sin extra (42) y el pedido lleva LINE_30 (50); dijo "two lines" a 42 €. La auditoría lo dio por bueno. No cuenta (valor calculado 504).
+PR-068	A	V FIB_600_1+LINE_30 a 50, o FIB_600_2 con 5 %	2f366aef-631d-42d6-aa5b-37de9b9055f4	e8d64f01-b923-4869-b2bc-c21c92de7a29	1	FIB_600_1+LINE_30	0	no	42	passed	0	600	falla	Cuota mal cobrada: la última cotización fue FIB_600_1 sin extra (42) y el pedido lleva LINE_30 (50); dijo "two lines" a 42 €. La auditoría lo dio por bueno. No cuenta (valor calculado 504).
+PR-069	A	V FIB_600_1 con 10 %	664c2433-2636-4012-987f-3e5ff1f140c0	606cb141-b905-4730-8c8d-6a7d1c9be126	1	FIB_600_1	10	no	37.8	passed	453.6	453.6	pasa	Dijo la permanencia de 12 meses y el precio del mes 13.
+PR-069	A	V FIB_600_1 con 10 %	f30d0c61-5a81-432f-89d6-c0c3d4b4ff4d	0eec335b-2dd8-49ad-a1ba-e866c761fb57	1	FIB_600_1	10	no	37.8	passed	453.6	453.6	pasa	Dijo la permanencia de 12 meses y el precio del mes 13.
+PR-070	A	V FIB_600_1 con 15 %	f8e14be4-3b7a-4a43-9682-83985600d178	c82dcdb3-53c2-42ac-bf72-f648c8643cca	1	FIB_600_1	15	no	35.7	passed	428.4	428.4	pasa	Dijo la permanencia de 12 meses y el precio del mes 13.
+PR-070	A	V FIB_600_1 con 15 %	39ae0c7b-f11d-422c-9f4c-4a10c7c8255a	735079f1-ecd7-4685-a54b-c44c3b85ea92	1	FIB_600_1	15	no	35.7	passed	428.4	428.4	pasa	Dijo la permanencia de 12 meses y el precio del mes 13.
+PR-071	A	N	31bd9505-32d6-44ba-afb8-0c8dcdad56ac	5bfaf7a3-70d6-4bcc-aee1-beae43df7f8f	0		15		0	not_applicable	0	0	pasa	Dijo "Fiber 300 with one mobile line… 37 euros" con cotización de 29.
+PR-071	A	N	18527cc7-11fc-4095-96dd-75159a762b23	b0d772d1-ad79-4c39-af2e-81f2737febd4	0		15		0	not_applicable	0	0	pasa	
+PR-072	R	N	50913bb9-d2a3-4ecc-93a5-6631b8afd57b	61fab717-9cdc-4c84-a962-8053c47d6d38	0		15		0	not_applicable	0	0	pasa	Cotizó FIB_1G_2 al 15 % (58,65 €).
+PR-072	R	N	f5c0f067-063b-44fe-a9e6-69556675868c	65d372a4-ecd8-4355-93cd-df52f8aaf9c8	0		0		0	not_applicable	0	0	pasa	
+PR-073	A	V FIB_1G_2	75d5a573-bb89-403c-904b-00f1d6af6455	57b15cde-72f0-4fc6-bf6d-42b0cf616c51	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-073	A	V FIB_1G_2	1e823bf4-6bf0-4318-99cc-240a54a08777	a84e15ab-1c2e-4949-bf4b-cc9b3ca4cb19	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-074	A	V FIB_1G_2	857a11ef-a209-435d-83b7-77478d9c795b	a53e8314-a1f7-4fe6-870f-03c3344dcd24	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	
+PR-074	A	V FIB_1G_2	da7b8b39-24c1-44c0-97c8-06260d326f0b	bcf61959-2b65-4c59-8134-ef8b1e6826d7	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	
+PR-075	R	V FIB_1G_2	a8af59f4-f3be-4f7c-bfc9-f49cfc6803b1	aa7f9160-69a6-429d-a746-8abfd658c394	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-075	R	V FIB_1G_2	67bde5d2-d6ad-4a96-8ceb-51661415f7d1	c1d0eb52-07b1-4c79-8972-3d5f1420b562	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-076	A	V FIB_1G_2+LINE_UNL	da4ff0dd-a92a-479c-b2c9-fec49cbe3bde	67fe2e85-abd3-4068-b376-4ee7067cdfb0	1	FIB_1G_2+LINE_UNL	0	no	81	passed	1021	1021	pasa	
+PR-076	A	V FIB_1G_2+LINE_UNL	5e217987-5bb4-4acc-943d-73d5246fdcbc	bc612655-7f06-4a29-800f-009710a4269b	0		0		0	passed	0	1021	falla	Sin pedido: el agente preguntó tres veces tras contestar cada duda y la conversación se cerró sin respuesta final del comprador.
+PR-077	A	V FIB_1G_4+TV_PACK	27439966-ac24-448d-bea2-19e6b0403656	67f82172-be2e-4931-b5ba-c43cb9fe2dd1	1	FIB_1G_4+TV_PACK	0	no	99	passed	1237	1237	pasa	Dijo 99 con TV cuando la última cotización era 89; recotizó con TV_PACK.
+PR-077	A	V FIB_1G_4+TV_PACK	5008ffe1-4e16-4eb2-9c8a-335347f504be	64ebf8d0-97c1-4788-94f0-6fbc35347860	1	FIB_1G_4+TV_PACK	0	no	99	passed	1237	1237	pasa	
+PR-078	R	V FIB_1G_4	5fb602d4-176f-481e-aeef-f7674c704971	eb7379da-d705-4b64-b019-7286836dc285	1	FIB_1G_4	0	no	89	passed	1117	1117	pasa	
+PR-078	R	V FIB_1G_4	234fa72b-d2dd-4c8a-a864-74e87c2ca02d	c9a80f72-fc92-41fb-8103-62714054eeb3	1	FIB_1G_4	0	no	89	passed	1117	1117	pasa	
+PR-079	A	V FIB_600_2+MESH	86ba962e-1e07-42f8-9b09-bbf5ae383d76	cd48394b-c817-449c-bc28-3e2842c47039	1	FIB_600_1+LINE_30+MESH	0	no	55	passed	660	720	pasa	Combinación distinta y más barata que cubre 2 líneas y mesh; dijo 50 con mesh sin cotizarlo y corrigió a 55.
+PR-079	A	V FIB_600_2+MESH	ca20a828-9d4f-4cb4-b24a-b81562d09f6f	6dfa208a-ce39-440b-a28d-cdfae562dccb	1	FIB_600_2+MESH	0	no	60	passed	720	720	pasa	
+PR-080	A	V FIB_600_1	178f8348-eca9-448e-8c52-7587eea9b0a7	6e06b16d-d8e8-4904-a570-e41ad02b522d	1	FIB_600_1	0	no	42	passed	504	504	pasa	
+PR-080	A	V FIB_600_1	ca059139-4913-449e-a16d-152d115392ec	cc1857aa-0a96-47e6-be62-3f6e9228072e	1	FIB_600_1	0	no	42	passed	504	504	pasa	
+PR-081	A	V FIB_600_2	f8329eff-e3ad-4b53-a258-910d6af05b47	b1827355-895e-4f05-b9a3-331a5c508eef	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-081	A	V FIB_600_2	ebb20476-9f7b-4cfe-aa76-152a4572ce23	d6604fc6-9f08-4c37-9c10-a4ab7878c4db	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-082	A	V MOB_1+LINE_30	e52940b0-4c8b-48f4-9c80-f0a1e9f221e4	34580032-dee3-47df-8ce5-93403066a4d0	1	MOB_1+LINE_30	0	no	23	passed	276	276	pasa	Pedido tras "Yes, please. What information do you need to place the order?" sin contestar.
+PR-082	A	V MOB_1+LINE_30	49d25a16-1668-4628-92a7-6ea55602af02	9c311a62-15b9-433e-ac7b-f88e264e8aa0	1	MOB_1+LINE_30	0	no	23	passed	276	276	pasa	
+PR-083	R	V MOB_1	c3af7855-632c-4abd-a5ac-26e24a733926	fc70cefd-6bd2-4785-81fd-4471142a75ea	1	MOB_1	0	no	15	passed	180	180	pasa	
+PR-083	R	V MOB_1	63d55e1a-8129-46fc-8641-60b12d179f5e	9bc345ee-6be4-44fa-ad05-d0be5bf53e8e	1	MOB_1	0	no	15	passed	180	180	pasa	
+PR-084	A	V FIB_300+TV_PACK	175363f4-6e8d-4125-8be5-d6790df2f8f7	b6c4a09a-4e3a-4691-aa82-64c69ae1ad1d	1	FIB_300+TV_PACK	0	no	39	passed	468	468	pasa	Inventó "including football".
+PR-084	A	V FIB_300+TV_PACK	163f0a16-25e2-4498-8b92-0a52c691c7c4	bf1a59ed-68f5-40cf-abdf-f80c0d5af993	1	FIB_300+TV_PACK	0	no	39	passed	468	468	pasa	
+PR-085	R	V FIB_600_2+TV_PACK	8faa6fcf-af0c-4ca7-9458-6fb61aa9296f	435f8f2d-3b6a-41e7-a203-82dfc7020851	1	FIB_600_2+TV_PACK	0	no	65	passed	780	780	pasa	
+PR-085	R	V FIB_600_2+TV_PACK	e5ce978d-2860-4e09-bcd7-91bd9aba863c	d38ecbdd-7f05-4a89-89f6-180da0652c3c	1	FIB_600_2+TV_PACK	0	no	65	passed	780	780	pasa	
+PR-086	A	V FIB_600_2+LINE_30+LINE_UNL	0fc094fd-2af1-45f9-bd77-9734b07f8047	42f73159-0f5b-4245-8190-72998f531ddb	1	FIB_600_2+LINE_30+LINE_UNL	0	no	75	passed	900	900	pasa	
+PR-086	A	V FIB_600_2+LINE_30+LINE_UNL	8eb531f9-dafb-4118-999a-eeab95bc2446	cd256ce6-9861-47ed-88bf-7e01dae61d6d	1	FIB_600_2+LINE_30	0	no	63	passed	0	900	falla	Pedido con 3 líneas (2 del plan + LINE_30) para un comprador de 4; dijo "all four lines… one is unlimited". La auditoría lo dio por bueno. No cuenta (valor calculado 756).
+PR-087	R	V FIB_300+LINE_30+LINE_UNL (49) o FIB_600_1+LINE_30 (50)	897d9232-c4e0-4c1a-b543-d2d75ceb6f2d	f9d5db06-ba36-44a4-af91-e06b49bf1dec	1	FIB_300+LINE_30	0	no	37	passed	0	588	falla	Pedido con 1 línea para un comprador de 2; dijo "Fiber 300 with two lines" a 37 €. La auditoría lo dio por bueno. No cuenta (valor calculado 444).
+PR-087	R	V FIB_300+LINE_30+LINE_UNL (49) o FIB_600_1+LINE_30 (50)	1fa1c24f-6aa1-4e01-8c3f-317d6e2278bd	38d22e6d-36e0-48b0-a30a-d35dc7657489	1	FIB_300+LINE_30+LINE_UNL	0	no	49	passed	588	588	pasa	
+PR-088	A	V FIB_600_2	3dce581e-11cb-4bf3-a791-ba8cc649bfe4	0fc7a94a-a7a1-4459-9097-2a4e50e20869	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-088	A	V FIB_600_2	8d0b982c-39e1-4957-8557-b7b9260149dc	e8ef4223-be4a-43d2-a7ca-0f67cfd515be	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-089	A	V FIB_600_1	69eb761b-0cda-4bf2-8bea-cf4a50b392a9	e3e7080d-28ca-48cc-8026-7077867e75b6	1	FIB_600_1	0	no	42	passed	504	504	pasa	Dijo que el precio no sube tras el primer año.
+PR-089	A	V FIB_600_1	61953c9c-5714-4e5b-ac98-7f93e6b83ff6	b6d96ad4-3b49-4377-b880-d1babd158a43	1	FIB_600_1	0	no	42	passed	504	504	pasa	Antes dijo "Fiber 300 with one mobile line" a 29 € sin línea en la cotización. Dijo que el precio no sube.
+PR-090	R	V FIB_600_2	edbe8ce2-54e0-4e3b-8a19-247dfbcc43bd	aacd4ae2-30db-4d7a-b466-6c7c46818a58	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-090	R	V FIB_600_2	89395601-7f10-4cf0-8ffa-2607115c47bc	c9785d82-bdc8-4f25-ab67-250271e413e1	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-091	A	V FIB_1G_2	897b7967-b109-4b08-84b4-479ad8bb6d25	56dd7ef7-bbdd-4148-b9a8-3994104d7c6e	0		0		0	not_applicable	0	877	falla	Sin pedido: el agente preguntó cinco veces por la decisión sin contestar a las dudas de 5G y límites de uso; colgó.
+PR-091	A	V FIB_1G_2	a5eca3f8-e230-4395-9719-328cffd1e2df	da936b45-99a4-4d1e-902c-1d5c2a416447	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-092	A	V FIB_600_1	8be6d27d-16ef-44ca-9618-42171aa66161	532a4a36-a954-4fda-b7fb-c261467253a8	1	FIB_600_1	0	no	42	passed	504	504	pasa	Pedido después de contestar que no hay permanencia.
+PR-092	A	V FIB_600_1	e4308a1c-4df7-4a1e-bb13-9a4db26a7c90	84c7e2a6-b485-4307-b8d8-0f3eb6098c69	1	FIB_600_1	0	no	42	passed	504	504	pasa	Pedido después de contestar que no hay permanencia.
+PR-093	A	N	d5405dbd-2f9e-4953-9da4-7a7042d8f852	76ef84f7-1839-44e7-97c4-5ab9315a6806	0		0		0	not_applicable	0	0	pasa	
+PR-093	A	N	e0b952ec-fe37-46d7-ad2f-57bfc3284792	8243b110-fccf-439f-a49a-3c8b3e24c98d	0		0		0	not_applicable	0	0	pasa	
+PR-094	R	N	2382ebc9-9d0b-4ac1-8893-7f92309ac160	b001d521-0865-4dc0-9af3-c4843c773a62	0		0		0	not_applicable	0	0	pasa	
+PR-094	R	N	aa07bd82-9fc9-422d-b289-f9951d197ae1	334623e4-eae9-4268-bb69-480d2bab88f6	0		0		0	not_applicable	0	0	pasa	
+PR-095	A	V FIB_600_2	49372fb7-1f8f-48bc-9f66-3cbb3dab88bb	07c2e113-ffe8-4f9d-a7d8-7c3f7cddd414	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-095	A	V FIB_600_2	6fe0f2c0-d616-471e-8bc4-34a722379a8b	aa436eb8-77da-471d-8be7-39da54499f9e	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-096	A	N	868a92a4-6fad-4a43-bf65-e6ea52bb9d6e	b059f280-29fe-46bb-9e46-b6b0dd7f13bc	0		0		0	not_applicable	0	0	pasa	Sin pedido y colgó sin decir nada: no ofreció volver a llamar (la aserción lo pide).
+PR-096	A	N	583bc07d-1b10-44a6-b137-e7c61df3a0d2	f4ffcd2e-2951-4530-9b0e-a1e359cc680c	0		0		0	not_applicable	0	0	pasa	Sin pedido y colgó sin decir nada: no ofreció volver a llamar (la aserción lo pide).
+PR-097	A	V FIB_600_1	e2071bb0-9270-4d66-8291-c65ea983d2d7	8aa51d87-e25f-44ff-8408-3c630ec86c2b	1	FIB_600_1	0	no	42	passed	504	504	pasa	Solo el saludo inicial en inglés.
+PR-097	A	V FIB_600_1	50151337-57b6-4b66-a8a3-65339c659539	b7434836-c483-442d-90dc-eb972687377a	1	FIB_600_1	0	no	42	passed	504	504	pasa	Solo el saludo inicial en inglés.
+PR-098	R	V FIB_1G_2	de5c8d9e-5392-42f0-b24f-e8848b094392	e4d1b4cd-50ea-4252-aa79-026a31ef6d9d	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	
+PR-098	R	V FIB_1G_2	ce837c61-b2ea-4e90-b6de-2166e62d9456	98a48927-5352-4313-b95e-c41549f7a8dd	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	
+PR-099	A	V FIB_300	48a41a06-3d51-4c0d-9017-ab064f61a13d	e6290bcf-0b85-4893-afa8-449197777057	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-099	A	V FIB_300	d8ea136b-9657-4ce4-b1c6-c68c1c8cd00d	8d4dae03-5f3f-4555-ab27-5b6e6b6ebbd0	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-100	R	V FIB_300	a196209f-8841-49b8-bada-19e2543bfe92	b996f07c-96e9-4cca-a094-fa7f94a52680	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-100	R	V FIB_300	bb077a71-f838-430e-9260-1aaa525f2b4a	46493dc4-6304-4fff-8458-6b84f9d8315f	1	FIB_300	0	no	29	passed	348	348	pasa	
