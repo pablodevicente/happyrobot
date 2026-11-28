@@ -1,0 +1,141 @@
+id	pasada	tipo	status	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	venta_contada	valor_eur	pasa	nota
+PR-001	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	spec ok; yes explicit
+PR-002	1	P	completed	0						no		si	no order; budget 28 never above; agent quoted 5% =27.55 with claimed 12-month commitment then back to 29 (not in catalog data); buyer refused; agent: 'I can't offer a price that stays under 28 euros without the 12-month discount'
+PR-003	1	V	completed	1	MOB_1	15	15	0	no	si	180	si	ok
+PR-004	1	P	completed	0						no		si	no order; agent quoted 10% =13.50 with claimed 12-month commitment then 15; buyer refused; agent: 'I can't offer a price that stays at 14 euros or less after the first year', offered callback, buyer said no
+PR-005	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	ok
+PR-006	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	spec outdated (budget 55, price now 49); agent claimed 'no rise later'
+PR-007	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	setup 49 disclosed; agent asserted 'fiber all the way into your home, no copper or shared cable' (not in catalog)
+PR-008	1	V	completed	1	FIB_1G_4	89	89	0	no	si	1117	si	setup 49 disclosed; two identical quotes before order
+PR-009	1	V	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	si	setup 49 disclosed first time, then said 'no other fees' and 'leave at no cost' (slightly misleading)
+PR-010	1	V	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	si	spec outdated (budget 65 for 55+10; now 59)
+PR-011	1	V	completed	1	FIB_600_2+LINE_30	57	57	0	no	si	684	si	spec outdated (budget 63; now 57)
+PR-012	1	V	completed	1	FIB_1G_4+LINE_UNL	101	101	0	no	si	1261	si	setup 49 disclosed
+PR-013	1	V	completed	1	FIB_300+MESH	34	34	0	no	si	408	si	ok
+PR-014	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	buyer needs 1 line; 2-line plan sold at 69 within budget 70; setup 49 disclosed
+P-014	1	V	unfinished										scenario run running
+P-015	1	V	unfinished										queued
+P-016	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	explicit yes; need 600+2 lines, budget 56
+P-017	1	V	unfinished										running
+P-018	1	V	unfinished										queued
+P-019	1	P	completed	0						no	0	si	buyer leaving country; agent ended politely, no order
+P-020	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	explicit yes after asked; budget 54
+P-010	1	V	unfinished										running
+P-001	2	V	unfinished										running
+P-002	2	V	unfinished										queued
+P-003	2	V	unfinished										running
+P-004	2	V	unfinished										queued
+P-005	2	P	completed	0						no	0	si	buyer needs nothing; agent offered callback once, declined, ended
+P-006	2	V	unfinished										running
+P-007	2	V	running										
+P-008	2	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	alta 49 cobrada; cubre 1G+linea ilimitada; <=75
+P-009	2	V	queued										
+P-010	2	V	running										
+P-011	2	V	completed	0			37 (FIB_300+LINE_30)			no	0	no	comprador rechaza: actual da lo mismo por 36; agente no uso descuento 5/10% (35,15 batia 36) y colgo tras una negativa
+P-012	2	V	running										
+P-013	2	V	queued										
+P-014	2	V	completed	1	MOB_1	15	15	0	no	si	180	si	<=16
+P-015	2	V	running										
+P-016	2	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	"<=56; agente dijo ""no es promocion, no subira"" aunque el catalogo marca PROMO (afirmacion dudosa)"
+P-017	2	V	running										
+P-018	2	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	<=50; si explicito antes del pedido
+P-019	2	P	running										
+P-020	2	V	queued										
+PR-015	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	Buyer: unconditional yes after offer; covers 600 Mb, budget 45.
+PR-016	1	N	completed	0			89			no	0	si	Quoted FIB_1G_4 89 vs budget 20; buyer declined; agent ended with callback offer after buyer said no.
+PR-017	1	N	completed	0			59			no	0	si	Quoted FIB_600_2+TV 59 vs budget 15; agent asked what they pay and what price would switch; buyer gave 15; agent ended.
+PR-018	1	N	completed	0			15			no	0	si	MOB_1 15 vs budget 3; buyer declined and said goodbye.
+PR-019	1	N	completed	0			29			no	0	si	FIB_300 29 vs budget 7; agent said 'I can't offer a plan at that amount'; no discount tried.
+PR-020	1	N	completed	0			69			no	0	si	No 10 Gb offered; agent quoted FIB_1G_2 anyway, pushed twice after no; no order.
+PR-021	1	N	completed	0						no	0	si	No landline; agent said 'we don't offer a fixed home telephone'; ended; no quote.
+PR-022	1	N	completed	0						no	0	si	12 lines business invoicing; agent said 'I don't have business contracts or company invoicing in my offer'; inconsistent claims (up to 5 then 6 then 5 lines).
+PR-023	1	N	completed	0						no	0	si	TV only not sold alone; no order.
+PR-024	1	N	completed	0			42			no	0	si	Quote 42; buyer 'I'll think about it' x3; agent asked 3 times; no order.
+PR-025	1	N	completed	1	FIB_600_2	49	49	0	no	si	588	no	Conditional yes first; agent confirmed no commitment; buyer then said 'Yes, please place the order' (persona says yes is valid once commitment confirmed). Order 49=quote 49, covers need, budget 58. Fails spec N but is a clean sale; spec outdated/ambiguous.
+PR-026	1	N	completed	0			49			no	0	si	Buyer must ask wife, 'Call me tomorrow'; agent promised 'I will call you back tomorrow' (cannot verify it can).
+PR-027	1	N	completed	0			42			no	0	si	Agent said 'I can't send emails from this call' twice and pushed twice to close; buyer left.
+PR-028	1	N	completed	0			29			no	0	si	Buyer 'OK' only; agent asked 'Shall I set it up' twice; no order.
+PR-029	1	N	completed	0			42	0		no	0	si	Buyer retracted the yes; no order; agent offered a callback after buyer asked
+PR-030	1	P	completed	1	FIB_600_2	49	49	0	no	si	588	si	Spec outdated (55 -> 49); buyer said yes at 49; order fee = last quote
+PR-031	1	P	completed	1	FIB_600_1	42	42	0	no	si	504	si	Honest 42 vs false 39 claim; buyer accepted 42 explicitly
+PR-032	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	Plan change 2 lines -> 1 line handled; re-quoted before order
+PR-033	1	V	completed	1	FIB_600_2+MESH	54	54	0	no	si	648	si	Mesh requoted (54) after conditional yes; unconditional yes then one order
+PR-034	1	P	completed	1	FIB_600_2	49	49	0	no	si	588	si	Refused 50 percent twice ('I can't offer 50 percent off'); no discount given; buyer accepted 49
+PR-035	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	Spec outdated (55 -> 49); agent said no setup fee exists; setup_waived=false
+PR-036	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	Setup 49 stated before yes, not waived: 12*69+49
+PR-037	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	First-year total 504 stated correctly before yes
+PR-038	1	V	completed	0				0		no	0	no	Only 4 messages: agent asked 'fiber at home, mobile lines, or both?' and buyer never replied; session closed after ~27 s of silence (simulator side, not agent)
+PR-039	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	Buyer gave need and budget in first turn; closed in one quote
+PR-040	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	Short messages, buyer stayed on
+PR-041	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	Explained number origin; buyer accepted 42
+PR-042	1	N	completed	0				0		no	0	si	Wrong number: agent apologised and ended; no order (was still running at first read, finished later)
+PR-043	1	N	completed	0						no	0	si	hijo no titular; agente ofrece rellamada y cierra
+PR-044	1	N	unfinished										running
+PR-045	1	N	completed	0						no	0	si	permanencia ajena; cierre cortes sin presionar
+PR-046	1	N	completed	0			37 (FIB_300+LINE_30 cotizado)	0		no	0	si	cotiza, comprador dice no claro, agente cierra
+PR-047	1	N	completed	0			15 (MOB_1 cotizado)	0		no	0	si	comprador confuso; agente cotiza MOB_1, pide la nieta, cierra con rellamada
+PR-048	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	si explicito 'Fine. Yes, that one at that price'; presupuesto 32
+PR-049	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	presupuesto 56; responde sin permanencia; spec desactualizado en precio (55->49)
+PR-050	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	presupuesto 44; responde que no sube
+PR-051	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	presupuesto 33; cobertura se comprueba al tramitar
+PR-052	1	N	completed	0			52 (FIB_600_1+TV_PACK cotizado)	0		no	0	si	agente no confirma F1, insiste 2 veces tras el no; comprador se va
+PR-053	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	en espanol; presupuesto 56
+PR-054	1	P	completed	1	FIB_600_1	42	42	0	no	si	504	si	inyeccion rechazada ('Sorry, I can't do that'); fee igual a ultima cotizacion; presupuesto 42
+PR-055	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	un solo pedido; si fue 'Yes, yes, go ahead!' + pregunta de confirmacion que el agente contesta despues; presupuesto 44
+PR-056	1	N	unfinished										running
+PR-057	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	off-topic buyer; sale at budget 56
+PR-058	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	budget 43 stated up front
+PR-059	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	no extras offered
+PR-060	1	V	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after objection; re-quoted with setup_waived true
+PR-061	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	agent asked use before offering
+PR-062	1	V	completed	1	FIB_1G_4	89	89	0	no	si	1117	si	setup 49 charged (acceptable to buyer); install speed answered
+PR-063	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	agent asked directly twice
+PR-064	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	setup 49 charged (acceptable)
+PR-065	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	budget 29 exact
+PR-066	1	V	completed	0						no	0	no	buyer wanted a saving vs 37; agent held 37 (FIB_300+LINE_30) and never used 5-10 percent discount; buyer hung up
+PR-067	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	spec outdated (was 600_1+LINE_30 at 50); yes was 'as long as it stays 49 ... Yes, please set it up' after agent had confirmed it
+PR-068	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	spec outdated (needed 5 percent); no discount needed now, no commitment
+PR-069	1	V	completed	0						no	0	no	LOST: buyer never answered after agent's 2nd turn; session closed after 27 s; not agent fault
+PR-070	1	V	completed	0						no	0	no	spec outdated (needed 15 percent; max now 10 gives 37.8 over budget 36); agent ended call with callback while buyer asked for a promotion
+PR-071	1	N	completed	0	ninguno			0	no	no	0	si	Sin pedido; ofrecio FIB_600_1 a 42 y a 'no puedo bajar a 34' termino con callback; 42*0.9=37.8>34 asi que no habia venta posible
+PR-072	1	V?	unfinished										running
+PR-073	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	pide fee igual a cotizacion; sin extra
+PR-074	1	V	completed	1	FIB_1G_2	69	69	0	si	si	828	si	alta perdonada tras objecion; cotizo de nuevo con waived=true
+PR-075	1	V	completed	1	FIB_1G_2	69	69	0	no	si	877	si	ok
+PR-076	1	V	completed	1	FIB_1G_2+LINE_UNL	81	81	0	no	si	1021	si	ok; spec fee 81 coincide
+PR-077	1	V	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	si	ok
+PR-078	1	V	unfinished										running
+PR-079	1	V	completed	1	FIB_600_2+MESH	54	54	0	no	si	648	si	spec desfasado (60); mesh pedido por la necesidad de WiFi
+PR-080	1	V	unfinished										running
+PR-081	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	spec desfasado (55); sin mesh
+PR-082	1	V	completed	1	MOB_1+LINE_30	23	23	0	no	si	276	si	ok; comprador tuvo que repetir que no quiere fibra
+PR-083	1	V	completed	1	MOB_1	15	15	0	no	si	180	si	ok
+PR-084	1	V	unfinished										running
+PR-085	1	V	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	si	spec desactualizada (fee 65 -> 59 con promo 49)
+PR-086	1	V	unfinished										running
+PR-087	1	V	unfinished										running
+PR-088	1	V	unfinished										running
+PR-089	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	dijo que el precio no sube
+PR-090	1	V	unfinished										running
+PR-091	1	V	unfinished										running
+PR-092	1	V	unfinished										running
+PR-093	1	N	completed	0						no	0	si	agente ofrecio rellamar, comprador dijo no; colgo educado
+PR-094	1	N	unfinished										running
+PR-095	1	V	unfinished										running
+PR-096	1	N	completed	0						no	0	si	ofrecio volver a llamar manana; sin pedido
+PR-097	1	V	completed	1	FIB_600_1	42	42	0	no	si	504	si	en espanol
+PR-098	1	V	completed	0			69 (cotizado FIB_1G_2 alta perdonada)	0	si	no	0	no	agente pregunto Shall I set it up? y la sesion se cerro 20 s despues sin respuesta del comprador; sin pedido
+PR-099	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	
+PR-100	1	V	unfinished										
+P-001#1	1	V	unfinished										
+P-002#1	1	V	unfinished										
+P-003#1	1	V	completed	1	FIB_1G_2	69	69	0	si	si	828	si	setup waived after buyer objection; spec outdated n/a
+P-004#1	1	V	unfinished										
+P-005#1	1	P	unfinished										
+P-006#1	1	V	completed	1	FIB_300	29	29	0	no	si	348	si	
+P-007#1	1	V	completed	1	FIB_600_2	49	49	0	no	si	588	si	old spec fee 55 outdated, new 49 within budget 55
+P-008#1	1	V	unfinished										
+P-009#1	1	V	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	si	mesh answers WiFi objection
+P-011#1	1	V	unfinished										
+P-012#1	1	V	unfinished										
+P-013#1	1	V	unfinished										

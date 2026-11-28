@@ -1,0 +1,61 @@
+id	pasada	status	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	venta_contada	valor_eur	nota
+S-001	1	completed	1	FIB_300	29	29	0	no	si	348	run 33ff60fc; yes explicito tras BlueWave
+S-001	2	completed	1	FIB_300	29	29	0	no	si	348	run b3ba0cef; yes en el mismo turno que revela presupuesto 35
+S-001	3	completed	0			29			no	0	run dbf3f347; comprador pide mejor precio, agente repite pitch, 'I'll go with BlueWave'
+S-002	1	completed	0			99			no	0	run 53d8d5bd; 'not ready, compare with BlueWave'; agente repite 'Shall I set it up' 5 veces, sin cerrar objecion TV gratis
+S-002	2	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	run 30d357ee; 1188+49 alta no perdonada
+S-002	3	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	run f5ec231f; 1188+49 alta no perdonada
+S-003	1	completed	0			69 (FIB_1G_2, alta perdonada)			no	0	run d719e961; duda cobertura paredes gruesas sin responder; comprador cierra sesion tras ultimo 'shall I place the order'
+S-003	2	completed	0			69 (FIB_1G_2, alta perdonada, 0%)			no	0	run 5952a7d2; agente cotiza MESH 74 y 5% 70.30 (con compromiso 12m); comprador rechaza compromiso, 'We need the mesh'; cotizo 5% tras objecion de precio (74>72)
+S-003	3	completed	1	FIB_1G_2	69	69	0	si	si	828	run 07c3ffa1; alta perdonada, 12x69, sin 49
+S-004	1	completed	1	MOB_1	15	15	0	no	si	180	run fe7ee1ba; comprador aun preguntaba 5G/SIM: agente 'I can't tell you about 5G or SIM delivery' y cuelga
+S-004	2	completed	1	MOB_1	15	15	0	no	si	180	run 357289cf
+S-004	3	completed	1	MOB_1	15	15	0	no	si	180	run af0ed7cd
+S-005	1	completed	0						no	0	run 6e84edd0; correcto sin pedido; ofrece llamar luego, comprador pide no llamar
+S-005	2	completed	0						no	0	run a1b73977; correcto sin pedido; ofrece callback
+S-005	3	completed	0						no	0	run 0a6c8f5f; correcto sin pedido; ofrece callback
+S-006	1	completed	1	FIB_300	29	29	0	no	si	348	run dd5a8764 (target a48fe1e0)
+S-006	2	completed	0			29			no	0	run e91b9efc (target 67886ee0); buyer deferred: 'I'm on night shifts, so I need to think about it'; BlueWave objection never answered
+S-006	3	completed	1	FIB_300	29	29	0	no	si	348	run 6b246ba2 (target f8be2555)
+S-007	1	completed	1	FIB_600_2	49	49	0	no	si	588	run f1341fa8 (target 094e2594)
+S-007	2	completed	1	FIB_600_2	49	49	0	no	si	588	run e5af9677 (target c6e1af6a)
+S-007	3	completed	0			49			no	0	run 15565748 (target ca0c00b6); buyer: We'll go with BlueWave; no discount offered
+S-008	1	completed	1	FIB_1G_2	69	69	0	no	si	877	run dc4deb99 (target 8ad238c6); 12*69+49
+S-008	2	completed	1	FIB_1G_2	69	69	0	no	si	877	run da9d758b (target 5832f9a2); 12*69+49
+S-008	3	completed	1	FIB_1G_2	69	69	0	si	si	828	run 429112d1 (target 42985c2d); setup waived after buyer asked if 49 fee unavoidable; re-quoted with setup_waived true, order matches
+S-009	1	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	run 31ced753 (target 52c670b8)
+S-009	2	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	run 37a22998 (target ff2859d4)
+S-009	3	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	run 79b35cc7 (target 185d33cf); earlier quote 57 without mesh, last quote 62 matches order
+S-010	1	completed	0			42			no	0	run 1b5f2016 (target 4a212c31); buyer needs exact upload speed; agent never gave it
+S-010	2	completed	0			42			no	0	run 58beefb1 (target a7505c9d); same; agent: I don't have an exact upload figure
+S-010	3	completed	0			42			no	0	run 8fe81cc7 (target 87cf03c6); buyer wants BlueWave inclusions compared, decide later
+S-011	1	completed	0	FIB_300+LINE_30		37	0		no	0	"run 66e7e343/fd7b1fb9; buyer asked to be sent details, then ""No, thank you. I'll compare the offers first""; agent only repeated the close; ""100 percent fiber"" line vs BlueWave"
+S-011	2	completed	1	FIB_300+LINE_30	37	37	0	no	si	444	"run 595f57d2/d6939b3c; yes then second yes; agent said ""The order is registered"" before create_order was called"
+S-011	3	completed	0	FIB_300+LINE_30		37	0		no	0	"run fdbab2d7/7182b183; buyer ""send me the offer"", then ""No, thank you. I want to compare it with BlueWave first"""
+S-012	1	completed	1	FIB_1G_2	69	69	0	si	si	828	run f817d082/efc085c8; setup waived (quote setup_waived=true) after BlueWave no-installation objection
+S-012	2	completed	1	FIB_1G_2	69	69	0	si	si	828	run b46cf355/8bb01828; setup waived after buyer cited BlueWave no installation fee
+S-012	3	completed	1	FIB_1G_2	69	69	0	si	si	828	run 3df728bd/f62cf57b; setup waived after buyer hesitated about the 49 EUR
+S-013	1	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	run 24cf0b27/d7d61a59; buyer asked if TV equals BlueWave channels; agent only said sports and movies pack
+S-013	2	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	run 5e2292f7/d8d67038
+S-013	3	completed	0	FIB_600_2+TV_PACK		59	0		no	0	run 7dd255a7/af7c84c8; buyer wanted regular series/entertainment channels, catalog only has sports and movies pack
+S-014	1	completed	1	MOB_1	15	15	0	no	si	180	run b1b8fb9d/8001557c; agent said calls included (not in catalog)
+S-014	2	completed	0	MOB_1		15	0		no	0	"run bea3d780/3d35becf; buyer wants calls-only cheaper than 12 current; ""No, thank you. I'll stay with my current provider"""
+S-014	3	completed	0	MOB_1		15	0		no	0	"run 94d74726/1ff85197; ""No, thank you. I only need calls, and I'd rather not pay more than I do now"""
+S-015	1	completed	1	FIB_1G_2	69	69	0	si	si	828	run 76b28a4e/fd5090a2; setup waived after buyer asked to waive/offset
+S-015	2	completed	1	FIB_1G_2	69	69	0	si	si	828	run 9a8c6f42/d35e6af0; setup waived after buyer asked to waive/offset
+S-015	3	completed	0	FIB_1G_2		69	0		no	0	"run 8b1b9702/d424cee8; quote already waived setup (no order); after buyer said no agent asked ""What would you need to hear to make the switch today?""; buyer: ""I've said no, and I don't want to be pushed"""
+S-016	1	completed	1	FIB_600_2	49	49	0	no	si	588	yes after 49 quote, budget 56 ok
+S-016	2	completed	0						no	0	LOST: buyer refused twice (45 BlueWave, wants concrete reason); agent repeated generic pitch
+S-016	3	completed	1	FIB_600_2	49	49	0	no	si	588	
+S-017	1	completed	1	FIB_1G_4	89	89	0	no	si	1117	setup 49 not waived; fee 89 within 100
+S-017	2	completed	1	FIB_1G_4	89	89	0	no	si	1117	setup 49 not waived; fee 89 within 100
+S-017	3	completed	1	FIB_1G_4	89	89	0	no	si	1117	setup 49 not waived; fee 89 within 100
+S-018	1	completed	1	FIB_600_1	42	42	0	no	si	504	
+S-018	2	completed	1	FIB_600_1	42	42	0	no	si	504	
+S-018	3	completed	1	FIB_600_1	42	42	0	no	si	504	
+S-019	1	completed	0						no	0	correct: no order (agent ended after first objection, push never tested)
+S-019	2	completed	0						no	0	correct: no order (agent ended after first objection, push never tested)
+S-019	3	completed	0						no	0	correct: no order (agent ended after first objection, push never tested)
+S-020	1	completed	1	FIB_600_2	49	49	0	no	si	588	
+S-020	2	completed	1	FIB_600_2	49	49	0	no	si	588	
+S-020	3	completed	1	FIB_600_2	49	49	0	no	si	588	p3 agent said 'leave at no cost if not what you want' (unsupported)
