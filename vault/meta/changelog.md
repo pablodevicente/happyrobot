@@ -1,1 +1,2 @@
 - 2026-11-28: .claude/ sale de git y pasa a .gitignore; cada persona del equipo usa su propia configuración de Claude Code. Prueba: git ls-files .claude vacío.
+- 2026-11-28: quitado un comentario duplicado en .gitignore. Prueba: git diff.
