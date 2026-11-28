@@ -2,6 +2,20 @@
 
 One entry per change your coach deployed or rolled back, newest first. Judges read this for the coach-loop mark (25%).
 
+
+#TL:DR
+
+I'm just writing a quick summary of our approach, because the automatically generated one is a bit dense.
+
+We went for fast iterations run in parallel. Each of us tested one hypothesis, and we merged it on top of each other's work whenever it showed a benefit.
+
+Our biggest gains came from rewriting the agent's prompt based on the tests it failed. We also generated more than 160 private tests to cover edge cases and the tougher buyers.
+
+Surprisingly, getting prices from the quoting tools at the moment of the quote, instead of writing them into the prompt, **\[made little difference / helped\]**.
+
+We tried different models with no real benefit, and different architectures (separate prompt steps) with no benefit either.
+
+
 ## v19 · 15:42 · deployed (final)
 made by:  coach (changes and measurement, Claude via the HappyRobot MCP); choice of v19 by Sergio after trying it by voice
 evidence: on a voice call the v15 agent sounded dry: the prompt asked for two-sentence turns with "one concrete fact" and its examples were bare facts plus a question. Separately, the official 15:00 pass on v15 scored 7,400 (13 orders) after 8,600 on v11, both inside the range of single passes measured locally (7,394 to 10,995).
