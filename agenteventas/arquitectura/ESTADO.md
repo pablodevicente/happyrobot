@@ -38,5 +38,27 @@ HappyRobot: `datos/ramas.json`. Sesión de autoría MCP (Classic):
 - `get_adversarial_test_runs` no pagina (nextCursor null): un fichero por
   test basta para todas las celdas.
 
+## 13:50
+
+- Lanzado todo: C00 x3 (132 tests), ablación S1..S8 x1 (30 tests), C01..C06
+  x2 (99 tests de iteración). Ramas en `datos/ramas*.json`.
+- `puntuar.py` enlaza pedidos sin run_id por ventana y cuota de la nota
+  del Northstar (orders.run_id viene vacío); Northstar not_applicable = sin
+  pedido. Reproduce la v7 pública del equipo (8.590 medidos, 9.053 aquí,
+  IC 6.189 a 12.246).
+- Tabla de fallos: `datos/fallos-v7.tsv` (las filas n/a son runs que en
+  realidad vendieron, por un fallo de detección ya corregido; las 10
+  pérdidas reales son P-002, P-003, P-011, P-013, PR-002, PR-004, PR-066,
+  PR-085, PR-098, PR-105).
+- En marcha: recolector final (`runs/raw/final/`, `runs/orders.json`,
+  `runs/consumo.json`).
+- Siguiente: `python puntuar.py --celdas C01,...,C06 --ref C00 --conjunto
+  dev --salida runs/matriz-dev.md`; ablación con `--conjunto todos`; elegir
+  2 finalistas; si gana alguna, lanzar ganadora en los 33 de reserva x2
+  (C00 ya tiene x3 en reserva); informe `mediciones/arquitectura-v7.md` y
+  ADR en `vault/adrs/`.
+- Límite: los prompts de C01 a C06 se pegaron en HappyRobot a mano por los
+  agentes y se comprobaron a ojo, no por script.
+
 - Observado: la cola de la plataforma retrasa cada run unos 6 minutos
   cuando otras sesiones lanzan baterías (`baseline-v8-all-tests`).
