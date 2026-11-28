@@ -7,3 +7,4 @@
 - 2026-11-28: medición v2 (descripciones de tools en la rama coach-v2-tools de HappyRobot): 21 ventas de 40, 12.706 EUR, igual que v1 con 7 mejoras y 5 regresiones. No se despliega. Informe en agenteventas/mediciones/v2-tools.md.
 - 2026-11-28 · agenteventas · Tests privados v2: reescritos PR-014, PR-029 y PR-016 a PR-019, y piso de cuota (80% de la lista, provisional) en los tipo P. Prueba: 18 ejecuciones nuevas, 18/18 cumplen la aserción; combinado con v1: V 96/108, N 65/66, P 15/18. Detalle en `agenteventas/mediciones/tests-privados-v2.tsv`.
 - 2026-11-28: v2 desplegada en development por decisión del equipo (PR 1 coach-v2-tools a development-branch, commit b8b8a69). CHANGELOG y mediciones/v2-tools.md actualizados.
+- 2026-11-28 · agenteventas · Prueba de permisos: create_northstar en la rama coach-v2-tools (nodo Prompt) con el usuario del equipo devuelve "User cannot perform action northstar.manage". No podemos crear ni editar northstars; no se creó nada.
