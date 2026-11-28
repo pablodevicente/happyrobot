@@ -2,11 +2,11 @@
 
 One entry per change your coach deployed or rolled back, newest first. Judges read this for the coach-loop mark (25%).
 
-## v2 · 11:30 · rolled back (not deployed)
-made by:  coach
+## v2 · 11:15 · deployed
+made by:  coach (change and measurement); merge decided by hand
 evidence: v1 lost 7 runs because the agent could not answer the commitment question (the facts are in company_docs, which no tool reads), price_quote applied the max 15% discount by default, and 1 order was placed on a conditional yes. Report: mediciones/v2-tools.md
 change:   descriptions of get_catalog (company facts: no commitment on base plans, 12 months only with discount, no other fees, portability, installation, TV pack scope), price_quote (discount_pct=0 by default, discount as last step) and create_order (only after an unconditional yes, values from last price_quote), on branch coach-v2-tools
-result:   public set 21 -> 21 sales, 12,726 -> 12,706 EUR, over 2 runs per test. Improved P-006, P-007, P-010, P-015, P-016, P-018, P-001. Regressions P-003 (upsell over budget), P-014 (unlimited calls unknown), P-020 (no auto discount, 1 EUR over budget), P-008, P-011. Mixed, so not merged.
+result:   public set 21 -> 21 sales, 12,726 -> 12,706 EUR, over 2 runs per test. Improved P-006, P-007, P-010, P-015, P-016, P-018, P-001. Regressions P-003 (upsell over budget), P-014 (unlimited calls unknown), P-020 (no auto discount, 1 EUR over budget), P-008, P-011. Mixed: the coach recommended not merging; the team chose to deploy it as the base for v3 (keeps the commitment facts). PR #1 coach-v2-tools -> development-branch, merged commit b8b8a69, deployment 01a221a2-e0a4 published on development.
 
 ## vN · HH:MM · deployed | rolled back
 made by:  coach | hand

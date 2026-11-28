@@ -63,7 +63,9 @@ Sin cambio: P-002 y P-013 (canales del pack de TV, no hay dato), P-005 y P-019 (
 
 ## Decisión
 
-No se despliega. Resultado mixto (mismas ventas, 7 mejoras y 5 regresiones), y el criterio del plan exige mejora sin regresiones. `development-branch` no se ha tocado; la rama `coach-v2-tools` queda como base de la siguiente iteración.
+Actualización (2026-11-28): el equipo decidió desplegarla como base para la v3, porque conserva la información de permanencia. Pull request 1 de `coach-v2-tools` a `development-branch`, commit de merge `b8b8a69`, desplegado en development. Antes de eso se guardó con un commit un cambio pendiente de `development-branch` (acento English en el nodo de voz).
+
+Recomendación original del coach: no se despliega. Resultado mixto (mismas ventas, 7 mejoras y 5 regresiones), y el criterio del plan exige mejora sin regresiones. `development-branch` no se ha tocado; la rama `coach-v2-tools` queda como base de la siguiente iteración.
 
 Siguiente iteración propuesta (v3, sobre `coach-v2-tools`): respetar el presupuesto del cliente antes de ofrecer extras, y usar el descuento cuando el precio de lista supera el presupuesto por poco.
 
