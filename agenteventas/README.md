@@ -39,6 +39,7 @@ ronda.
 
 ## Dónde está cada cosa
 
+- `STORY.md`: resumen de la jornada en siete pasos, para la presentación.
 - `CHANGELOG.md`: una entrada por versión desplegada o descartada (v1 a v20).
 - `mediciones/`: resultados por ejecución (`tests-*-run-*.tsv`), las
   definiciones de los tests propios (`tests-*-spec.json`) y sus
