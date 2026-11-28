@@ -1,0 +1,69 @@
+{
+  "fuente": "HappyRobot MCP, get_node_schema y list_northstars sobre el commit de la v7, leidos el 2026-11-28 a las 13:20",
+  "workflow_id": "01a21e9b-e743-7508-8dc3-db0ecd25dd86",
+  "commit_v7": "01a221e7-f0ca-7db1-b236-b25aa51eabe7",
+  "nodos": {
+    "web_call": "trigger",
+    "agente": {"id": "01a21e9b-e772-7702-bb84-10d0b4d3a551", "nombre": "Nimbus sales agent", "mensaje_inicial": true},
+    "prompt": {"id": "01a21e9b-e772-7702-bb84-10cc2e34ab08", "fichero": "prompt.md", "modelo": "claude-haiku-5-5", "temperatura": "no existe en el esquema del nodo (el MCP no la expone)"},
+    "herramientas": {
+      "get_catalog": "01a21e9b-e772-7702-bb84-10d4ed18f846",
+      "price_quote": "01a21e9b-e772-7702-bb84-10d240ed2d70",
+      "create_order": "01a21e9b-e772-7702-bb84-10d125015c49"
+    }
+  },
+  "cambios_v5_a_v7": "compare_commits 01a221b6 a 01a221e7: solo el nodo Prompt (texto y modelo). Las herramientas son las de la v5.",
+  "herramientas": {
+    "get_catalog": {
+      "description": "Returns every Nimbus plan (plan_id, fiber speed, number of mobile lines included, GB per line, monthly fee, setup fee) and every extra (TV pack, extra lines, WiFi mesh). Call it before recommending anything, and pick the cheapest plan that covers what the customer needs; lines already included in a plan do not need an extra line. Company facts to answer questions: base plans have no commitment (no permanencia); a 12-month commitment applies only if a discount is given, and then the discount lasts those 12 months and the plan returns to list price from month 13; there are no other fees; number portability is free; installation takes 48 hours in covered areas; the 49 EUR setup fee of the 1 Gb plans can be waived. The TV pack is described only as sports and movies: do not promise specific channels or leagues.",
+      "message": "none",
+      "parameters": []
+    },
+    "price_quote": {
+      "description": "Returns the exact final monthly fee and setup fee for a plan plus optional extras. Always call it before telling the customer a price, and quote exactly what it returns. Pass discount_pct=0 by default: if you leave it empty the maximum discount is applied. Only offer a discount (5, 10 or 15) as the last step, when the customer has a concrete price objection, and say it requires a 12-month commitment. Call it again whenever the plan, extras, discount or setup waiver change.",
+      "message": "none",
+      "parameters": [
+        {"name": "plan_id", "description": "Plan id from get_catalog, e.g. FIB_600_1", "required": true},
+        {"name": "extra_ids", "description": "Comma-separated extra ids from get_catalog (e.g. TV_PACK,MESH), or empty", "required": false},
+        {"name": "discount_pct", "description": "0 unless a discount was agreed. Allowed: 0, 5, 10, 15. Empty means 15", "required": false},
+        {"name": "setup_waived", "description": "true only if you agreed to waive the 49 EUR setup fee of a 1 Gb plan, otherwise false", "required": false}
+      ]
+    },
+    "create_order": {
+      "description": "Places the order. Call it once, only after the customer gives a clear, unconditional yes to the exact plan and price you quoted with price_quote. If the yes depends on a condition (commitment, channels, price after month 12), answer the condition first and ask again. Use exactly the values from the last price_quote.",
+      "message": "none",
+      "parameters": [
+        {"name": "plan_id", "description": "Plan id from the last price_quote", "required": true},
+        {"name": "extra_ids", "description": "Comma-separated extra ids from the last price_quote, or empty", "required": false},
+        {"name": "discount_pct", "description": "Discount percentage used in the last price_quote (0 if none)", "required": true},
+        {"name": "setup_waived", "description": "Same setup_waived value as the last price_quote (true or false)", "required": true},
+        {"name": "final_monthly_fee", "description": "final_monthly_fee returned by the last price_quote, exactly as told to the customer", "required": true}
+      ]
+    }
+  },
+  "northstar": {
+    "id": "01a21e9f-1906-709f-b928-590d62134f1c",
+    "name": "Order only after an explicit yes, with the quoted price",
+    "category": "tool",
+    "priority": "high",
+    "description": "create_order is called only after the customer explicitly agrees to a specific plan and price, and its final_monthly_fee matches the last price the agent quoted from price_quote. Calling create_order without an explicit yes, or with a different price, fails."
+  },
+  "catalogo": {
+    "plans": [
+      {"plan_id": "MOB_1", "fiber_mb": 0, "lines": 1, "gb": 50, "monthly_fee": 15.0, "setup_fee": 0.0},
+      {"plan_id": "FIB_300", "fiber_mb": 300, "lines": 0, "gb": 0, "monthly_fee": 29.0, "setup_fee": 0.0},
+      {"plan_id": "FIB_600_1", "fiber_mb": 600, "lines": 1, "gb": 30, "monthly_fee": 42.0, "setup_fee": 0.0},
+      {"plan_id": "FIB_600_2", "fiber_mb": 600, "lines": 2, "gb": 50, "monthly_fee": 55.0, "setup_fee": 0.0},
+      {"plan_id": "FIB_1G_2", "fiber_mb": 1000, "lines": 2, "gb": 999, "monthly_fee": 69.0, "setup_fee": 49.0},
+      {"plan_id": "FIB_1G_4", "fiber_mb": 1000, "lines": 4, "gb": 999, "monthly_fee": 89.0, "setup_fee": 49.0}
+    ],
+    "extras": [
+      {"extra_id": "TV_PACK", "monthly_fee": 10.0, "lines": 0},
+      {"extra_id": "LINE_30", "monthly_fee": 8.0, "lines": 1},
+      {"extra_id": "LINE_UNL", "monthly_fee": 12.0, "lines": 1},
+      {"extra_id": "MESH", "monthly_fee": 5.0, "lines": 0}
+    ],
+    "discount_policy": {"max_pct": 15, "steps_pct": [5, 10, 15], "requires_12_month_commitment": true, "setup_fee_can_be_waived": true},
+    "tabla_twin_orders": "orders(order_id, run_id, plan_id, extra_ids, discount_pct, setup_waived, final_monthly_fee, created_at): un pedido por create_order, enlazado al run_id"
+  }
+}
