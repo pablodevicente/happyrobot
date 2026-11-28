@@ -1,0 +1,25 @@
+{
+  "get_catalog": {
+    "description": "Returns every Nimbus plan (plan_id, fiber speed, number of mobile lines included, GB per line, monthly fee, setup fee) and every extra (TV pack, extra lines, WiFi mesh). Call it before recommending anything, and pick the cheapest plan that covers what the customer needs; lines already included in a plan do not need an extra line. Company facts to answer questions: base plans have no commitment (no permanencia); a 12-month commitment applies only if a discount is given, and then the discount lasts those 12 months and the plan returns to list price from month 13; there are no other fees; number portability is free; installation takes 48 hours in covered areas; the 49 EUR setup fee of the 1 Gb plans can be waived. The TV pack is described only as sports and movies: do not promise specific channels or leagues.",
+    "parameters": {}
+  },
+  "price_quote": {
+    "description": "Before calling, check:\n- Call before telling the customer any price; quote exactly the returned final monthly fee and setup fee.\n- Pass discount_pct explicitly: 0 by default; an empty value applies 15.\n- Use 5, 10 or 15 only as the last step for a concrete price objection, with a 12-month commitment.\n- Call again whenever the plan, extras, discount or setup waiver change.",
+    "parameters": {
+      "plan_id": "Plan id from get_catalog, e.g. FIB_600_1",
+      "extra_ids": "Comma-separated extra ids from get_catalog (e.g. TV_PACK,MESH), or empty",
+      "discount_pct": "0 unless a discount was agreed. Allowed: 0, 5, 10, 15. Empty means 15",
+      "setup_waived": "true only if you agreed to waive the 49 EUR setup fee of a 1 Gb plan, otherwise false"
+    }
+  },
+  "create_order": {
+    "description": "Before calling, check:\n- Call at most once per call, only after a clear, unconditional yes to the exact plan and price quoted with price_quote.\n- A condition or question is not a yes: answer it and ask again.\n- Use exactly the values from the last price_quote.",
+    "parameters": {
+      "plan_id": "Plan id from the last price_quote",
+      "extra_ids": "Comma-separated extra ids from the last price_quote, or empty",
+      "discount_pct": "Discount percentage used in the last price_quote (0 if none)",
+      "setup_waived": "Same setup_waived value as the last price_quote (true or false)",
+      "final_monthly_fee": "final_monthly_fee returned by the last price_quote, exactly as told to the customer"
+    }
+  }
+}
