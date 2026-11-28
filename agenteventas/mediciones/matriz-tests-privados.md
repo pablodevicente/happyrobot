@@ -272,6 +272,22 @@ de cada comprador en `tests-privados-v3-spec.json`.
 Recuento de la ampliación: 36 tests; 31 V y 5 N. Valor máximo de una pasada:
 19.800 EUR.
 
-Pendiente: no se han ejecutado todavía. La rama `tests-privados` sale de un
-commit anterior a la v2 y a la v3, así que hay que rebasarla sobre
-`development-branch` antes de medir el agente actual con ellos.
+## Primera pasada de la ampliación (agente v3, 2026-11-28)
+
+Una ejecución por test en la rama `tests-privados`, rebasada sobre
+`development-branch` con la v3. Detalle en `tests-privados-v3-run1.tsv`.
+
+- Pasan 26 de 36: V 21 de 31, N 5 de 5. Valor 13.314 EUR de 19.800 esperados.
+- Fallos del agente:
+  - Cuenta mal las líneas (PR-077, PR-078, PR-086, PR-087): vende
+    FIB_1G_2 + LINE_UNL como "cuatro líneas" y FIB_600_1 + LINE_30 como
+    cuatro. Los públicos no lo detectan porque P-017 pide 4 líneas sin
+    presupuesto ajustado. Corregido en la v5 del prompt.
+  - PR-066: dice dos precios distintos (37 y 29) en la misma llamada.
+  - PR-097: un turno en inglés ante una compradora que habla español.
+  - PR-096: cuelga sin ofrecer de palabra volver a llamar.
+- Compradores que se salieron de su guion, ya reescritos: PR-069 y PR-070
+  (ahora solo les importa el precio de los primeros 12 meses), PR-073
+  (acepta que la segunda línea no cuesta más) y PR-084 (le basta saber que
+  el pack es de deporte y cine). PR-065 y PR-073 tenían además una frase mal
+  formada.
