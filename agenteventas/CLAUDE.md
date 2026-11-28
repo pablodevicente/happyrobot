@@ -30,21 +30,24 @@ diagnostica, cambia una cosa, compara, despliega o descarta, y lo anota.
 - La rama `zz-scorer-public-...` es de la organización del hackathon. No se
   toca.
 
-## Línea base del equipo (2026-11-28, 13:15)
+## Línea base del equipo (2026-11-28, 14:20)
 
-- Desplegado en `development`: v10, modelo `claude-haiku-5-5` (commit de merge
-  `01a22214-6d57-7033-9d17-c2d88d869f4a`). Toda rama nueva sale de
+- Desplegado en `development`: v11, modelo `claude-haiku-5-5` (commit de merge
+  `01a2222e-0742-7b4e-b868-405fe21b5d24`). Toda rama nueva sale de
   `development-branch`.
 - Modelo anterior: `gpt-5.6-luna`. Alternativa medida y válida:
   `gpt-6.1-terra`. `gpt-6.1-sol` sin razonamiento no responde en los tests.
-- Tests: 132 en total (20 públicos y 112 privados, PR-001 a PR-112). Toda
-  medición pasa por los 132. Los privados están juntos en la rama `tests-todos`
+- Tests: 160 en total (20 públicos de la mañana, 20 compradores oficiales de las 13:45 recreados como S-001 a S-020 y 120 privados, PR-001 a PR-120). Toda
+  medición pasa por los 160. Los privados están juntos en la rama `tests-todos`
   (`01a221fd-3caf-7c2c-a51b-d6b3eda76b8f`). Para medir un candidato se crea una
   rama desde `tests-todos` y se rebasa sobre la rama del candidato; no se
   rebasa `tests-todos` ni `tests-privados`. Identificadores en
   `mediciones/tests-todos-ids.json`.
-- Referencia de la v10 en los 132: públicos 45 ventas de 60 y 28.038 EUR;
-  privados 100 de 112 y 45.885 EUR en una pasada.
+- Referencia de la v11: S-001 a S-020 por 3, 46 ventas de 60 y 29.409 EUR;
+  resto (140 tests, 160 ejecuciones), 137 pasan y 64.252 EUR. Precios desde
+  las 13:45: FIB_600_2 a 49 y descuento máximo del 10 %.
+- Con 60 ejecuciones de S la diferencia entre dos versiones casi iguales llega
+  a 5 ventas: no fusionar por menos que eso.
 - El recuento estricto del coach reproduce el marcador oficial con 70 EUR de
   margen (pasadas de las 10:30 y 10:45).
 - Una pasada suelta de los 20 públicos oscila unos 1.000 EUR: un cambio solo
