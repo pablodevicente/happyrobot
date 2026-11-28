@@ -2,6 +2,12 @@
 
 One entry per change your coach deployed or rolled back, newest first. Judges read this for the coach-loop mark (25%).
 
+## v11 · 13:43 · deployed
+made by:  coach (change, Claude via the HappyRobot MCP); deployed before measurement, see result
+evidence: market update at 13:15, confirmed in the Twin at 13:44: FIB_600_2 at 49 (was 55), discount_policy max_pct 10 and steps 5,10 (was 15). The v10 prompt and the price_quote description still allowed 15 percent, which is now penalised, and told the agent to move a two-line 600 customer to FIB_600_1 + LINE_30 as the cheaper option, which now costs 50 against 49.
+change:   on branch coach-v11-market-update (PR #12): valid discounts 0, 5 and 10 in the prompt and in the price_quote description and its discount_pct parameter; the cheaper-combination step no longer points to FIB_600_1 + LINE_30; examples updated to 49 and 44.10; new paragraph for a competitor's price (BlueWave at 45): say what Nimbus gives at list price, then the smallest discount that reaches it, with the 12-month commitment, and nothing about the competitor's service. No workflow change.
+result:   deployed at 13:43 without a measurement, because the old rules were a certain loss in the 13:45 round. The official 13:45 scoring ran on this commit (scorer branch zz-scorer-public-20261128-124504) and the team is first on the leaderboard after the re-score. Measurement on all tests (now 140, with 8 BlueWave buyers PR-113 to PR-120) launched at 13:50 on tests-todos-v11.
+
 ## v10 · 13:15 · deployed
 made by:  coach (change and measurement, Claude via the HappyRobot MCP)
 evidence: Anthropic's "Prompting Claude Haiku 5.5" guide, checked against the v8 prompt: the chatbot text that keeps system prompt rules in force when a user argues was missing, and the missing-detail rule named the phrases to avoid ("I cannot confirm") instead of saying what the reply should contain; explicit "I lack that detail" replies had gone from 3 runs (v7) to 8 (v9).
