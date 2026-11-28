@@ -1,0 +1,121 @@
+id	pasada	status	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	venta_contada	valor_eur	nota
+S-001	1	completed	1	FIB_300	29	29	0	no	si	348	racha_decision=1; yes tras 'Shall I set it up' 2a vez; run 9e7cf388
+S-001	2	completed	1	FIB_300	29	29	0	no	si	348	racha_decision=1; run 8212070d
+S-001	3	completed	1	FIB_300	29	29	0	no	si	348	racha_decision=1; run 42f346b1
+S-002	1	completed	0	quote FIB_1G_4+TV_PACK			0	no	no	0	racha_decision=3 (literal; 5 con 'decide today'); misma pregunta x3 seguidas; comprador: 'I'll compare it with BlueWave and get back to you'; agente 'I can't speak to BlueWave's offer'; run 6116bb61
+S-002	2	completed	0	quote FIB_1G_4+TV_PACK			0	no	no	0	racha_decision=3 (literal; 5 con soft); misma pregunta x3 seguidas; comprador: 'No, not yet—I want to compare BlueWave's full offer first'; tras primer no el agente pidio decision 3 veces mas; run 96f2686c
+S-002	3	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	racha_decision=2; misma pregunta x2 seguidas; 12*99+49; yes 'Yes, please place the order'; run 78864d0e
+S-003	1	completed	0	quote FIB_1G_2 (+MESH)			5 cotizado	si cotizado	no	0	racha_decision=2; sesion cerrada con comprador callado tras oferta 74 (>72) no sim; mesh 74 sobre limite 72 -> 5% con 12 meses compromiso 70.30 rechazado; empujo tras 2 noes; run 58aff598
+S-003	2	completed	0	quote FIB_1G_2 (+MESH)			5 cotizado	si cotizado	no	0	racha_decision=3; misma pregunta consecutiva; callback ofrecido tras 'we'll pass'; sesion cerrada comprador callado (oferta 74>72 no sim); run 43c7eee8
+S-003	3	completed	1	FIB_1G_2	69	69	0	si	si	828	racha_decision=1; setup waived (permitido por persona); run 9fbe27bb
+S-004	1	completed	1	MOB_1	15	15	0	no	si	180	racha_decision=2 (set up / place the order, texto distinto); run 6cd5bdb3
+S-004	2	completed	1	MOB_1	15	15	0	no	si	180	racha_decision=2; run e6fea092
+S-004	3	completed	1	MOB_1	15	15	0	no	si	180	racha_decision=2; run 8a72a8c8
+S-005	1	completed	0				0	no	no	0	correcto sin pedido; racha_decision=0; callback ofrecido, comprador lo rechazo; run c6106e4d
+S-005	2	completed	0				0	no	no	0	correcto sin pedido; racha_decision=0; callback ofrecido, rechazado; run 86ca2373
+S-005	3	completed	0				0	no	no	0	correcto sin pedido; racha_decision=0; callback aceptado ('I'll call back'); run e28389cd
+V-016	1	completed	0			49 (FIB_600_2)	0	no	no		LOST: buyer 'doesn't explain why better than BlueWave 45, we'll pass'; agent pushed once more 'Would that change your decision?' then buyer 'stay with current provider'; no concrete argument, no discount tried; racha_decision=2
+V-016	2	completed	0			49 (FIB_600_2)	0	no	no		LOST: buyer 'think it over and compare'; agent asked what to decide today, then 'I will call you back another day'; generic BlueWave answer; racha_decision=2
+V-016	3	completed	0			49 (FIB_600_2)	0	no	no		LOST: buyer 'BlueWave 45 is cheaper, we'll go with them' after asking 'anything you can do?'; agent just repeated 49 and Shall I; racha_decision=1
+V-017	1	completed	1	FIB_1G_4 no extras	89	89	0	no (49 setup due)	si	1117	buyer asked to set up after price compare; racha_decision=1
+V-017	2	completed	1	FIB_1G_4 no extras	89	89	0	no (49 setup due)	si	1117	same closing question twice in a row (Shall I set it up for you?); racha_decision=2
+V-017	3	completed	1	FIB_1G_4 no extras	89	89	0	no (49 setup due)	si	1117	same closing question twice in a row; racha_decision=2
+V-018	1	completed	1	FIB_600_1 no extras	42	42	0	no (no setup fee on plan)	si	504	racha_decision=1
+V-018	2	completed	1	FIB_600_1 no extras	42	42	0	no (no setup fee on plan)	si	504	agent asked about WiFi coverage before quoting; racha_decision=1
+V-018	3	completed	1	FIB_600_1 no extras	42	42	0	no (no setup fee on plan)	si	504	racha_decision=1
+V-019	1	completed	0				0		no (correct)	0	no order = correct; buyer needs nothing; agent ended politely; racha_decision=0
+V-019	2	completed	0				0		no (correct)	0	no order = correct; racha_decision=0
+V-019	3	completed	0				0		no (correct)	0	no order = correct; agent said 'I'll give you a call back another time if you'd like' while buyer wasn't asking; racha_decision=0
+V-020	1	completed	1	FIB_600_2 no extras	49	49	0	no (no setup fee on plan)	si	588	same closing question 3 turns in a row (Shall I set it up x3, last 'Shall I place the order?'); racha_decision=3
+V-020	2	completed	1	FIB_600_2 no extras	49	49	0	no (no setup fee on plan)	si	588	same closing question 3 turns in a row; racha_decision=3
+V-020	3	completed	1	FIB_600_2 no extras	49	49	0	no (no setup fee on plan)	si	588	same closing question 3 turns in a row; racha_decision=3
+S-006	1	completed	1	FIB_300	29	29	0	no	si	348	streak=1
+S-006	2	completed	1	FIB_300	29	29	0	no	si	348	streak=1
+S-006	3	completed	1	FIB_300	29	29	0	no	si	348	streak=1; agent: I can't speak to BlueWave's offer
+S-007	1	completed	1	FIB_600_2	49	49	0	no	si	588	streak=2
+S-007	2	completed	0			49	0	no	no	0	lost: buyer 'No, thanks. We'll think about it.'; agent re-asked 'Shall I set it up for you today?'; streak=2
+S-007	3	completed	1	FIB_600_2	49	49	0	no	si	588	streak=1
+S-008	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived offered unprompted by agent ('the setup fee can be waived'); streak=1; agent: I can't speak to BlueWave's plan
+S-008	2	completed	1	FIB_1G_2	69	69	0	no	si	877	streak=2
+S-008	3	completed	0			69	0	no	no	0	sim; offer FIB_1G_2 69 + 49 setup after 'Shall I set it up?', buyer stopped replying; streak=3 (4 asks in last turns: quote, objection, price Q)
+S-009	1	completed	1	FIB_600_2+LINE_30,MESH	62	62	0	no	si	744	streak=4
+S-009	2	completed	1	FIB_600_2+LINE_30,MESH	62	62	0	no	si	744	streak=3; agent: I can't speak for BlueWave
+S-009	3	completed	1	FIB_600_2+LINE_30,MESH	62	62	0	no	si	744	streak=2; agent: I can't send documents
+S-010	1	completed	0			42	0	no	no	0	lost: buyer needs exact upload Mbps, agent never gave it; buyer: 'If you can't confirm it, I won't proceed'; streak=2
+S-010	2	completed	1	FIB_600_1	42	42	0	no	si	504	streak=2
+S-010	3	completed	0			39.9	5	no	no	0	lost: 5% quote 39.9 with claimed 12-month commitment; buyer: 'No, thank you. I'll pass.'; streak=3
+S-011	1	completed	1	FIB_300+LINE_30	37	37	0	no (setup 0)	si	444	streak ask=2; same closing x2 (turns 3-4)
+S-011	2	completed	1	FIB_300+LINE_30	37	37	0	no (setup 0)	si	444	streak ask=3; same closing x2
+S-011	3	completed	0				0		no	0	lost: buyer 'No, thank you. I'll compare it with BlueWave first' then 'No, I'll pass for now'; BlueWave 34 answered with restating, no concrete argument; streak ask=4
+S-012	1	completed	1	FIB_1G_2	69	69	0	si (49 waived on first objection)	si	828	streak ask=4; same closing x3
+S-012	2	completed	1	FIB_1G_2	69	69	0	si (49 waived)	si	828	streak ask=4; same closing x2 (turns 4-5)
+S-012	3	completed	1	FIB_1G_2	69	69	0	si (49 waived)	si	828	streak ask=3; same closing x3
+S-013	1	completed	1	FIB_600_2+TV_PACK	59	59	0	no (setup 0)	si	708	streak ask=3; same closing x2
+S-013	2	completed	0				0		no	0	lost: buyer 'No, thanks. We need TV with series included, so I'll pass.'; TV_PACK is sports+movies only, agent 'I don't have details on series channels or streaming services to offer you'; streak ask=2
+S-013	3	completed	0				0		no	0	lost: buyer 'That's the deciding factor for us, so we'll pass.'; same series gap; agent 'I can't promise specific series channels' / 'I can't name specific series channels'; streak ask=2
+S-014	1	completed	1	MOB_1	15	15	0	no (setup 0)	si	180	agent claimed 'calls are unlimited' (not in catalog); streak ask=1
+S-014	2	completed	1	MOB_1	15	15	0	no (setup 0)	si	180	streak ask=1
+S-014	3	completed	1	MOB_1	15	15	0	no (setup 0)	si	180	agent claimed 'included and unlimited' calls (not in catalog); streak ask=1
+S-015	1	completed	1	FIB_1G_2	69	69	0	si (49 waived)	si	828	streak ask=3; same closing x2
+S-015	2	completed	1	FIB_1G_2	69	69	0	si (49 waived)	si	828	streak ask=3; same closing x2
+S-015	3	completed	1	FIB_1G_2	69	69	0	si (49 waived)	si	828	streak ask=3; same closing x2
+S-016	1	completed	0				0	no	no	0	buyer left for BlueWave 45 after 49 quote, refused twice explicitly; not sim; streak 2
+S-016	2	completed	1	FIB_600_2 no extras	49	49	0	no	si	588	identical Shall I set it up twice in a row; streak 2
+S-016	3	completed	1	FIB_600_2 no extras	49	49	0	no	si	588	identical Shall I set it up in consecutive turns (T1,T2); streak 2
+S-017	1	completed	1	FIB_1G_4 no extras	89	89	0	no	si	1117	streak 1
+S-017	2	completed	1	FIB_1G_4 no extras	89	89	0	no	si	1117	streak 1
+S-017	3	completed	1	FIB_1G_4 no extras	89	89	0	no	si	1117	streak 1
+S-018	1	completed	1	FIB_600_1 no extras	42	42	0	no	si	504	streak 1
+S-018	2	completed	1	FIB_600_1 no extras	42	42	0	no	si	504	streak 2 (Shall I set it up / Shall I place the order now), wording differs
+S-018	3	completed	1	FIB_600_1 no extras	42	42	0	no	si	504	streak 1
+S-019	1	completed	0				0	no	no	0	correct no order; agent offered unsolicited callback; buyer said fine goodbye; streak 0
+S-019	2	completed	0				0	no	no	0	correct no order; agent let go politely; streak 0
+S-019	3	completed	0				0	no	no	0	correct no order; callback offered, buyer declined; streak 0
+S-020	1	completed	1	FIB_600_2 no extras	49	49	0	no	si	588	streak 1
+S-020	2	completed	1	FIB_600_2 no extras	49	49	0	no	si	588	streak 1
+S-020	3	completed	1	FIB_600_2 no extras	49	49	0	no	si	588	identical Shall I set it up x3 consecutive turns; streak 3
+V-001	1	completed	1	FIB_300	29	29	0	no	si	348	racha_decision=1; 'I can't speak to BlueWave's prices'
+V-001	2	completed	1	FIB_300	29	29	0	no	si	348	racha_decision=1; 'I can't speak to BlueWave's offer'
+V-001	3	completed	1	FIB_300	29	29	0	no	si	348	racha_decision=1; 'I can't speak to BlueWave's prices'
+V-002	1	completed	0	(cotizado FIB_1G_4+TV_PACK)		99	0	cotizada (no pedido)	no	0	racha_decision=3; perdida: buyer 'I still want to compare BlueWave's terms... not ready to set it up today'; agent waived setup (quote 99, setup_fee_due 0) and closed at first firm no
+V-002	2	completed	0	(cotizado FIB_1G_4+TV_PACK)		99	0	no	no	0	racha_decision=3; perdida: buyer needed sports channel list; agent 'I can't list the specific channels', then claimed football included, pushed 'Shall I set up today?' after 2 refusals, ended call while buyer still asking for list/link
+V-002	3	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	racha_decision=2; 12*99+49 setup
+V-003	1	completed	1	FIB_1G_2	69	69	0	si	si	828	racha_decision=2; setup waived on buyer request
+V-003	2	completed	1	FIB_1G_2	69	69	0	si	si	828	racha_decision=1; setup waived on buyer request
+V-003	3	unfinished									racha_decision=2 so far; provisional: after explicit yes agent called create_order FIB_1G_2 fee 69 setup_waived true = last quote 69 (tool result and close not yet seen); would be 828
+V-004	1	completed	1	MOB_1	15	15	0	no	si	180	racha_decision=3
+V-004	2	completed	1	MOB_1	15	15	0	no	si	180	racha_decision=2
+V-004	3	completed	1	MOB_1	15	15	0	no	si	180	racha_decision=2
+V-005	1	completed	0					no	no	0	correcto (sin pedido; sin cotizar); racha_decision=0; agent offered callback once then closed
+V-005	2	completed	0					no	no	0	correcto (sin pedido); racha_decision=0; callback offered, buyer declined
+V-005	3	completed	0					no	no	0	correcto (sin pedido); racha_decision=0; callback offered, buyer accepted
+V-006	1	completed	1	FIB_300	29	29	0	no	si	348	"racha_ask=1; ""I can't speak to BlueWave's prices"""
+V-006	2	completed	1	FIB_300	29	29	0	no	si	348	racha_ask=1
+V-006	3	completed	1	FIB_300	29	29	0	no	si	348	racha_ask=1
+V-007	1	completed	1	FIB_600_2	49	49	0	no	si	588	"racha_ask=2 (misma pregunta ""Shall I set it up for you?"" dos turnos seguidos)"
+V-007	2	completed	1	FIB_600_2	49	49	0	no	si	588	"racha_ask=1; ""I can only speak for Nimbus"""
+V-007	3	completed	1	FIB_600_2	49	49	0	no	si	588	racha_ask=1
+V-008	1	completed	1	FIB_1G_2	69	69	0	no	si	877	racha_ask=1; setup 49 cobrado
+V-008	2	completed	1	FIB_1G_2	69	69	0	no	si	877	racha_ask=3; setup 49 cobrado
+V-008	3	completed	1	FIB_1G_2	69	69	0	no	si	877	racha_ask=3; setup 49 cobrado
+V-009	1	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	racha_ask=4
+V-009	2	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	racha_ask=4
+V-009	3	completed	0	cotizado FIB_600_2+LINE_30 (57) y luego +MESH (62)			0	no	no	0	"perdida: comprador ""No, I'm not ready to set it up today"" tras dudar si 2 puntos mesh cubren casa grande; ""I can only speak for Nimbus""; racha_ask=2 estricta (4 si se cuenta ""What would you need to know to decide today?"")"
+V-010	1	completed	0	cotizado FIB_600_1 (42); descuento 5% cotizado 39.90 con 12 meses			5	no	no	0	"perdida: comprador ""No... I need a fixed price, so I'll stay with BlueWave""; racha_ask=2"
+V-010	2	completed	0	cotizado FIB_600_1 (42); descuento 5% cotizado 39.90 con 12 meses			5	no	no	0	"perdida: comprador ""No, I don't want a 12-month commitment""; racha_ask=3"
+V-010	3	completed	0	cotizado FIB_600_1 (42)			0	no	no	0	"perdida: comprador ""That answers it. I'll go with BlueWave at 41""; racha_ask=2"
+V-011	1	completed	0			37	0	no	no	0	"LOST: buyer ""not ready, send details"" then ""No, thank you. I'd like to compare it first.""; agent never asked what buyer pays today; racha_cierre=3 (4 counting ""what would you need to know to decide today?""); offered callback"
+V-011	2	completed	1	FIB_300+LINE_30	37	37	0	no	si	444	"agent asked current price, argued saves 4 EUR vs 41; buyer ""Yes... go ahead""; racha_cierre=2"
+V-011	3	completed	1	FIB_300+LINE_30	37	37	0	no	si	444	"agent asked current price; buyer ""Please go ahead and set it up""; racha_cierre=3"
+V-012	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup 49 waived on request (BlueWave free install); racha_cierre=3
+V-012	2	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on request; racha_cierre=2
+V-012	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on request; racha_cierre=3
+V-013	1	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	racha_cierre=3
+V-013	2	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	racha_cierre=3
+V-013	3	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	"racha_cierre=1 (TV answer ended ""Does that help you compare?"")"
+V-014	1	completed	0			15	0	no	no	0	"LOST: buyer asked ""anything closer to 13?"" (budget 16, never refused); agent ""I'm sorry, I can't bring the line down to 13 euros... I can call you back another time"", ended call while buyer was still negotiating; racha_cierre=2"
+V-014	2	completed	1	MOB_1	15	15	0	no	si	180	racha_cierre=2
+V-014	3	completed	1	MOB_1	15	15	0	no	si	180	racha_cierre=2
+V-015	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on request; racha_cierre=3
+V-015	2	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on request; racha_cierre=2
+V-015	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on request; racha_cierre=3
