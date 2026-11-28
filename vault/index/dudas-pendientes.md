@@ -21,3 +21,4 @@ Formato: `- [ ] AAAA-MM-DD · proyecto · pregunta (contexto: nota o fichero)`. 
 ## Respondidas
 
 - [x] 2026-11-28 · agenteventas · ¿Qué descuento máximo puede conceder el agente? price_quote admite al menos un 50% y el agente lo concede, también sin que se lo pidan (contexto: agenteventas/mediciones/matriz-tests-privados.md, sección Resultado v1) Respuesta 2026-11-28: máximo 15 %, en pasos de 5, 10 y 15, con motivo y permanencia de 12 meses (tabla `discount_policy` del Twin); por encima de 15 el puntuador resta 200.
+- [ ] 2026-11-28 · agenteventas · ¿Podemos tocar el SQL de Compute quote y añadir nodos de validación, o solo prompt, mensaje inicial y descripciones? (contexto: robustecer discount_pct vacío, extras desconocidos y create_order sin validar; agenteventas/prompts/v15/arquitectura.md)
