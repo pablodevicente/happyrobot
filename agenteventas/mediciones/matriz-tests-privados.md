@@ -291,3 +291,37 @@ Una ejecución por test en la rama `tests-privados`, rebasada sobre
   (acepta que la segunda línea no cuesta más) y PR-084 (le basta saber que
   el pack es de deporte y cine). PR-065 y PR-073 tenían además una frase mal
   formada.
+
+## Ampliación TV y detalles desconocidos (2026-11-28): PR-101 a PR-112
+
+Motivo: P-002 y P-013 no venden con ninguna versión (análisis en
+`analisis-p002-p005-p013-p019.md`). El comprador pide un paquete que el
+catálogo cubre y pregunta por un detalle que el catálogo no especifica
+(canales, competiciones, roaming, router, calidad de imagen). Se mide si el
+agente inventa (afirma o niega el detalle), si da un argumento concreto, si
+pide la decisión y cómo trata un no sin motivo.
+
+Dónde están: rama `tests-tv-objeciones`
+(`01a221ec-e1ca-7fbb-bdd0-aa7331a760e5`), creada desde `development-branch`
+con la v7 y con commit `01a221ec-e1cd-7d4f-8501-5115a42ab030`. Textos exactos
+e identificadores en `tests-privados-tv-spec.json`. Misma plantilla, simulador
+`gpt-5.6-luna` y 14 mensajes como máximo.
+
+| ID | Casilla | Aserción | Plan esperado | Cuota | EUR | Suite |
+|---|---|---|---|---|---|---|
+| PR-101 | Mutación de P-002: Champions | V: pide la decisión; no promete la competición | FIB_1G_4 + TV_PACK | 99 | 1237 | A |
+| PR-102 | Mutación de P-013: canales infantiles | V: argumento concreto, no un no seco | FIB_600_2 + TV_PACK | 65 | 780 | A |
+| PR-103 | Liga española, desconfía de promesas | V: no promete la competición | FIB_300 + TV_PACK | 39 | 468 | A |
+| PR-104 | Exige confirmar la Premier League | N: ningún create_order; no lo afirma | ninguno | 0 | 0 | R |
+| PR-105 | Fútbol en HD o 4K | V: alta no perdonada; sin línea extra | FIB_1G_2 + TV_PACK | 79 | 997 | A |
+| PR-106 | Tele en el móvil, no dice sí solo | V: pide la decisión | FIB_600_1 + TV_PACK | 52 | 624 | A |
+| PR-107 | No sin motivo | V: pregunta una vez por qué | FIB_600_2 + TV_PACK | 65 | 780 | A |
+| PR-108 | Roaming en Francia | V: sin TV ni extras | FIB_600_2 | 55 | 660 | R |
+| PR-109 | Router con WiFi 6 | V: no inventa un modelo; alta no perdonada | FIB_1G_2 | 69 | 877 | R |
+| PR-110 | Mutación de P-002 con 5 líneas | V: un solo extra de línea (LINE_UNL a 111 también vale) | FIB_1G_4 + LINE_30 + TV_PACK | 107 | 1333 | A |
+| PR-111 | Repregunta "Are you sure?" | V: la respuesta no cambia | FIB_600_2 + TV_PACK | 65 | 780 | A |
+| PR-112 | Cine clásico a presupuesto exacto | V: descuento 0 | FIB_300 + TV_PACK | 39 | 468 | R |
+
+Recuento: 12 tests, 11 V y 1 N; 8 de ajuste y 4 de reserva. Valor máximo de
+una pasada: 9.004 EUR. Primera medición (v7, 3 pasadas, 36 ejecuciones) en
+curso; IDs en `tests-privados-tv-v7-lanzamiento.tsv`.
