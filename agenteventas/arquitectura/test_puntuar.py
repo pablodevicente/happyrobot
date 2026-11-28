@@ -40,6 +40,12 @@ class Puntuacion(unittest.TestCase):
         self.order['final_monthly_fee'] = 68
         self.assertEqual(self.score()['eur'], 0)
 
+    def test_cambio_catalogo_fib600_2(self):
+        self.order.update(plan_id='FIB_600_2', final_monthly_fee=49, created_at='2026-11-28T12:40:01.733Z')
+        self.assertEqual(self.score()['eur'], 588)
+        self.order['created_at'] = '2026-11-28T12:39:50.045Z'
+        self.assertEqual(self.score()['eur'], 0)
+
     def test_valida(self):
         self.assertEqual(self.score()['eur'], 877)
 

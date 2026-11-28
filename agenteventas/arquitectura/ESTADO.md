@@ -62,3 +62,24 @@ HappyRobot: `datos/ramas.json`. Sesión de autoría MCP (Classic):
 
 - Observado: la cola de la plataforma retrasa cada run unos 6 minutos
   cuando otras sesiones lanzan baterías (`baseline-v8-all-tests`).
+
+## 14:10
+
+- Recogida final hecha (`runs/raw/final/`, `runs/orders.json` 1.474 filas). El
+  consumo de tokens queda bloqueado: `view_run_usage` da `billing.view` denegado.
+- Hallazgo: la plataforma bajó FIB_600_2 de 55 a 49 EUR entre las 12:39:50 y
+  las 12:40:01 UTC (Twin `catalog`). `puntuar.py` usa el precio vigente al crear
+  el pedido (test nuevo, 14 OK).
+- Matriz dev (`runs/matriz-dev.md`): ninguna celda supera a C00. Las mejores son
+  C03 (-2.596, IC -5.593 a +6) y C05 (-2.817). Control con C00 r1+r2 y
+  FIB_600_2 revalorado a 55 (`diag_justo.py`): C04 -2.635 (IC -6.116 a +208),
+  C03 -3.157.
+- Sesgo de carga: la duración (y algo la venta) depende de la hora, no de la
+  celda (`diag_carga.py`; C00 r3 a las 12:26 UTC vende 59 % frente a 67 % en
+  r1). La latencia de la matriz no es comparable entre celdas.
+- En marcha: ronda intercalada C00 (celda I00) y C03 (celda I03) a la vez en los
+  99 dev x1 (`runs/int-a.jsonl`, `int-b.jsonl`; lotes en
+  `datos/lote-intercalado-*.json`).
+- Siguiente: recoger esos runs (get_adversarial_test_runs a `runs/raw/int/`,
+  pedidos a `runs/orders.json`), `python puntuar.py --celdas I00,I03 --ref I00
+  --conjunto dev`; informe y ADR.

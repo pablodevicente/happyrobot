@@ -36,3 +36,4 @@
 - 2026-11-28: celdas C01 (prompt corto, catálogo en herramienta) y C02 (enrutador de 3) montadas y lanzadas (99 tests x2). Prueba: check del lanzador, 396 de 396 scenario_run_id distintos; prompt comprobado a ojo, no por script.
 - 2026-11-28: celdas C05 (6 fases) y C06 (v7 + validador) montadas y lanzadas (99 tests x2). Prueba: check del lanzador, 396 de 396 scenario_run_id distintos; prompt comprobado a ojo, no por script.
 - 2026-11-28: traspaso de la batida de arquitectura al día (agenteventas/arquitectura/ESTADO.md, 13:50). Prueba: ninguna nueva; todo lanzado, recogida final en curso.
+- 2026-11-28 14:10 · agenteventas · puntuar.py con el cambio de precio de FIB_600_2 (12:40 UTC), matriz dev y diagnósticos de carga · python -m unittest test_puntuar: Ran 14 tests, OK

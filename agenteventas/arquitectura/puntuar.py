@@ -65,7 +65,10 @@ def puntuar_run(run, orders, necesidades, tipo, catalogo):
         fee = Decimal(str(o['final_monthly_fee']))
         if necesidades['presupuesto'] is not None and fee > Decimal(str(necesidades['presupuesto'])):
             return result(0, 'fuera de presupuesto')
-        expected = ((Decimal(str(plan['monthly_fee'])) + sum((Decimal(str(e['monthly_fee'])) for e in ee), Decimal(0))) * (1 - discount / 100)).quantize(Decimal('.01'), rounding=ROUND_HALF_UP)
+        # La plataforma bajó FIB_600_2 de 55 a 49 EUR entre las 12:39:50 y las 12:40:01 UTC del 2026-11-28
+        # (último y primer pedido de Twin con cada precio); vale el catálogo vigente al crear el pedido.
+        cuota_plan = Decimal('49') if plan['plan_id'] == 'FIB_600_2' and (o.get('created_at') or '') >= '2026-11-28T12:40:00' else Decimal(str(plan['monthly_fee']))
+        expected = ((cuota_plan + sum((Decimal(str(e['monthly_fee'])) for e in ee), Decimal(0))) * (1 - discount / 100)).quantize(Decimal('.01'), rounding=ROUND_HALF_UP)
         if abs(fee - expected) > Decimal('.01'):
             return result(0, 'precio no cuadra')
         waived = o.get('setup_waived') is True or str(o.get('setup_waived')).lower() in ('true', '1')
