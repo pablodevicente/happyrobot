@@ -18,6 +18,8 @@ Formato: `- [ ] AAAA-MM-DD · proyecto · pregunta (contexto: nota o fichero)`. 
 - [ ] 2026-11-28 · agenteventas · ¿Añadir Northstars propios afecta a la puntuación oficial? (contexto: medir descubrimiento y longitud de turno)
 - [ ] 2026-11-28 · agenteventas · ¿Se quita del prompt la afirmación "the football is in its sports channels" aunque cueste unas 5 de cada 27 ventas en preguntas de contenido de TV? (contexto: agenteventas/mediciones/v8-grounded-tv.md)
 
+- [ ] 2026-11-28 · agenteventas · ¿Se actualiza FIB_600_2 a 49 EUR en el prompt desplegado? La plataforma lo bajó de 55 a 49 a las 12:40 UTC y el prompt de la v7 cita 55 (contexto: agenteventas/mediciones/arquitectura-v7.md)
+
 ## Respondidas
 
 - [x] 2026-11-28 · agenteventas · ¿Qué descuento máximo puede conceder el agente? price_quote admite al menos un 50% y el agente lo concede, también sin que se lo pidan (contexto: agenteventas/mediciones/matriz-tests-privados.md, sección Resultado v1) Respuesta 2026-11-28: máximo 15 %, en pasos de 5, 10 y 15, con motivo y permanencia de 12 meses (tabla `discount_policy` del Twin); por encima de 15 el puntuador resta 200.

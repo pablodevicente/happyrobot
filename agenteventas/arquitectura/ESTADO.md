@@ -83,3 +83,14 @@ HappyRobot: `datos/ramas.json`. Sesión de autoría MCP (Classic):
 - Siguiente: recoger esos runs (get_adversarial_test_runs a `runs/raw/int/`,
   pedidos a `runs/orders.json`), `python puntuar.py --celdas I00,I03 --ref I00
   --conjunto dev`; informe y ADR.
+
+## 14:35 (cerrada)
+
+- El usuario cierra la batería: no parece que vaya a mejorar. Se mantiene la
+  v7 (ADR `vault/adrs/0002-arquitectura-prompt-v7.md`; informe
+  `agenteventas/mediciones/arquitectura-v7.md`).
+- La ronda intercalada (198 runs) quedó lanzada y sin recoger; los pasos para
+  puntuarla están al final del informe.
+- Guía del tipo de tarea: `agenteventas/arquitectura/AGENTS.md`.
+- No se fusionó ni desplegó nada en HappyRobot. Las ramas `arq-*` siguen
+  abiertas, con los cambios sin commit.

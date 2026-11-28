@@ -38,3 +38,4 @@
 - 2026-11-28: traspaso de la batida de arquitectura al día (agenteventas/arquitectura/ESTADO.md, 13:50). Prueba: ninguna nueva; todo lanzado, recogida final en curso.
 - 2026-11-28 14:10 · agenteventas · puntuar.py con el cambio de precio de FIB_600_2 (12:40 UTC), matriz dev y diagnósticos de carga · python -m unittest test_puntuar: Ran 14 tests, OK
 - 2026-11-28 14:20 · agenteventas · ronda intercalada v7 (I00) y C03 (I03) en 99 tests dev x1 · check_int_a/b: 100 y 98 ids distintos, 0 errores
+- 2026-11-28 14:35 · agenteventas · cierre de la batida de arquitectura: informe mediciones/arquitectura-v7.md, ADR 0002 (se mantiene la v7), ablación puntuada, guía arquitectura/AGENTS.md · puntuar.py matriz dev: ninguna celda con IC por encima de 0 (mejor C03 -2.596, IC -5.593 a +6); gv.py check: agenteventas MISSING-DOCS, MISSING-CARD (previo)
