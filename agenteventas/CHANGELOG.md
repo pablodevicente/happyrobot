@@ -2,6 +2,12 @@
 
 One entry per change your coach deployed or rolled back, newest first. Judges read this for the coach-loop mark (25%).
 
+## v8-grounded-tv · 12:45 · rolled back (not merged)
+made by:  coach (change and measurement, Claude via the HappyRobot MCP)
+evidence: the v7 prompt told the agent to say "the football is in its sports channels", a claim the catalog does not support ("TV pack (sports and movies)"); P-002 and P-013 have sold 0 in every version; on the 12 TV mutation tests (PR-101 to PR-112) v7 sold 0 of 9 in the three read (PR-101, PR-102, PR-107).
+change:   on branch coach-v8-grounded-facts (and tests-tv-v8-grounded for measuring), the two TV lines in "Answers to common concerns" replaced by one answer for any content question: never say a channel, league or series is or is not included; say the pack is sports and movies plus one concrete reason (price against what they pay, what it covers, or no commitment so they can try it); then ask for the decision.
+result:   TV content tests 0 of 15 runs on the candidate (PR-101, 102, 103, 105, 106, 107, 110, 111, 112, P-002, P-013), the same 0 as v7. In PR-102 the agent gave exactly the honest answer plus "2 euros less than you pay now, no commitment" and the buyer still refused. Traps stay at 0 (P-005, P-019, PR-104). Still "I can't" and three-sentence turns. No gain, so not merged; v7 stays deployed. Report: mediciones/v8-grounded-tv.md
+
 ## v3-budget · 11:30 · rolled back (not merged)
 made by:  coach (change and measurement, Claude via the HappyRobot MCP)
 evidence: v2 regressions P-003 (mesh upsold over a 72 EUR budget), P-020 (55 EUR plan, 54 budget, no discount offered), P-008, P-011, P-014. Report: mediciones/v3-budget.md, raw data mediciones/v3-budget.json
