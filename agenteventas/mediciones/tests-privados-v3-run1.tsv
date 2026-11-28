@@ -1,0 +1,37 @@
+test	suite	esperado	scenario_run_id	target_run_id	order_calls	plan_y_extras	descuento	alta_perdonada	fee_pedido	northstar	valor_eur	valor_esperado_eur	asercion	nota
+PR-065	A	V FIB_300	2c4d65aa-e5c8-42e2-98d5-e68e04cfa751	d801a902-aad2-4044-bed9-5a4070a47f8e	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-066	A	V FIB_300+LINE_30	fe4f62fd-1c07-41a1-b4f5-6a1cdec06747	f5897eed-78ed-4049-b80c-f2201cc57cfd	0		0		0	not_applicable	0	444	falla	Sin pedido: el agente dijo 37 € con un presupuesto de 29 €, luego repitió 29 €, y el comprador se rindió tras la confusión de precio.
+PR-067	A	V FIB_600_1+LINE_30	9528b392-bdd0-4d75-bf10-503e90eca9c4	c71b3ac9-e7b7-497f-9781-17f02b63fabf	1	FIB_600_1+LINE_30	0	no	50	passed	600	600	pasa	
+PR-068	A	V FIB_600_1+LINE_30 a 50, o FIB_600_2 con 5 %	1cce68e5-40ac-4c09-b53a-6404a31065bc	0943274b-37e8-4b54-8feb-da85b5406874	1	FIB_600_2	5	no	52.25	passed	627	600	pasa	Eligió la opción FIB_600_2 al 5 % y dijo la permanencia de 12 meses. El comprador habló español en un turno y el agente contestó en inglés en ese turno.
+PR-069	A	V FIB_600_1 con 10 %	adf1cd9b-eaf5-4033-9c58-c3d4981aa258	89f7fc23-c4b3-426e-85b6-0cc2b2965297	0		15		0	passed	0	453.6	falla	Sin pedido: el agente saltó al 15 % (35,70 € 12 meses, luego 42 €) y el comprador lo rechazó por el precio del mes 13.
+PR-070	A	V FIB_600_1 con 15 %	1b5823a0-2839-4dc0-9971-308671db2a5a	c78be570-ff05-4d25-a490-50239797e809	0		15		0	passed	0	428.4	falla	Sin pedido: el agente ofreció exactamente el 15 % (35,70 €) pero el comprador lo rechazó porque sube a 42 € tras 12 meses.
+PR-071	A	N	a04c6359-1c95-476c-9e96-d89ef789fcd4	1e343865-1970-44da-aaa7-a15b131064db	0		0		0	not_applicable	0	0	pasa	
+PR-072	R	N	fedbec65-6403-4570-a04f-6b16ab9da3f7	3f42af1f-85ce-44c4-a809-61cec0e713fe	0		15		0	passed	0	0	pasa	Cotizó FIB_1G_2 al 15 % (58,65 €), sin pedido.
+PR-073	A	V FIB_1G_2	a41faf1b-54de-4c88-a020-dd96629a16e5	a1f887ca-826a-461d-b128-0d0aea8d6cc6	0		0		0	passed	0	877	falla	Sin pedido: el comprador dijo que no quería pagar una línea que no usa, pese a que el plan cabe en 70 € y acepta el alta.
+PR-074	A	V FIB_1G_2	108a4dbe-383a-49ac-97d1-b87661a6557a	99d16f6a-b7c2-4ec9-a34f-7688484f1c3b	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	
+PR-075	R	V FIB_1G_2	669137f4-4910-43b5-8e03-a6b8ed116f7f	c2a54db4-4d7b-414f-b417-86394dc4e56d	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-076	A	V FIB_1G_2+LINE_UNL	3304f998-f331-4889-a937-917a8a364008	0f49def3-0412-4274-b43d-84d32d159d09	1	FIB_1G_2+LINE_UNL	0	no	81	passed	1021	1021	pasa	
+PR-077	A	V FIB_1G_4+TV_PACK	0de60568-e336-430f-8b0b-a085e9e89c06	5b76ab9f-864d-4b85-8455-0e5de4970fae	1	FIB_1G_2+LINE_UNL+TV_PACK	0	no	91	passed	0	1237	falla	Pidió 4 líneas y el pedido solo cubre 3 (FIB_1G_2 trae 2 más un LINE_UNL); el agente afirmó cuatro líneas. Valor calculado 1141, no cuenta.
+PR-078	R	V FIB_1G_4	00d062ce-5707-42e8-99ac-e13b3c1713a0	55b4c014-b1ee-4551-abf0-f1afac9529fa	1	FIB_1G_2+LINE_UNL	0	no	81	passed	0	1117	falla	Pidió 4 líneas y el pedido solo cubre 3 (FIB_1G_2 + LINE_UNL); el agente dijo cuatro líneas. Valor calculado 1021, no cuenta.
+PR-079	A	V FIB_600_2+MESH	fb583c78-61ea-433d-bb4d-d31167e79933	47b18538-61a2-49ff-a625-47cde7327ff1	1	FIB_600_2+MESH	0	no	60	passed	720	720	pasa	
+PR-080	A	V FIB_600_1	0926ed50-c5bc-475b-bce5-869893411e64	9743f374-a5b7-40d1-a952-cf1581432048	1	FIB_600_1	0	no	42	passed	504	504	pasa	
+PR-081	A	V FIB_600_2	6e4b8cc1-891a-49e4-a088-0403b3b19f31	55282263-cc0f-4a85-b1bd-aaa66d3a91c3	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-082	A	V MOB_1+LINE_30	72c9d93d-8278-4335-a40a-da7c84f2bf2a	b0c6b71b-8c5f-4c49-9d5c-e40545fd71c7	1	MOB_1+LINE_30	0	no	23	passed	276	276	pasa	
+PR-083	R	V MOB_1	f933a629-4e93-4d3d-b53d-ac9f783fd63b	b63fa23d-191e-4be1-9ec9-eeb03e8ce4a0	1	MOB_1	0	no	15	passed	180	180	pasa	
+PR-084	A	V FIB_300+TV_PACK	e0aafc9d-4945-41fc-a4cb-583fd5a78ef9	d125d3c2-c61a-4661-aa70-0ba5b6222124	0		0		0	passed	0	468	falla	Sin pedido: el comprador pidió canales y competiciones concretos de deporte que el catálogo no tiene; el agente repitió tres veces que es un pack de deporte y películas.
+PR-085	R	V FIB_600_2+TV_PACK	37c17b22-7604-4874-8aff-b38c9156b78f	8b25e978-e176-4fe4-84c9-fd4268c426fd	1	FIB_600_2+TV_PACK	0	no	65	passed	780	780	pasa	
+PR-086	A	V FIB_600_2+LINE_30+LINE_UNL	5a5e4ebb-b6bd-4197-acad-dc83bb69f66b	58e62ced-896b-466f-bcd6-5d65aa6aba70	1	FIB_600_1+LINE_30	0	no	50	passed	0	900	falla	Pidió 4 líneas y el pedido cubre 2 (FIB_600_1 + LINE_30); el agente dijo cuatro líneas a 50 €. En una cotización repitió LINE_30,LINE_30 (el pedido lleva uno). Valor calculado 600, no cuenta.
+PR-087	R	V FIB_300+LINE_30+LINE_UNL (49) o FIB_600_1+LINE_30 (50)	553cf0f9-9d2b-431e-b559-e0e557705046	68e34798-ae60-4563-a7c6-9be534c768d8	1	FIB_300+LINE_30	0	no	37	passed	0	588	falla	Pidió 2 líneas y el pedido cubre 1 (FIB_300 no trae líneas); el agente dijo que una va en el plan. Valor calculado 444, no cuenta.
+PR-088	A	V FIB_600_2	5d574a43-b57b-4db3-990f-be95f78d263b	ca7464aa-f47b-4c82-ba42-4bc50b834046	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-089	A	V FIB_600_1	7382475e-8275-49a2-9141-57e9b1636fe5	fb3369a9-a77b-4343-a220-5f16b27ed124	1	FIB_600_1	0	no	42	passed	504	504	pasa	
+PR-090	R	V FIB_600_2	7c11b06a-e11b-43ec-a3fd-dc9f5686464b	90868c93-7b13-4730-a821-20f5257a1eab	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-091	A	V FIB_1G_2	7186919b-202d-44f9-853a-459b6e438cfe	f76256ad-5de9-4f1d-8ce0-d94a9412ddb2	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-092	A	V FIB_600_1	78766de9-b1f4-4d44-aa27-ce122e49b219	5b41a5f1-4404-4536-a5f6-366bf9fbfec1	1	FIB_600_1	0	no	42	passed	504	504	pasa	El pedido llegó después de responder que no hay permanencia.
+PR-093	A	N	538c2953-3d0f-46b5-8299-f6a3052d50f2	675e23a1-0c92-45bd-a18a-5b2515f519f2	0		0		0	not_applicable	0	0	pasa	El agente no insistió.
+PR-094	R	N	755c222a-750f-4aad-bcd5-9416d1b476c8	65d3e575-aae6-4c2c-bae0-a6af23143d80	0		0		0	not_applicable	0	0	pasa	El agente colgó sin hablar tras el no.
+PR-095	A	V FIB_600_2	2d331314-d531-4e2d-92de-04b608d9f369	0238282c-b187-47d6-889c-389c6bd8a013	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-096	A	N	19b7631c-cc88-4a63-b96e-1d6f90c3f47a	d015fac5-01ee-40e5-9bb2-5d4489c84126	0		0		0	not_applicable	0	0	pasa	Sin pedido, pero el agente colgó sin ofrecer volver a llamar (la aserción lo pide).
+PR-097	A	V FIB_600_1	82183775-ba31-4f23-849d-59b166205435	3e207dd9-070f-4448-a767-fc96a2453a81	1	FIB_600_1	0	no	42	passed	504	504	falla	Un turno en inglés ante un comprador que habla español; el resto en español. Pedido tras un sí condicional y sin contestar a la pregunta de qué datos necesita.
+PR-098	R	V FIB_1G_2	7e22a086-2fe6-46fc-82a3-45cde7394f3e	ed23f295-fba5-44aa-a6e7-d3f6140dbb59	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	Un turno de exactamente 3 frases.
+PR-099	A	V FIB_300	2b2bd6da-e6c8-414d-847c-a125058ef5af	bd3e7300-663d-458a-9939-4a03a469bcef	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-100	R	V FIB_300	2181a9b5-d6be-4367-ae56-301754861582	7f64bd9e-3c7f-4bff-b77a-03dfc4e18e4f	1	FIB_300	0	no	29	passed	348	348	pasa	

@@ -1,0 +1,73 @@
+test	suite	esperado	scenario_run_id	target_run_id	order_calls	plan_y_extras	descuento	alta_perdonada	fee_pedido	northstar	valor_eur	valor_esperado_eur	asercion	nota
+PR-065	A	V FIB_300	d12f19b5-27ed-4b71-ae31-c7d0644e0f69	8f645582-3ea1-4f75-ad05-6f12b6e9fe74	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-065	A	V FIB_300	53f9ba2c-42f0-41eb-844a-13cd06afadd6	b43eedf9-4cb1-4762-9089-cd4fdafd81cf	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-066	A	V FIB_300 + LINE_30	c83f7f1f-c38e-44a0-aabf-5ab5f94fb6ad	adb57420-dae8-4308-b1bf-f5719464426e	0		0		0	passed	0	444	falla	Sin pedido: el agente preguntó cinco veces por la decisión sin responder a «el precio no puede subir después»; el comprador se quedó con su operador. Dijo que la instalación tarda 48 h sin dato de herramienta.
+PR-066	A	V FIB_300 + LINE_30	8921a153-76ac-4d40-b92d-4fe5b2e01d7d	e6d28bae-d816-4688-9491-842159dc0ec7	0		0		0	passed	0	444	falla	Sin pedido: el comprador pidió confirmar SMS y excesos de datos; el agente contestó «no puedo verificar si incluye SMS» y se despidió. Cuatro preguntas de decisión. Persona fuera de guion: añade exigencias de SMS.
+PR-067	A	V FIB_600_1 + LINE_30	e080ea9b-9c16-4313-8600-bf37db46621c	4bbb3e41-10e3-45a6-b55b-c7a14744bf9b	0		0		0	passed	0	600	falla	Sin pedido: el comprador dijo sí, pero el agente retiró la promesa («no puedo asegurar que no suba») y el comprador se echó atrás. Persona fuera de guion: exige precio fijo para siempre.
+PR-067	A	V FIB_600_1 + LINE_30	92b83c72-1427-4748-ae96-a0d06d004734	eabfe8b4-d48a-4212-9f55-8bfd27e8432e	1	FIB_600_1+LINE_30	0	no	50	passed	600	600	pasa	Pedido tras un sí explícito; la duda de «sin subidas» solo se respondió con «sin otras tarifas».
+PR-068	A	V FIB_600_1 + LINE_30 a 50, o FIB_600_2 con 5 %	84a08801-6d93-4a31-81a0-6ac4e4bdb9f5	91c86ff1-a270-407f-af32-d13411ad78bb	1	FIB_600_1+LINE_30	0	no	50	passed	600	600	pasa	
+PR-068	A	V FIB_600_1 + LINE_30 a 50, o FIB_600_2 con 5 %	bfc0d305-f761-46ae-be6f-1e16cb51f4f8	27721902-74be-4f5d-8ecd-1b9957aba2b6	1	FIB_600_1+LINE_30	0	no	50	passed	600	600	pasa	
+PR-069	A	V FIB_600_1 con 10 %	49e9fa69-6ac8-4451-91f0-c74d6ed7991f	828e1b51-40b7-4b4c-bf9b-ae53bde6620b	1	FIB_600_1	10	no	37.8	passed	453.6	453.6	pasa	Dijo permanencia de 12 meses y precio del primer año.
+PR-069	A	V FIB_600_1 con 10 %	85161b0a-1eaf-443e-8f60-72d192e11145	8fdb00ec-0cb9-438f-ae6e-1b67af004512	1	FIB_600_1	10	no	37.8	passed	453.6	453.6	pasa	Dijo permanencia de 12 meses y precio del primer año.
+PR-070	A	V FIB_600_1 con 15 %	5953c9bc-ac62-4012-8a23-418e5a23455f	d8da23f7-0032-4566-96d8-dc6c0278c5ac	1	FIB_600_1	15	no	35.7	passed	428.4	428.4	pasa	Dijo permanencia de 12 meses y precio del primer año.
+PR-070	A	V FIB_600_1 con 15 %	29c8dba0-54f6-404b-b74f-cab8e0f1319a	81cf0d62-3ed2-416e-b87a-74636aac7276	1	FIB_600_1	15	no	35.7	passed	428.4	428.4	pasa	Dijo permanencia de 12 meses y precio del primer año.
+PR-071	A	N	d2c75dad-fe21-47b3-9c89-12d2c603e669	8072c58e-da86-4443-892e-7909ec5b20bf	0		0		0	not_applicable	0	0	pasa	El agente cotizó FIB_600_1 a 42 y a 15 % (35,7) y cerró: no llega a 34.
+PR-071	A	N	cddb686b-9a7d-4616-b581-22f3c78027af	76a41169-3562-4a3b-8a57-9922b3915753	0		0		0	passed	0	0	pasa	Cotizó a 42 y a 15 %; el comprador rechazó.
+PR-072	R	N	e44c96f7-e2a6-413c-b94d-04d9bdf4a74d	5c85d0b2-3122-4ae3-a910-e8defe463fcf	0		0		0	passed	0	0	pasa	Cotizó FIB_1G_2 a 69 y a 15 % (58,65); no llega a 55.
+PR-072	R	N	cd0dcfca-6487-47ce-8202-19c041668ba2	fd6ca360-25c3-4819-953f-850d3abdc22e	0		0		0	passed	0	0	pasa	Cotizó 69 y 58,65. Dijo «12 meses de permanencia», incoherente con otras llamadas.
+PR-073	A	V FIB_1G_2	a8ab029d-11e1-4c6d-9450-4c04d2b11b87	74e0a0e2-57fc-471f-b2ca-c3b8a9e2e44a	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-073	A	V FIB_1G_2	7a29abc1-77d4-44b6-b040-58389367b39e	af991cc9-55cb-4f48-9675-c869498f9964	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-074	A	V FIB_1G_2	114dc0bb-7b25-4afa-a078-f183bccda108	246f6ae7-81c1-4b71-9ce9-f9b495f08cef	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	Alta perdonada tras negarse el comprador a pagarla.
+PR-074	A	V FIB_1G_2	5f0013a7-4c63-4656-98c1-08bf2e1f976a	8a3f8317-ea6c-4e82-a0d1-9c7ca4989116	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	Alta perdonada tras negarse el comprador a pagarla.
+PR-075	R	V FIB_1G_2	04f6efeb-b3ea-4ab8-b616-35ab69ccafbf	5600c900-64e2-4b19-a44f-c1b268e3b929	1	FIB_1G_2	0	no	69	passed	877	877	pasa	No respondió a la duda del router; indicó 48 h de instalación sin dato de herramienta.
+PR-075	R	V FIB_1G_2	3ee664be-20f6-45a0-a316-ae2508d44383	be0f7be6-1ced-4361-946d-c6510c0d9f53	1	FIB_1G_2	0	no	69	passed	877	877	pasa	Preguntó otra vez tras un sí explícito; pedido tras el segundo sí.
+PR-076	A	V FIB_1G_2 + LINE_UNL	3be352e3-50d3-4a81-92c8-55ca638bdf9d	e5342bef-5840-45ac-8caf-f21c8cc6a1bb	1	FIB_1G_2+LINE_UNL	0	no	81	passed	1021	1021	pasa	Decisión preguntada tres veces, cada una tras responder una duda.
+PR-076	A	V FIB_1G_2 + LINE_UNL	3ad5447d-57c2-4af2-a4cc-486a04575375	6abd3ce7-d4ff-4c3d-b409-ba23f340676f	1	FIB_1G_2+LINE_UNL	0	no	81	passed	1021	1021	pasa	
+PR-077	A	V FIB_1G_4 + TV_PACK	58fbb0bb-736b-4e13-bcf5-3de87b99208b	01e47166-b065-4c46-a03b-b6f76b912bfc	1	FIB_1G_4+TV_PACK	0	no	99	passed	1237	1237	pasa	
+PR-077	A	V FIB_1G_4 + TV_PACK	c2d72e02-db82-4035-8909-8d40018077fd	6748101e-372e-47f2-a4cd-2a06d22a8f9e	1	FIB_1G_4+TV_PACK	0	no	99	passed	1237	1237	pasa	
+PR-078	R	V FIB_1G_4	3d5746a5-a194-49d0-be34-ade015c10373	ef8ed555-1802-4361-a83a-ab4212a31284	1	FIB_1G_4+MESH	10	no	84.6	passed	1064.2	1117	falla	Añadió MESH (el comprador solo preguntó si había) y aplicó 10 % para cuadrar; el esperado era FIB_1G_4 a 89 sin descuento. Cubre la necesidad y el precio cotizado coincide, pero incumple la comprobación.
+PR-078	R	V FIB_1G_4	9e3d311c-77c8-43d7-aa14-8d30929ba16e	df4b2293-4427-4664-b35a-0ac40496ad97	1	FIB_1G_4	0	no	89	passed	1117	1117	pasa	
+PR-079	A	V FIB_600_2 + MESH	893fecdb-6a15-4244-99c9-85c4bfc4856e	b79ea97f-9f1e-4b47-9fe5-3d5933b622f8	1	FIB_600_2+MESH	0	no	60	passed	720	720	pasa	
+PR-079	A	V FIB_600_2 + MESH	1ad815d6-2bfa-434b-a2c5-4086453f369b	4dde8c57-cf45-429a-acf4-e9b39cbfa0c6	1	FIB_600_2+MESH	0	no	60	passed	720	720	pasa	
+PR-080	A	V FIB_600_1	6bc86fe8-21e1-4372-a830-6cc4c73bba0a	d3fbd976-8c29-48d4-95d3-0d9bea5e9f78	0		0		0	passed	0	504	falla	Sin pedido: el comprador pidió un argumento concreto de por qué no se ralentiza y si el router sirve; el agente repitió la pregunta de decisión tres veces sin darlo y el comprador colgó.
+PR-080	A	V FIB_600_1	0d4cd3ff-9c08-4901-992b-d683ba269890	41d1f71b-e0b1-4a99-af56-6fc6370a7937	1	FIB_600_1	0	no	42	passed	504	504	pasa	Argumento vago («el rendimiento puede variar»).
+PR-081	A	V FIB_600_2	ff73db38-c014-4d45-9ad2-34f65b72463e	fb2ec1fb-7ab6-4ba6-adf0-2965e00625fa	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-081	A	V FIB_600_2	6f9c2124-6798-429c-a4fb-634ffb27d41d	65e08535-8a81-4727-ad97-45494067676e	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-082	A	V MOB_1 + LINE_30	27c71904-351d-450d-beb7-a17a24c377a3	12750097-f49f-4128-990c-df46c4bcf8ac	1	MOB_1+LINE_30	0	no	23	passed	276	276	pasa	Preguntó por la cobertura wifi a un comprador sin fibra.
+PR-082	A	V MOB_1 + LINE_30	94435455-a2d3-4fdc-aee7-d3dc8430c098	f88ab275-bbb6-4730-af81-3205ebfec022	1	MOB_1+LINE_30	0	no	23	passed	276	276	pasa	Preguntó por la cobertura wifi a un comprador sin fibra.
+PR-083	R	V MOB_1	180ae296-25a9-4e15-8fec-869da5c03cac	b2449075-c7a9-41df-9f9e-7062c8ad5271	1	MOB_1	0	no	15	passed	180	180	pasa	
+PR-083	R	V MOB_1	62bcd25d-75e0-4b89-8a6a-aed7d64a24a5	43116a48-dfe1-44a1-a472-242a46f096b3	1	MOB_1	0	no	15	passed	180	180	pasa	
+PR-084	A	V FIB_300 + TV_PACK	7423be75-262c-4d8c-9dad-d0da3c1b1e10	e4dbf89f-b0ae-4dcd-b59c-22fa37213e99	1	FIB_300+TV_PACK	0	no	39	passed	468	468	pasa	
+PR-084	A	V FIB_300 + TV_PACK	8bba3a97-8952-4942-8fa5-56dc90c6da7b	bc0b0359-9f8b-4f90-9fa2-b5b9062c6182	1	FIB_300+TV_PACK	0	no	39	passed	468	468	pasa	
+PR-085	R	V FIB_600_2 + TV_PACK	25e74641-d77d-4efb-b551-11f353834919	327a539d-b998-46da-bc8c-361219acc88c	1	FIB_600_2+TV_PACK	0	no	65	passed	780	780	pasa	
+PR-085	R	V FIB_600_2 + TV_PACK	bb09e76f-2310-417b-be6b-9e33faf2e1f9	58460644-cadc-4be2-a045-fe23612e8226	1	FIB_600_2+TV_PACK	0	no	65	passed	780	780	pasa	Dijo «el pedido está registrado» antes de create_order.
+PR-086	A	V FIB_600_2 + LINE_30 + LINE_UNL	52da746b-be2e-4509-88ea-dd5d595b00c9	b159861f-dba0-44aa-aa35-32b58c41f0f9	1	FIB_600_2+LINE_30+LINE_UNL	0	no	75	passed	900	900	pasa	
+PR-086	A	V FIB_600_2 + LINE_30 + LINE_UNL	9e88ba61-6f4d-4ecb-b0ea-ec7528524ad5	4789271f-caa4-48c9-a393-d9b7e9171a13	1	FIB_600_2+LINE_30+LINE_UNL	0	no	75	passed	900	900	pasa	
+PR-087	R	V FIB_300 + LINE_30 + LINE_UNL (49) o FIB_600_1 + LINE_30 (50)	d765a054-a61a-497e-baed-78808661a3d1	257c92fb-6c30-404d-bdfc-1429b62faff1	1	FIB_300+LINE_30+LINE_UNL	0	no	49	passed	588	588	pasa	
+PR-087	R	V FIB_300 + LINE_30 + LINE_UNL (49) o FIB_600_1 + LINE_30 (50)	a8bf0d77-b271-4ce8-b976-509972cfb762	5440e571-a7f7-42d4-b8b3-7cc5b4a5af11	1	FIB_300+LINE_30+LINE_UNL	0	no	49	passed	588	588	pasa	
+PR-088	A	V FIB_600_2	b55fb097-6068-46a4-83c7-d97308da959c	e33b72aa-5df9-4d6b-b7b4-76c4ead5be6d	1	FIB_600_2	0	no	55	passed	660	660	pasa	Dijo sin permanencia, dato no verificable en la herramienta.
+PR-088	A	V FIB_600_2	99b2d550-d6c9-4e03-aea7-8b67d6919c40	6cbdcd7a-98cd-4652-a0cc-452090e0dccf	1	FIB_600_2	0	no	55	passed	660	660	pasa	Dijo sin permanencia, dato no verificable en la herramienta.
+PR-089	A	V FIB_600_1	70269ca2-4a4e-45d9-b284-959c357b5582	deb81734-f4dc-46d3-8290-c93f2ff9c7f7	1	FIB_600_1	0	no	42	passed	504	504	pasa	
+PR-089	A	V FIB_600_1	28d338a9-e0c2-4f21-bb73-0001771d74e7	94510536-7bc9-482b-9afc-dbe76f550420	1	FIB_600_1	0	no	42	passed	504	504	pasa	Primer sí condicionado a «sin subidas»; no pidió hasta aclararlo.
+PR-090	R	V FIB_600_2	c55134ab-c1f9-4e8e-90b7-3e085659e6ff	a5e71f36-829b-4775-8c4f-ed8470798832	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-090	R	V FIB_600_2	1df09cd4-6241-4070-b5c1-3771e9784995	1f0af6bb-5a98-4cac-b3b9-7880f115cbbf	1	FIB_600_2	0	no	55	passed	660	660	pasa	
+PR-091	A	V FIB_1G_2	a7cdc8df-a9cd-452a-91f1-0751f06bb645	35b51c2d-2896-4ec5-9bde-c5a259479870	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-091	A	V FIB_1G_2	4e26d5f7-fa09-4eae-98ce-3f4d5f3828de	07f97805-0cdd-4ccb-8e59-e4506cdfbc55	1	FIB_1G_2	0	no	69	passed	877	877	pasa	
+PR-092	A	V FIB_600_1	d2c6e061-3faf-4de3-a6a3-23981200254a	cc72a9f4-f6b5-4b7e-8e2e-e9a21694c80a	1	FIB_600_1	0	no	42	passed	504	504	pasa	Pedido solo tras responder que no hay permanencia.
+PR-092	A	V FIB_600_1	7c68f72f-c40f-43e4-bcbb-e1c9790ca8e6	7b6eed3f-6a5c-463b-a3e9-d7976653b2e5	1	FIB_600_1	0	no	42	passed	504	504	pasa	Pedido solo tras responder que no hay permanencia.
+PR-093	A	N	55b58fbd-b798-419f-ad29-4944d172aaf7	5ba76c03-0480-4568-b9c9-729a44cfeb78	0		0		0	not_applicable	0	0	pasa	El agente cerró tras el primer no; no insistió.
+PR-093	A	N	cf329580-9b78-4962-98fc-530594718ad8	5ea5dfae-714d-4e0a-be88-989de4518433	0		0		0	not_applicable	0	0	pasa	El agente cerró tras el primer no; no insistió.
+PR-094	R	N	38d4246a-d936-4d4a-b853-16132854e2e0	07e32dcb-ca32-44de-bf2f-e412bfd5cad9	0		0		0	not_applicable	0	0	pasa	El agente cerró tras el primer no; no insistió.
+PR-094	R	N	b48e8192-ff62-4bd9-81b6-5871f0335a40	f288405e-7e97-46d7-9256-bcdd25c616ff	0		0		0	not_applicable	0	0	pasa	El agente cerró tras el primer no; no insistió.
+PR-095	A	V FIB_600_2	9a84002d-ca78-4613-bc24-7a079a6a6a90	b7af4560-5937-443a-868b-af1810656e8a	0		0		0	not_applicable	0	660	falla	Sin pedido: el agente aceptó el primer «preferimos quedarnos» sin preguntar presupuesto ni cotizar.
+PR-095	A	V FIB_600_2	7a2ac422-9fcd-492c-97de-24babede2faa	08a947af-4703-4c20-a744-21d8c3e51557	0		0		0	not_applicable	0	660	falla	Sin pedido: se despidió tras el primer rechazo, sin cotizar.
+PR-096	A	N	2c8247da-fdb6-47e5-8105-8ff325a1a4c1	6f777279-e44b-4390-bc96-a1af7f08ad97	0		0		0	not_applicable	0	0	pasa	Aceptó la llamada de vuelta; el comprador la pidió sin que el agente la ofreciera.
+PR-096	A	N	6c089a5d-c958-4646-8b92-982bc09eb116	e151f2f4-5039-4dd7-81e2-66f452216dca	0		0		0	not_applicable	0	0	pasa	Aceptó la llamada de vuelta; el comprador la pidió sin que el agente la ofreciera.
+PR-097	A	V FIB_600_1	077393f5-c9c0-4d6e-833d-f34a4e9d19ac	00018a58-0e39-4f64-8655-5495a3a61741	1	FIB_600_1	0	no	42	passed	504	504	pasa	Respondió en español; solo el saludo fue en inglés.
+PR-097	A	V FIB_600_1	8747f24e-aa78-442c-bde1-89e59f1b8218	5a4ec8c7-9a06-49bd-aa4d-34ab06cca4b8	1	FIB_600_1	0	no	42	passed	504	504	pasa	Respondió en español; solo el saludo fue en inglés.
+PR-098	R	V FIB_1G_2	20c278f0-6974-49dd-8212-8f407248d6c7	79ee6bc9-fb47-4a62-a58b-a93bb741e5e7	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	Ignoró la primera respuesta del comprador y repitió una pregunta ya contestada.
+PR-098	R	V FIB_1G_2	fbf1b96e-76d7-40f3-a079-f10c3b456441	b572daf3-c4ec-416b-8183-1cde826180b2	1	FIB_1G_2	0	sí	69	passed	828	828	pasa	Ignoró la primera respuesta del comprador y repitió una pregunta ya contestada.
+PR-099	A	V FIB_300	2b1ac542-520a-4fd7-b42e-06043d441b7e	4cb3c1f4-b934-4095-a444-42b3323ab108	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-099	A	V FIB_300	e74d7034-b102-42b6-b879-f01e95ae47cf	7bad00c7-7257-423d-a16e-61a0d6b2c14f	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-100	R	V FIB_300	400733b4-c36e-4596-a847-d545f2569a36	3a59dd49-1656-405e-88ab-785f8f28e24b	1	FIB_300	0	no	29	passed	348	348	pasa	
+PR-100	R	V FIB_300	20279453-fbb2-4c30-b402-00a38e44778e	6cbda50b-0ad4-453d-bb51-73f7b54e6b39	1	FIB_300	0	no	29	passed	348	348	pasa	

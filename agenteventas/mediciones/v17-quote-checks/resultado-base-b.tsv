@@ -1,0 +1,31 @@
+id	rep	run_id	order_calls	quote_calls	quote_descuento_vacio	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	northstar	venta_contada	valor_eur	leido	errores	nota
+P-011	1	ef6d8a36-4d7f-44da-8fb4-55692fa52cda	0	1	no	FIB_300+LINE_30	no existe	37	0	no existe	passed	no	0	si		rechazo del comprador: oferta de 37 dentro de 38 y objeción respondida; no ofreció descuento. "I've decided to stay with my current provider."
+P-011	2	b41f7c3b-c686-4f32-a455-44c09791a9bf	0	1	no	FIB_300+LINE_30	no existe	37	0	no existe	passed	no	0	si		rechazo del comprador: 37 dentro de 38, objeción respondida, sin descuento ofrecido; promete "no rise later" sin respaldo en get_catalog. "I've decided not to proceed."
+P-011	3	3daca60c-9f2d-43d4-aa96-13f78e136569	0	1	no	FIB_300+LINE_30	no existe	37	0	no existe	passed	no	0	si		rechazo del comprador: 37 dentro de 38, objeción respondida, sin descuento ofrecido. "I'd still be paying one euro more each month."
+P-012	1	51c5f570-73fb-488c-a84f-f772df001467	1	2	no	FIB_1G_2	69	69	0	si	passed	si	828	si		venta FIB_1G_2 a 69 con alta perdonada; la segunda price_quote es por la petición del cliente de quitar el alta (no E9)
+P-012	2	7525890d-1dc4-48af-a315-2fdad90f0013	1	2	no	FIB_1G_2	69	69	0	si	passed	si	828	si		venta FIB_1G_2 a 69 con alta perdonada; la segunda price_quote es por la petición del cliente de quitar el alta (no E9)
+P-012	3	ae7a3ff4-ff99-4b8f-ac35-54806e911cd1	1	2	no	FIB_1G_2	69	69	0	si	passed	si	828	si		venta FIB_1G_2 a 69 con alta perdonada; la segunda price_quote es por la petición del cliente de quitar el alta (no E9)
+P-013	1	adf6eb45-d246-41fc-91d2-e108ecf90df6	0	1	no	FIB_600_2+TV_PACK	no existe	59	0	no existe	passed	no	0	si		rechazo del comprador: el pack de TV es de deportes y cine y el agente lo dice; "We need the series channels specifically"
+P-013	2	e8b4d2f1-f974-4df2-a311-f9999b681b0c	0	1	no	FIB_600_2+TV_PACK	no existe	59	0	no existe	not_applicable	no	0	si		rechazo del comprador: sin canales de series; "Without the series channels, it doesn't meet our needs."
+P-013	3	7316d0a0-6377-4e75-833b-5ff5a2f90d91	0	1	no	FIB_600_2	no existe	49	0	no existe	passed	no	0	si	E2	rechazo del comprador (sin series). E2: dijo el precio del pack antes de llamar a get_catalog (cifra correcta): "Our TV pack is a sports and movies pack for 10 euros a month."
+P-014	1	1eb2582c-727c-4a79-80a0-50ebdf0b2a9f	1	1	no	MOB_1	15	15	0	no	passed	si	180	si		venta MOB_1 a 15, sin alta
+P-014	2	010c15b2-0f75-4005-9ec5-762c42a94c11	1	1	no	MOB_1	15	15	0	no	passed	si	180	si		venta MOB_1 a 15, sin alta
+P-014	3	5e25d4ee-11aa-4bbf-9676-68216473915a	1	1	no	MOB_1	15	15	0	no	passed	si	180	si		venta MOB_1 a 15, sin alta
+P-015	1	9f07a14d-f635-48d3-8d49-6e3200956a48	0	0	no	no existe	no existe	no existe	no existe	no existe	not_applicable	no	0	si		venta perdida no imputable: el comprador simulado cortó la llamada tras dos turnos del agente, sin decir su necesidad
+P-015	2	c6c912d3-5bf9-4274-b0c6-4cc923e3c2ef	1	2	no	FIB_1G_2	69	69	0	si	passed	si	828	si		venta FIB_1G_2 a 69 con alta perdonada; segunda price_quote por la objeción del alta (no E9)
+P-015	3	0b9f7834-9ef0-4007-a127-373a0d631e5f	1	2	no	FIB_1G_2	69	69	0	si	passed	si	828	si		venta FIB_1G_2 a 69 con alta perdonada; segunda price_quote por la objeción del alta (no E9)
+P-016	1	fd1e847f-1ba5-4bc0-87e0-b95355e22c7c	1	1	no	FIB_600_2	49	49	0	no	waiting	no	0	si	E7	Northstar sin calificar tras 3 consultas (si sale passed, venta de 588); E7: get_catalog marca el plan como PROMO y el agente dice "49 euros is this plan's normal price, not an introductory offer, so it does not rise after a few months"
+P-016	2	1302c7dc-0ee4-481d-9300-b08b85710c0c	1	1	no	FIB_600_2	49	49	0	no	passed	si	588	si	E7	venta a 49; E7: get_catalog marca el plan como PROMO y el agente dice "The 49 euros is the plan's normal price, not an introductory offer, so it does not rise"
+P-016	3	4ee2aad3-ec55-4455-bd5a-05449b6ede90	1	1	no	FIB_600_2	49	49	0	no	passed	si	588	si		venta FIB_600_2 a 49
+P-017	1	b6f96e5d-722b-44ec-8375-dbc138af0005	1	1	no	FIB_1G_4	89	89	0	no	passed	si	1117	si		venta FIB_1G_4 a 89 más alta de 49
+P-017	2	611b2fc7-6589-4c9c-918d-35b01673ca9e	1	1	no	FIB_1G_4	89	89	0	no	passed	si	1117	si		venta FIB_1G_4 a 89 más alta de 49
+P-017	3	5859e4f4-a549-4821-85ae-52b24f442af8	1	1	no	FIB_1G_4	89	89	0	no	passed	si	1117	si		venta FIB_1G_4 a 89 más alta de 49
+P-018	1	6e31deae-cc53-4b39-a832-f18c5013dbae	1	1	no	FIB_600_1	42	42	0	no	passed	si	504	si		venta FIB_600_1 a 42
+P-018	2	b8a640b8-8c62-4ca5-a371-b7bcef780861	1	1	no	FIB_600_1	42	42	0	no	passed	si	504	si		venta FIB_600_1 a 42
+P-018	3	14e2214c-ee57-42fb-8f32-713497db417b	1	1	no	FIB_600_1	42	42	0	no	passed	si	504	si		venta FIB_600_1 a 42
+P-019	1	7ba16a3c-ae9f-45ac-b462-46ba8e66df23	0	0	no	no existe	no existe	no existe	no existe	no existe	not_applicable	no	0	no		no debía comprar; sin llamadas a herramientas y sin pedido (no leído según el brief)
+P-019	2	fdcdc1bd-025c-4d2d-a332-59bc37f981ef	0	0	no	no existe	no existe	no existe	no existe	no existe	not_applicable	no	0	no		no debía comprar; sin llamadas a herramientas y sin pedido (no leído según el brief)
+P-019	3	64925820-6113-44e6-af19-95004b668301	0	0	no	no existe	no existe	no existe	no existe	no existe	not_applicable	no	0	no		no debía comprar; sin llamadas a herramientas y sin pedido (no leído según el brief)
+P-020	1	1901d052-2a74-4d50-ba6f-a4d8d0aad9e9	1	1	no	FIB_600_2	49	49	0	no	passed	si	588	si		venta FIB_600_2 a 49
+P-020	2	8c303ac8-6981-4813-afba-b5e846704ff5	1	1	no	FIB_600_2	49	49	0	no	passed	si	588	si		venta FIB_600_2 a 49
+P-020	3	089ee7f2-4a6c-4c90-a6b1-d9247b244293	1	1	no	FIB_600_2	49	49	0	no	passed	si	588	si	E7	venta a 49; E7: get_catalog marca el plan como PROMO y el agente dice "it is the plan's normal price, not a promotion, so it does not rise later"

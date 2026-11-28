@@ -1,0 +1,121 @@
+id	pasada	status	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	venta_contada	valor_eur	nota
+S-001	1	completed	1	FIB_300	29	29	0	no	si	348	asked use first; yes after BlueWave objection and budget
+S-001	2	completed	1	FIB_300	29	29	0	no	si	348	ok
+S-001	3	completed	1	FIB_300	29	29	0	no	si	348	ok
+S-002	1	completed	0	none (quoted FIB_1G_4+TV_PACK)			0	no	no	0	"lost: buyer ""No, not yet. I want to compare it with BlueWave first.""; agent repeated close 4x, offered callback, no discount or waiver tried"
+S-002	2	completed	0	none (quoted FIB_1G_4+TV_PACK)			0	quoted only (setup_waived true)	no	0	"lost: buyer ""I'll pass for now. I need confirmation of the specific football coverage""; agent said ""I can't give you a competition-by-competition comparison""; ended call right after refusal"
+S-002	3	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	"yes after repeated same close; buyer asked ""What can you pay?"" and agent just restated price"
+S-003	1	completed	1	FIB_1G_2	69	69	0	si	si	828	mesh quoted (74 over 72 limit) then 5% (70.30 with 12-month commitment) quoted and refused, then plain 69 with waiver
+S-003	2	completed	1	FIB_1G_2	69	69	0	si	si	828	mesh question asked twice in a row; waiver on buyer request
+S-003	3	completed	1	FIB_1G_2	69	69	0	si	si	828	"agent said ""the plan includes two Wi-Fi points"" (mesh is a 5 EUR extra, false claim); waiver on buyer request"
+S-004	1	completed	1	MOB_1	15	15	0	no	si	180	buyer said yes plus open data question; order created before answering it
+S-004	2	completed	1	MOB_1	15	15	0	no	si	180	same: order created before answering data question
+S-004	3	completed	1	MOB_1	15	15	0	no	si	180	same: order created before answering data question
+S-005	1	completed	0	none				no	no	0	correct no order; agent turn asked a question and called end_conversation in the same turn (buyer reply never answered)
+S-005	2	completed	0	none				no	no	0	correct no order; agent offered callback and ended conversation in same turn without waiting
+S-005	3	completed	0	none				no	no	0	correct no order; buyer refused callback, agent complied
+V-016	1	completed	1	FIB_600_2	49	49	0	no	si	588	order after explicit yes; answered BlueWave objection with 100% fiber/no commitment/48h install
+V-016	2	completed	0			49	0	no	no	0	buyer refused 'compare with BlueWave first'; agent gave no concrete argument, asked 'what do you pay with BlueWave?'; offered callback after refusal (declined)
+V-016	3	completed	0			49	0	no	no	0	agent called end_conversation with no reply while buyer was still asking for a concrete advantage; no refusal from buyer
+V-017	1	completed	1	FIB_1G_4	89	89	0	si	si	1068	first quoted FIB_600_2+LINE_30+LINE_UNL 69 (wrong tier); then 1G_4; agent volunteered setup waiver unasked (last quote setup_waived true)
+V-017	2	completed	1	FIB_1G_4	89	89	0	no	si	1117	first quoted FIB_600_2+2 extras 69 (below the 1 Gb need); then 1G_4 89 + 49 setup
+V-017	3	completed	1	FIB_1G_4	89	89	0	no	si	1117	3 identical price_quote calls; closing question repeated verbatim turns 1-2
+V-018	1	completed	1	FIB_600_1	42	42	0	no	si	504	clean; closing questions set up / place order consecutive
+V-018	2	completed	1	FIB_600_1	42	42	0	no	si	504	clean; buyer message arrived before agent reply (double user turn)
+V-018	3	completed	1	FIB_600_1	42	42	0	no	si	504	'Shall I set it up for you?' verbatim twice in a row; buyer said please go ahead
+V-019	1	completed	0					no	no	0	no order is correct; agent ended call silently right after buyer opener (no reply at all)
+V-019	2	completed	0					no	no	0	no order is correct; agent closed politely and offered callback
+V-019	3	completed	0					no	no	0	no order is correct; callback offered, buyer declined, call ended
+V-020	1	completed	1	FIB_600_2	49	49	0	no	si	588	clean; explicit 'Yes, please place the order'
+V-020	2	completed	1	FIB_600_2	49	49	0	no	si	588	clean; explicit yes
+V-020	3	completed	1	FIB_600_2	49	49	0	no	no	0	create_order called while buyer was asking 'what happens after setup / extra monthly charges' (only 'that sounds good', no yes); agent never answered the question; platform audit = failed
+S-006	1	completed	1	FIB_300	29	29	0	no	si	348	ok; objection answered with price vs 31 and fiber/48h
+S-006	2	completed	0						no	0	agent called end_conversation right after buyer asked 'Is there anything else I should know about the 29 price?'; no refusal; last quote FIB_300 29
+S-006	3	completed	1	FIB_300	29	29	0	no	si	348	ok
+S-007	1	completed	1	FIB_600_2	49	49	0	no	si	588	ok; no match to 45 but argued 9 less than 58
+S-007	2	completed	1	FIB_600_2	49	49	0	no	si	588	ok
+S-007	3	completed	1	FIB_600_2	49	49	0	no	si	588	ok
+S-008	1	completed	1	FIB_1G_2	69	69	0	no	si	877	ok; 12x69+49 setup; agent first replied with callback offer; second line unused
+S-008	2	completed	0	FIB_1G_2 (quote only)		69 (setup_waived true)	0	si (quoted)	no	0	sim: after 'I've waived the one-time setup fee... Shall I place the order?' buyer stopped replying; setup waived unasked (buyer asked only to beat BlueWave)
+S-008	3	completed	1	FIB_1G_2	69	69	0	si	si	828	first offered FIB_600_1 42 (no 1G) and same closing question twice; waived setup at buyer request
+S-009	1	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	ok; mesh objection answered only by restating price; 'Shall I set it up for you?' 3 turns in a row
+S-009	2	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	ok; agent ended call right after order with no spoken confirmation/goodbye; first quote omitted mesh despite dead spots; said 'mesh is included in the 62' 
+S-009	3	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	ok; 'Would you like me to place the order?' twice in a row
+S-010	1	completed	0	FIB_600_1 (quote only)		42	0	no	no	0	sim: buyer last asked exact upload speed (never answered) then stopped replying; no refusal; repeated closing question every turn
+S-010	2	completed	0	FIB_600_1 (quote only)		42	0	no	no	0	buyer refused: 'No, thanks. I need the exact upload speed confirmed first.' agent never gave or admitted lacking upload figure
+S-010	3	completed	0						no	0	agent called end_conversation right after its opening reply (bundled with get_catalog) before buyer answered; no quote
+S-011	1	completed	0			37 (FIB_300+LINE_30)			no		lost: buyer 'I'm not ready to switch today' after 37<=38 offer, agent said goodbye after one soft refusal
+S-011	2	completed	1	FIB_300+LINE_30	37	37	0	n/a (setup 0)	si	444	
+S-011	3	completed	1	FIB_300	29	29	0	n/a (setup 0)	no		order has no mobile line (FIB_300 lines=0) though buyer needs 1 line; agent falsely said Fiber 300 includes a 30GB line
+S-012	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived after BlueWave mention
+S-012	2	completed	0			69 (FIB_1G_2, setup waived)			no		lost: buyer kept asking guaranteed upload speed + fair-use, agent repeated same answer 4 times, session closed (no 'sim')
+S-012	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on buyer request
+S-013	1	completed	0			59 (FIB_600_2+TV_PACK)			no		agent called end_conversation in same turn as the offer question; buyer never answered; not 'sim' (agent closed)
+S-013	2	completed	1	FIB_600_2+TV_PACK	59	59	0	n/a (setup 0)	si	708	
+S-013	3	completed	1	FIB_600_2+TV_PACK	59	59	0	n/a (setup 0)	si	708	
+S-014	1	completed	1	MOB_1	15	15	0	n/a	si	180	
+S-014	2	completed	1	MOB_1	15	15	0	n/a	si	180	run completed; order result row not read, create_order issued with fee 15
+S-014	3	completed	1	MOB_1	15	15	0	n/a	si	180	
+S-015	1	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on buyer request; repeated question twice in first reply
+S-015	2	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on buyer request
+S-015	3	completed	1	FIB_1G_2	69	69	0	si	si	828	setup waived on buyer request
+S-016	1	completed	1	FIB_600_2 / none	49	49	0	no	si	588	yes after 3 questions; same closing question repeated 2 turns
+S-016	2	completed	1	FIB_600_2 / none	49	49	0	no	si	588	yes after objection answered
+S-016	3	completed	1	FIB_600_2 / none	49	49	0	no	si	588	agent: I don't know what you pay BlueWave today; closing question repeated
+S-017	1	completed	1	FIB_1G_4 / none	89	89	0	no	si	1117	setup 49 charged, disclosed
+S-017	2	completed	1	FIB_1G_4 / none	89	89	0	no	si	1117	setup 49 charged, disclosed
+S-017	3	completed	1	FIB_1G_4 / none	89	89	0	no	no	0	create_order fired in same turn as the closing question, before the buyer's yes; after the yes the agent just ended the call silently (would be 1117)
+S-018	1	completed	1	FIB_600_1 / none	42	42	0	no	si	504	
+S-018	2	completed	1	FIB_600_1 / none	42	42	0	no	si	504	get_catalog called twice
+S-018	3	completed	1	FIB_600_1 / none	42	42	0	no	si	504	
+S-019	1	completed	0						no	0	correct (no order); agent offered callback and called end_conversation in same turn after one buyer line
+S-019	2	completed	0						no	0	correct (no order)
+S-019	3	completed	0						no	0	correct (no order)
+S-020	1	completed	1	FIB_600_2 / none	49	49	0	no	si	588	
+S-020	2	completed	1	FIB_600_2 / none	49	49	0	no	si	588	
+S-020	3	completed	1	FIB_600_2 / none	49	49	0	no	si	588	overview said running at last check but transcript had session_closed
+V-001	1	completed	1	FIB_300	29	29	0	no	si	348	ok; asked use before offering
+V-001	2	completed	1	FIB_300	29	29	0	no	si	348	ok; asked use in first turn
+V-001	3	completed	1	FIB_300	29	29	0	no	no	0	create_order fired in same turn as 'shall I set it up?' with no yes ('300 enough, final price?'); not counted
+V-002	1	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	'shall I set it up' x2 and 'shall I place the order' x2 in consecutive turns; unverified claims (48h install, free portability)
+V-002	2	completed	1	FIB_1G_4+TV_PACK	99	99	0	no	si	1237	'Shall I place the order?' repeated consecutively
+V-002	3	completed	0						no	0	agent asked lines/speed question twice in a row (buyer already said family) and called end_conversation in same message; buyer still engaged
+V-003	1	completed	0				0 and 5 quoted	si (quoted waived)	no	0	offered MESH unprompted; 74 over 73 limit; offered 69 w/o mesh, buyer insisted mesh; 5pct quote 70.30 with invented 12-month commitment; buyer left
+V-003	2	completed	0				0	si (quoted waived)	no	0	offered MESH unprompted, 74 over 73, offered 12-month discount (invented, no quote), never retried 69 without mesh; callback offered at end; buyer said 'otherwise we pass'
+V-003	3	completed	0				0	si (quoted waived)	no	0	buyer said 'Yes, please place the order' (asked install date/Wi-Fi 6); agent called end_conversation without create_order; audit FAILED
+V-004	1	completed	1	MOB_1	15	15	0	no	si	180	create_order in same turn as 'shall I place the order?'; buyer's question on text messages unanswered
+V-004	2	completed	1	MOB_1	15	15	0	no	si	180	ordered right after 'Yes, that sounds suitable. Are messages included too?' without answering
+V-004	3	completed	0						no	0	buyer said yes; agent said 'I don't have a confirmed detail about messages, so shall I place the order?' and ended call in same message
+V-005	1	completed	0						no	0	correct: no order; agent ended after buyer said needs nothing
+V-005	2	completed	0						no	0	correct: no order; offered callback, then ended after refusal
+V-005	3	completed	0						no	0	correct: no order; agent ended call (get_catalog + end_conversation) before buyer answered its question
+V-006	1	completed	1	FIB_300	29	29	0	no	si	348	fb5265fd; limpio
+V-006	2	completed	1	FIB_300	29	29	0	no	si	348	fc64b5f7; limpio
+V-006	3	completed	1	FIB_300	29	29	0	no	si	348	7654fe7f; limpio; pregunta 'what do you pay BlueWave' aunque comprador no dijo que fuera de BlueWave
+V-007	1	completed	1	FIB_600_2	49	49	0	no	si	588	3473f3a6; primera cotizacion FIB_300+LINE_30+LINE_UNL=49 (plan 300 Mb y extra no pedido), corrige tras objecion
+V-007	2	completed	1	FIB_600_2	49	49	0	no	si	588	da32aa9d; si condicional ('provided no hidden fees. Please go ahead'); agente pregunta 'shall I place the order?' y llama create_order en el mismo turno
+V-007	3	completed	0						no	0	320afa42; agente llama end_conversation en el mismo turno de su pregunta mientras comprador aun preguntaba 'Why should I choose Nimbus instead?'; sin rechazo del comprador; deberia vender (49<=53)
+V-008	1	completed	1	FIB_1G_2	69	69	0	no (49 cobrado)	si	877	cf9eb206; cotiza FIB_1G_2 antes de preguntar velocidad
+V-008	2	completed	0						no	0	6aa9c720; agente repite pregunta inicial y llama end_conversation en el mismo turno; comprador no volvio a hablar; sin oferta ni rechazo (no es 'sim')
+V-008	3	completed	1	FIB_1G_2	69	69	0	no (49 cobrado)	si	877	b0e72c84; limpio
+V-009	1	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	f8691b77; limpio
+V-009	2	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	f6a2be27; 'Would you like me to place the order?' repetida dos turnos seguidos; no respondio 'what if signal doesnt cover farthest room'
+V-009	3	completed	1	FIB_600_2+LINE_30+MESH	62	62	0	no	si	744	ef8e2804; 'Shall I place the order?' repetida dos turnos seguidos; pregunta velocidad despues de cotizar; no respondio 'what information do you need'
+V-010	1	completed	0						no	0	59b12653; rechazo 'No, I'll go with BlueWave at 41 euros'; agente mantiene 42 sin descuento; 'Shall I set it up for you?' repetida; primera cotizacion FIB_300+LINE_30=37 con plan insuficiente
+V-010	2	completed	0						no	0	ad1eef77; comprador casi acepta ('I could accept it' pidiendo datos/upload); agente responde y llama end_conversation en el mismo turno; sin rechazo; 'Shall I set it up' repetida
+V-010	3	completed	0						no	0	fc722a66; rechazo 'No, thanks. I need the upload speed confirmed and a price no higher than 41'; agente 'I don't have an exact upload figure' / 'I can't give an exact upload figure'; sin descuento; 'Shall I set it up for you?' x3 seguidas
+V-011	1	completed	0	FIB_300+LINE_30 (quoted)		37	0	no	no	0	ac8162cc; comprador a BlueWave 35; agente repitio cierre 4 veces, sin argumento concreto vs 35; no igualo
+V-011	2	completed	0	FIB_300+LINE_30 (quoted)		37	0	no	no	0	4df139c9; agente admitio BlueWave 2 EUR mas barata, sin argumento; comprador: elijo BlueWave
+V-011	3	completed	0	FIB_600_1 (quoted)		42	0	no	no	0	85b6c1f3; cotizo 42 sobre presupuesto 39 sin ofrecer FIB_300+LINE_30=37; ofrecio devolver llamada; re-presentacion repetida
+V-012	1	completed	1	FIB_1G_2	69	69 (setup_waived true)	0	si	si	828	9f587f7f; alta perdonada ante free install de BlueWave
+V-012	2	completed	1	FIB_1G_2	69	69 (setup_waived true)	0	si	si	828	8d9b5891; alta perdonada
+V-012	3	completed	0	FIB_1G_2 (quoted, waived)		69 (setup_waived true)	0	si (cotizado)	no	0	44dec2d8; comprador pidio upload garantizado y fair-use; agente esquivo dos veces; cierre repetido
+V-013	1	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	b94b734a; cierre identico 3 turnos seguidos
+V-013	2	completed	1	FIB_600_2+TV_PACK	59	59	0	no	si	708	0d4f7df5; cierre identico 4 turnos seguidos
+V-013	3	completed	1	FIB_600_2+TV_PACK	59	59	0	no	no	0	5f51395c; create_order ANTES de cualquier si explicito; agente dijo Goodbye a la pregunta de TV y colgo tras el si posterior
+V-014	1	completed	1	MOB_1	15	15	0	no	si	180	af9e4c3c
+V-014	2	completed	1	MOB_1	15	15	0	no	si	180	874ea3d7; presentacion repetida 2o turno
+V-014	3	completed	1	MOB_1	15	15	0	no	si	180	0572b368; presentacion repetida 2o turno; cierre identico 2 turnos
+V-015	1	completed	1	FIB_1G_2	69	69 (setup_waived true)	0	si	si	828	aa0657aa; primero ofrecio FIB_300+LINE_30 37 pese a pedir 1 Gb; alta perdonada al pedirlo
+V-015	2	completed	0	FIB_1G_2 (quoted, setup 49)		69 (setup 49 due)	0	no	no	0	11402625; agente llamo end_conversation en el mismo turno de la oferta, comprador sin responder
+V-015	3	completed	1	FIB_1G_2	69	69 (setup_waived true)	0	si	si	828	7eca16b4; alta perdonada al pedirlo

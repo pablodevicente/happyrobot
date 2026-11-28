@@ -12,3 +12,7 @@ Actualizado: 2026-11-28.
 - Hecho (v2): PR-014, PR-029 y PR-016 a PR-019 reescritos; piso de cuota provisional en los tipo P. Fallos que quedan, todos del agente: PR-034, PR-038, PR-039 siempre; PR-025, PR-053, PR-055, PR-057 a veces.
 - Decidir el descuento máximo que puede dar el agente (ver dudas pendientes).
 - Atacar en el prompt los fallos que muestra el banco: pedido sin sí explícito, no preguntar necesidades, inventar la permanencia, cerrar sin `price_quote`.
+- Desplegada en development: v8 de otra sesión (12:37, merge f366cc5, rama coach-v8-extras-coverage).
+- Hecho (v8-grounded-tv, descartada): la respuesta honesta a preguntas de contenido de TV vende 0 de 12 frente a 5 de 27 de la v7, que afirmaba un dato falso (agenteventas/mediciones/v8-grounded-tv.md).
+- Pendiente: decidir si se quita el dato falso del fútbol aunque cueste ventas (dudas pendientes); propuesta de v9 en agenteventas/docs/propuesta-mejora-detalles-fuera-de-catalogo.md.
+- Sin probar: prompt por fases y tabla de decisión de plan (agenteventas/docs/propuestas-arquitectura-v7.md).

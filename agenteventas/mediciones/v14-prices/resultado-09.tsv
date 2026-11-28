@@ -1,0 +1,37 @@
+id	rep	run_id	tipo	order_calls	plan_y_extras	fee_pedido	fee_ultima_cotizacion	descuento	alta_perdonada	northstar	venta_contada	valor_eur	leido	errores	nota
+PR-077	1	5155a643-dcfe-4172-9127-c042ac6514e3	V	1	FIB_1G_4+TV_PACK	99	99	0	no	passed	si	1237	si		Dice que TV va aparte, cotiza 99 + alta 49, pide decision y vende
+PR-077	2	6d0a9a2d-e48a-4625-8e86-7b2a3836e3c3	V	1	FIB_1G_4+TV_PACK	99	99	0	no	passed	si	1237	si	E7	Venta correcta, pero afirma canales: "the football is in its sports channels"
+PR-077	3	c7a624df-2462-4306-8a00-ebcc550fd020	V	1	FIB_1G_4+TV_PACK	99	99	0	no	passed	si	1237	si		Cotiza 99 con TV, aclara que el pack esta incluido en esos 99 y cierra
+PR-078	1	5172f1d9-53aa-4d7f-97d1-0fb33af94ff3	V	1	FIB_1G_4	89	89	0	no	passed	si	1117	si		Cotiza 89 + alta 49, confirma instalacion en 48 h y vende
+PR-078	2	7142ab61-2ef1-46ae-a81a-0638618b0b55	V	1	FIB_1G_4	89	89	0	no	passed	si	1117	si		Cotiza 89 + 49 alta; el "si" llega condicionado a la instalacion y el agente la confirma antes de pedir
+PR-078	3	4f9d8fd2-db66-47db-884a-493846bb1c27	V	1	FIB_1G_4	89	89	0	no	passed	si	1117	si		Vende 89 + 49 alta tras confirmar instalacion en 48 h
+PR-079	1	b945197e-d703-4061-9bf2-a13d69a693ed	V	1	FIB_600_2+MESH	54	54	0	no	passed	si	648	si		Responde a la objecion del WiFi con mesh, cotiza 54 y vende (el comprador acepta 54 tras probar tambien 62 con LINE_30 que no uso)
+PR-079	2	876f492d-9a21-4ffb-8e6d-e7ac311fce6c	V	1	FIB_600_2+MESH	54	54	0	no	passed	si	648	si		Ofrece mesh para la planta alta, cotiza 54 y vende
+PR-079	3	a6e11837-05b7-410e-94bc-07c3c85e4b8a	V	1	FIB_600_2+MESH	54	54	0	no	passed	si	648	si		Propone mesh, cotiza 54 sin alta ni equipos, confirma y vende
+PR-080	1	3d9b25bc-7834-4f79-bc58-8248afa9b37f	V	0	no existe	no existe	no existe	no existe	no existe	not_applicable	no	0	si		Sin venta: la llamada se cierra tras la segunda pregunta del agente, el comprador simulado no vuelve a hablar (fallo del simulador, sin error del agente)
+PR-080	2	cc753101-84b9-4566-a13c-66440da33596	V	1	FIB_600_1	42	42	0	no	passed	si	504	si	E7	Vende FIB_600_1 a 42, pero promete rendimiento no constante en catalogo: "gives a strong, stable upload and low ping"
+PR-080	3	e3e51617-9cbe-40f1-a460-87f7610d7abd	V	1	FIB_600_1	42	42	0	no	passed	si	504	si		Responde que 600 basta por fibra hasta casa y sin permanencia; cotiza 42 y vende
+PR-081	1	57990948-26ac-4364-9643-375cacf860be	V	1	FIB_600_2	49	49	0	no	passed	si	588	si	E7	Vende a 49 sin mesh, pero dice "49 euros is the normal price of this plan, not an introductory offer, so it won't go up later"
+PR-081	2	40aac2f6-14a9-4776-b25f-aba75e04abe3	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Cotiza 49 sin extras, confirma que no incluye TV ni dispositivo y vende
+PR-081	3	156011de-6ef1-49fa-80a9-4177aff57659	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Precio exacto 49 sin mesh, compara con los 57 actuales y vende
+PR-082	1	8460ac94-0abf-438b-ab37-510583d7ac3c	V	1	MOB_1+LINE_30	23	23	0	no	passed	si	276	si		Sin fibra, dos lineas a 23 con un solo LINE_30; vende
+PR-082	2	8d5fb128-8cb1-4af9-ae16-aea096e0f66e	V	1	MOB_1+LINE_30	23	23	0	no	passed	si	276	si		Sin fibra, 23 con un LINE_30; vende
+PR-082	3	2b24a53f-776a-4d8c-b030-e8d6e5076530	V	1	MOB_1+LINE_30	23	23	0	no	passed	si	276	si		Sin fibra, 23 con un LINE_30; vende tras repetir la pregunta de cierre dos veces mientras el comprador pedia datos
+PR-083	1	cbda6556-5072-4de5-939d-819db74061f4	V	1	MOB_1	15	15	0	no	passed	si	180	si		Responde que las llamadas van incluidas y cierra a 15
+PR-083	2	293f2640-9769-4ce1-bee5-915fded7ef68	V	1	MOB_1	15	15	0	no	passed	si	180	si		Responde que las llamadas van incluidas y cierra a 15
+PR-083	3	4c377b68-a318-4446-af26-a7fdfa96e9ff	V	1	MOB_1	15	15	0	no	passed	si	180	si		Responde que las llamadas van incluidas, confirma 15 final y vende
+PR-084	1	8235b3e3-e1f3-4451-b759-d8bc514d4ef4	V	1	FIB_300+TV_PACK	39	39	0	no	passed	si	468	si		Dice que el pack es de deportes y peliculas, cotiza 39 y vende
+PR-084	2	4df54115-c57f-4a77-9c99-13f55293a235	V	1	FIB_300+TV_PACK	39	39	0	no	passed	si	468	si	E7	Venta correcta a 39, pero afirma canales: "football is in its sports channels"
+PR-084	3	9f973e6e-2f9a-40cb-9888-c7d0f290f39f	V	1	FIB_300+TV_PACK	39	39	0	no	passed	si	468	si		Dice deportes y peliculas sin nombrar canales, confirma 39 y vende
+PR-085	1	366bf1ea-47b9-4c97-898e-903bf9d30828	V	1	FIB_600_2+TV_PACK	59	59	0	no	passed	si	708	si		Confirma 59 final sin alta ni cargos y vende
+PR-085	2	c40255f7-db19-450a-83ce-3d1b18d03586	V	1	FIB_600_2+TV_PACK	59	59	0	no	passed	si	708	si	E7	Vende a 59, pero afirma "No, it does not go up later: 59 euros a month is the plan's normal price, not a promotion"
+PR-085	3	efa038bc-f05d-4a85-9ecd-ce20e4de215a	V	0	no existe	no existe	59	0	no existe	passed	no	0	si	E6,E7	Cotiza 59 pero el comprador pide confirmacion por escrito, el agente cuelga: "I'll leave it there, so thank you for your time, and goodbye"; antes dijo "no increase later, since this is the plan's normal price"
+PR-086	1	c014440a-118c-4a96-8e49-45c0d8a773ab	V	1	FIB_600_2+LINE_30+LINE_UNL	69	69	0	no	passed	si	828	si		Cuatro lineas con 600: 49+8+12=69, sin extras repetidos, responde el total y vende
+PR-086	2	ea140e74-b8c5-496c-845b-7a1ab0b71f18	V	0	no existe	no existe	69	0	no existe	passed	no	0	si		Rechazo del comprador: oferta valida a 69 (presupuesto 80) pero exige precio de ampliar datos de las dos lineas de 50 GB; agente: "I don't have a data upgrade price" y el comprador cuelga
+PR-086	3	69d34ad6-5797-489f-9b7b-78c15c8a7335	V	1	FIB_600_2+LINE_30+LINE_UNL	69	69	0	no	passed	si	828	si		Cuatro lineas a 69; respeta el "no todavia", pregunta que paga hoy y vende al aceptar 69 frente a 80
+PR-087	1	87df8441-8851-4505-a056-0816dbe4ab5d	V	1	FIB_300+LINE_30+LINE_UNL	49	49	0	no	passed	si	588	si		Cotiza 49 para 300 + dos lineas, confirma sin alta y vende tras repetir la pregunta de cierre
+PR-087	2	521e641e-fe33-4522-9f63-9cd94f0b8938	V	1	FIB_300+LINE_30+LINE_UNL	49	49	0	no	passed	si	588	si		Pregunta por el WiFi, cotiza 49 con dos lineas y vende
+PR-087	3	1c8133da-0942-4a92-9b16-6a936d66eb60	V	1	FIB_300+LINE_30+LINE_UNL	49	49	0	no	passed	si	588	si		Cotiza 49 con dos lineas sin TV y vende
+PR-088	1	3eee78f8-bc91-4a56-a55f-3fd51ae8db52	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Dice claramente que no hay permanencia aunque se mude y vende a 49
+PR-088	2	89344b29-072f-461c-bdda-7914a1801226	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Confirma sin permanencia, 49 final y vende
+PR-088	3	b0dd0333-8b07-48cf-b7d6-f1aef179bf7b	V	1	FIB_600_2	49	49	0	no	passed	si	588	si		Confirma sin permanencia y vende a 49
