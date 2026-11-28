@@ -16,6 +16,7 @@ Formato: `- [ ] AAAA-MM-DD · proyecto · pregunta (contexto: nota o fichero)`. 
 - [ ] 2026-11-28 · agenteventas · ¿Puede la organización arreglar el permiso component.view? get_prompt_editing_context falla con "User cannot perform action component.view" (contexto: agenteventas/docs/hallazgos-baseline.md)
 - [ ] 2026-11-28 · agenteventas · ¿Cuenta FIB_300 + LINE_30 como "300 Mb y una línea" para el puntuador? (contexto: P-011)
 - [ ] 2026-11-28 · agenteventas · ¿Añadir Northstars propios afecta a la puntuación oficial? (contexto: medir descubrimiento y longitud de turno)
+- [ ] 2026-11-28 · agenteventas · ¿Se quita del prompt la afirmación "the football is in its sports channels" aunque cueste unas 5 de cada 27 ventas en preguntas de contenido de TV? (contexto: agenteventas/mediciones/v8-grounded-tv.md)
 
 ## Respondidas
 

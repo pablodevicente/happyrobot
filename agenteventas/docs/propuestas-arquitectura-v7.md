@@ -139,3 +139,13 @@ por 3 con 0 pedidos), con el conteo estricto de ventas como puerta.
 Una rama por propuesta, desde la v7, en este orden: 3 (más valor, menos
 riesgo), 2, 1, 4. La 5 solo tras la 1. Cada una se mide con la batería de
 arriba contra la v7 en la misma sesión.
+
+## Estado a las 12:55
+
+| Propuesta | Estado |
+|---|---|
+| 1. Prompt por fases | Sin probar |
+| 2. Guardas en `create_order` | Cubierta en parte por la v8 de otra sesión (12:37): las descripciones de `price_quote` y `create_order` piden reflejar la última cotización exacta. No cubre el sí con condición como comprobación |
+| 3. Bloque cerrado de hechos (TV) | Probada y descartada: 0 de 12 frente a 5 de 27 de la v7 en preguntas de contenido de TV (`mediciones/v8-grounded-tv.md`). Recogida como punto 1 de la propuesta de v9 (`docs/propuesta-mejora-detalles-fuera-de-catalogo.md`) |
+| 4. Tabla de decisión de plan | Sin probar; la tabla de la v7 ya cubre de 1 a 5 líneas |
+| 5. Modelo como variable | Sin probar; depende de la 1 |
