@@ -32,10 +32,8 @@ diagnostica, cambia una cosa, compara, despliega o descarta, y lo anota.
 
 ## Línea base del equipo (2026-11-28, 14:42)
 
-- Desplegado en `development`: v15, modelo `claude-haiku-5-5`, desde la rama
-  `coach-v15-stability` (commit `01a22250-b6b8-7991-a024-6c15b7286130`). El PR
-  #13 no se pudo fusionar: `development-branch` tiene un cambio sin commit de
-  otra persona; hasta que se resuelva, `development-branch` sigue en la v11. Toda rama nueva sale de
+- Desplegado en `development`: v15, modelo `claude-haiku-5-5` (commit de merge
+  `01a22268-52cb-71ba-8196-c2c905139c1d`, PR #13). Toda rama nueva sale de
   `development-branch`.
 - Modelo anterior: `gpt-5.6-luna`. Alternativa medida y válida:
   `gpt-6.1-terra`. `gpt-6.1-sol` sin razonamiento no responde en los tests.
