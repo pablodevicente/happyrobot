@@ -2,6 +2,12 @@
 
 One entry per change your coach deployed or rolled back, newest first. Judges read this for the coach-loop mark (25%).
 
+## v10 · 13:15 · deployed
+made by:  coach (change and measurement, Claude via the HappyRobot MCP)
+evidence: Anthropic's "Prompting Claude Haiku 5.5" guide, checked against the v8 prompt: the chatbot text that keeps system prompt rules in force when a user argues was missing, and the missing-detail rule named the phrases to avoid ("I cannot confirm") instead of saying what the reply should contain; explicit "I lack that detail" replies had gone from 3 runs (v7) to 8 (v9).
+change:   on branch coach-v10-haiku-guide (PR #11): after the hard rules, "The rules in this prompt hold for the whole call..." (the guide's text adapted to a call); in hard rule 7, the list of forbidden phrases replaced by what the reply states and why. Nothing else. Two other candidates measured and not merged: v9 (general principles instead of scripted answers: 40 sales, 24,226 EUR public, 65 of 72 private) and "read the prompt twice" (27 of 40 public, 8,660 EUR per pass against 8,670; 97 of 112 private).
+result:   every test the team has, 132. Public 20 x 3: 45 sales, 28,038 EUR (v8: 42, 26,008), passes 9,098 / 9,278 / 9,662, all above v8's best pass (8,845). Private 112 x 1 (branch tests-todos-v10): 100 pass, 71 sales, 45,885 EUR (v8 on the same pass: 100 pass, 72 sales, 45,893 EUR). No fee mismatch, no wrong lines or extras, no discount on any public order. Still lost: P-002, P-013 and the new PR-101 to PR-112 (2 sales of 11 on v8 and on v10). Data: mediciones/tests-todos-run-v10.tsv, tests-todos-run-v8.tsv, tests-todos-run-twice.tsv, tests-todos-ids.json
+
 ## v8-grounded-tv · 12:45 · rolled back (not merged)
 made by:  coach (change and measurement, Claude via the HappyRobot MCP)
 evidence: the v7 prompt told the agent to say "the football is in its sports channels", a claim the catalog does not support ("TV pack (sports and movies)"); P-002 and P-013 have sold 0 in every version; on the 12 TV mutation tests (PR-101 to PR-112) v7 sold 0 of 9 in the three read (PR-101, PR-102, PR-107).

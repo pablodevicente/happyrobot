@@ -30,16 +30,21 @@ diagnostica, cambia una cosa, compara, despliega o descarta, y lo anota.
 - La rama `zz-scorer-public-...` es de la organización del hackathon. No se
   toca.
 
-## Línea base del equipo (2026-11-28, 12:37)
+## Línea base del equipo (2026-11-28, 13:15)
 
-- Desplegado en `development`: v8, modelo `claude-haiku-5-5` (commit de merge
-  `01a221f1-87e0-7d0b-847b-f0ae4f366cc5`). Toda rama nueva sale de
+- Desplegado en `development`: v10, modelo `claude-haiku-5-5` (commit de merge
+  `01a22214-6d57-7033-9d17-c2d88d869f4a`). Toda rama nueva sale de
   `development-branch`.
 - Modelo anterior: `gpt-5.6-luna`. Alternativa medida y válida:
   `gpt-6.1-terra`. `gpt-6.1-sol` sin razonamiento no responde en los tests.
-- Tests privados: rama `tests-privados` (100 tests). Para medir un candidato
-  con ellos, se crea una rama desde `tests-privados` y se rebasa sobre la rama
-  del candidato; no se rebasa `tests-privados` misma.
+- Tests: 132 en total (20 públicos y 112 privados, PR-001 a PR-112). Toda
+  medición pasa por los 132. Los privados están juntos en la rama `tests-todos`
+  (`01a221fd-3caf-7c2c-a51b-d6b3eda76b8f`). Para medir un candidato se crea una
+  rama desde `tests-todos` y se rebasa sobre la rama del candidato; no se
+  rebasa `tests-todos` ni `tests-privados`. Identificadores en
+  `mediciones/tests-todos-ids.json`.
+- Referencia de la v10 en los 132: públicos 45 ventas de 60 y 28.038 EUR;
+  privados 100 de 112 y 45.885 EUR en una pasada.
 - El recuento estricto del coach reproduce el marcador oficial con 70 EUR de
   margen (pasadas de las 10:30 y 10:45).
 - Una pasada suelta de los 20 públicos oscila unos 1.000 EUR: un cambio solo
